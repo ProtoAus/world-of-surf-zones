@@ -1,10 +1,10 @@
 # Surf & bhop map zones for World of Surf and Shavit timers
 
-[Search by map, tier or timer](https://proto.bar/worldofsurf/zones.html) · **[Download all zones (.7z)](https://github.com/ProtoAus/world-of-surf-zones/releases/download/2026-12-14.1/world-of-surf-zones.7z)** · [Latest pack](https://github.com/ProtoAus/world-of-surf-zones/releases/latest/download/world-of-surf-zones.7z)
+[Search by map, tier or timer](https://proto.bar/worldofsurf/zones.html) · **[Download all zones (.7z)](https://github.com/ProtoAus/world-of-surf-zones/releases/download/2026-12-14.2/world-of-surf-zones.7z)** · [Latest pack](https://github.com/ProtoAus/world-of-surf-zones/releases/latest/download/world-of-surf-zones.7z)
 
-**1,804 native files** · [1,561 Shavit-Surf-Timer](https://github.com/ProtoAus/world-of-surf-zones/releases/download/2026-12-14.1/shavit-surf-timer.7z) · [1,721 stock bhoptimer](https://github.com/ProtoAus/world-of-surf-zones/releases/download/2026-12-14.1/bhoptimer.7z) · [957 wrldspawn additions](https://github.com/ProtoAus/world-of-surf-zones/releases/download/2026-12-14.1/wrldspawn-additions.7z). Snapshot `2026-12-14.1`.
+**1,804 native files** · [1,561 Shavit-Surf-Timer](https://github.com/ProtoAus/world-of-surf-zones/releases/download/2026-12-14.2/shavit-surf-timer.7z) · [1,721 stock bhoptimer](https://github.com/ProtoAus/world-of-surf-zones/releases/download/2026-12-14.2/bhoptimer.7z) · [957 wrldspawn additions](https://github.com/ProtoAus/world-of-surf-zones/releases/download/2026-12-14.2/wrldspawn-additions.7z). Snapshot `2026-12-14.2`.
 
-**[Timer audit, local installation, pinned HTTP URLs and Healthy Zones setup](TIMERS.md)** · [Archive checksums](https://github.com/ProtoAus/world-of-surf-zones/releases/download/2026-12-14.1/SHA256SUMS)
+**[Timer audit, local installation, pinned HTTP URLs and Healthy Zones setup](TIMERS.md)** · [Archive checksums](https://github.com/ProtoAus/world-of-surf-zones/releases/download/2026-12-14.2/SHA256SUMS)
 
 **Review before use.** No CS:S timing certification. Box = rectangular geometry; **Reshaped** = enclosing box or increased height, which changes touches. Even a box can time differently with a player hull. Check starts, ends, checkpoints, stages, bonus routes, speed limits and restart positions on the exact map build. Do not carry records across changed boundaries without review.
 
@@ -16,1887 +16,1893 @@
 - **[wrldspawn/surf-zones](https://github.com/wrldspawn/surf-zones)** — the additions pack contains only Surf files marked **+**, absent from their pinned list. Keep your existing files and fixes.
 - **[Healthy Zones](https://github.com/ManifestManah/Shavit-Timer-Healthy-Zones)** — optional start-zone health plugin. Use your underlying timer’s column. No extra JSON.
 
-For a local CS:S test, back up your zones, enable the timer's JSON plugin, set `shavit_zones_usesql 0` and `shavit_zones_json_folder 1`, then put **one reviewed file** under `addons/sourcemod/data/zones-cstrike/z/<map>.json`. Do not install the whole pack blindly. See [conversion details and per-map warnings](https://raw.githubusercontent.com/ProtoAus/world-of-surf-zones/refs/tags/2026-12-14.1/report.json), [source terms](LICENSE-DATA.md) and the [exporter](https://github.com/ProtoAus/WorldofSurf/blob/main/tools/shavit_zones.md).
+For a local CS:S test, back up your zones, enable the timer's JSON plugin, set `shavit_zones_usesql 0` and `shavit_zones_json_folder 1`, then put **one reviewed file** under `addons/sourcemod/data/zones-cstrike/z/<map>.json`. Do not install the whole pack blindly. See [conversion details and per-map warnings](https://raw.githubusercontent.com/ProtoAus/world-of-surf-zones/refs/tags/2026-12-14.2/report.json), [source terms](LICENSE-DATA.md) and the [exporter](https://github.com/ProtoAus/WorldofSurf/blob/main/tools/shavit_zones.md).
 
 Independent collection, not an official timer release. Please [report corrections](https://github.com/ProtoAus/world-of-surf-zones/issues) with map version, timer and affected route.
 
 ## Maps by tier and timer
 
-World of Surf catalogue display tier by exact map name. Unrated means no published tier. Use the map link for native data or the matching timer column for JSON. A dash means the entire route could not be exported.
+World of Surf catalogue display tier by exact map name. Unrated means no published tier. A dash means the entire route could not be exported. Map names link to native files. For direct Shavit JSON links choose the **download table** beside each mode or [search all maps](https://proto.bar/worldofsurf/zones.html).
 
 
 ### Surf (1187)
+
+[Download table: Surf JSON by timer](SURF.md)
 
 
 #### Surf · Tier 1 (147)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`surf_1998`](native/surf_1998.json) | [Box](z/surf_1998.json) | [Box](bhoptimer/z/surf_1998.json)
-[`surf_4am`](native/surf_4am.json) | [Reshaped](z/surf_4am.json) | [Reshaped](bhoptimer/z/surf_4am.json)
-[`surf_4am_css`](native/surf_4am_css.json) | [Reshaped +](z/surf_4am_css.json) | [Reshaped](bhoptimer/z/surf_4am_css.json)
-[`surf_ace`](native/surf_ace.json) | [Reshaped](z/surf_ace.json) | [Reshaped](bhoptimer/z/surf_ace.json)
-[`surf_ace_css`](native/surf_ace_css.json) | [Reshaped +](z/surf_ace_css.json) | [Reshaped](bhoptimer/z/surf_ace_css.json)
-[`surf_aesthetic`](native/surf_aesthetic.json) | [Reshaped +](z/surf_aesthetic.json) | [Reshaped](bhoptimer/z/surf_aesthetic.json)
-[`surf_aircontrol`](native/surf_aircontrol.json) | [Box +](z/surf_aircontrol.json) | [Box](bhoptimer/z/surf_aircontrol.json)
-[`surf_aircontrol_ksf`](native/surf_aircontrol_ksf.json) | [Box](z/surf_aircontrol_ksf.json) | [Box](bhoptimer/z/surf_aircontrol_ksf.json)
-[`surf_akai_final`](native/surf_akai_final.json) | [Box](z/surf_akai_final.json) | [Box](bhoptimer/z/surf_akai_final.json)
-[`surf_andromeda`](native/surf_andromeda.json) | [Box](z/surf_andromeda.json) | [Box](bhoptimer/z/surf_andromeda.json)
-[`surf_andromeda_css`](native/surf_andromeda_css.json) | [Box +](z/surf_andromeda_css.json) | [Box](bhoptimer/z/surf_andromeda_css.json)
-[`surf_anzchamps`](native/surf_anzchamps.json) | [Reshaped +](z/surf_anzchamps.json) | [Reshaped](bhoptimer/z/surf_anzchamps.json)
-[`surf_apollo_css`](native/surf_apollo_css.json) | [Reshaped +](z/surf_apollo_css.json) | [Reshaped](bhoptimer/z/surf_apollo_css.json)
-[`surf_artois`](native/surf_artois.json) | [Box](z/surf_artois.json) | [Box](bhoptimer/z/surf_artois.json)
-[`surf_artois_css`](native/surf_artois_css.json) | [Box +](z/surf_artois_css.json) | [Box](bhoptimer/z/surf_artois_css.json)
-[`surf_aser`](native/surf_aser.json) | [Reshaped](z/surf_aser.json) | [Reshaped](bhoptimer/z/surf_aser.json)
-[`surf_aser_css`](native/surf_aser_css.json) | [Reshaped +](z/surf_aser_css.json) | [Reshaped](bhoptimer/z/surf_aser_css.json)
-[`surf_aura`](native/surf_aura.json) | [Reshaped](z/surf_aura.json) | [Reshaped](bhoptimer/z/surf_aura.json)
-[`surf_aura_css`](native/surf_aura_css.json) | [Reshaped +](z/surf_aura_css.json) | [Reshaped](bhoptimer/z/surf_aura_css.json)
-[`surf_aweles`](native/surf_aweles.json) | [Reshaped +](z/surf_aweles.json) | [Reshaped](bhoptimer/z/surf_aweles.json)
-[`surf_beginner_css`](native/surf_beginner_css.json) | [Box +](z/surf_beginner_css.json) | [Box](bhoptimer/z/surf_beginner_css.json)
-[`surf_benevolent_refix`](native/surf_benevolent_refix.json) | [Reshaped](z/surf_benevolent_refix.json) | [Reshaped](bhoptimer/z/surf_benevolent_refix.json)
-[`surf_beyond`](native/surf_beyond.json) | [Box](z/surf_beyond.json) | [Box](bhoptimer/z/surf_beyond.json)
-[`surf_beyond2`](native/surf_beyond2.json) | [Reshaped](z/surf_beyond2.json) | [Reshaped](bhoptimer/z/surf_beyond2.json)
-[`surf_borderlands_css`](native/surf_borderlands_css.json) | [Box +](z/surf_borderlands_css.json) | [Box](bhoptimer/z/surf_borderlands_css.json)
-[`surf_boreas`](native/surf_boreas.json) | [Reshaped](z/surf_boreas.json) | [Reshaped](bhoptimer/z/surf_boreas.json)
-[`surf_boreas_css`](native/surf_boreas_css.json) | [Reshaped +](z/surf_boreas_css.json) | [Reshaped](bhoptimer/z/surf_boreas_css.json)
-[`surf_botanica`](native/surf_botanica.json) | [Reshaped](z/surf_botanica.json) | [Reshaped](bhoptimer/z/surf_botanica.json)
-[`surf_calycate`](native/surf_calycate.json) | [Reshaped +](z/surf_calycate.json) | [Reshaped](bhoptimer/z/surf_calycate.json)
-[`surf_calycate2`](native/surf_calycate2.json) | [Box](z/surf_calycate2.json) | [Box](bhoptimer/z/surf_calycate2.json)
-[`surf_calycate2_css`](native/surf_calycate2_css.json) | [Box +](z/surf_calycate2_css.json) | [Box](bhoptimer/z/surf_calycate2_css.json)
-[`surf_calycate_ksf`](native/surf_calycate_ksf.json) | [Reshaped](z/surf_calycate_ksf.json) | [Reshaped](bhoptimer/z/surf_calycate_ksf.json)
-[`surf_castle`](native/surf_castle.json) | [Reshaped +](z/surf_castle.json) | [Box](bhoptimer/z/surf_castle.json)
-[`surf_chaos`](native/surf_chaos.json) | [Box +](z/surf_chaos.json) | [Box](bhoptimer/z/surf_chaos.json)
-[`surf_chaos_fix`](native/surf_chaos_fix.json) | [Box](z/surf_chaos_fix.json) | [Box](bhoptimer/z/surf_chaos_fix.json)
-[`surf_citypop`](native/surf_citypop.json) | [Reshaped](z/surf_citypop.json) | [Reshaped](bhoptimer/z/surf_citypop.json)
-[`surf_citypop_css`](native/surf_citypop_css.json) | [Reshaped +](z/surf_citypop_css.json) | [Reshaped](bhoptimer/z/surf_citypop_css.json)
-[`surf_colin_blaster_69000`](native/surf_colin_blaster_69000.json) | — | [Box](bhoptimer/z/surf_colin_blaster_69000.json)
-[`surf_colum_up`](native/surf_colum_up.json) | [Reshaped +](z/surf_colum_up.json) | [Reshaped](bhoptimer/z/surf_colum_up.json)
-[`surf_deathstar`](native/surf_deathstar.json) | [Box](z/surf_deathstar.json) | [Box](bhoptimer/z/surf_deathstar.json)
-[`surf_deathstar_css`](native/surf_deathstar_css.json) | [Box +](z/surf_deathstar_css.json) | [Box](bhoptimer/z/surf_deathstar_css.json)
-[`surf_demise`](native/surf_demise.json) | [Reshaped](z/surf_demise.json) | [Reshaped](bhoptimer/z/surf_demise.json)
-[`surf_demise_css`](native/surf_demise_css.json) | [Reshaped +](z/surf_demise_css.json) | [Reshaped](bhoptimer/z/surf_demise_css.json)
-[`surf_deoa`](native/surf_deoa.json) | [Box +](z/surf_deoa.json) | [Box](bhoptimer/z/surf_deoa.json)
-[`surf_derpis`](native/surf_derpis.json) | — | [Box](bhoptimer/z/surf_derpis.json)
-[`surf_derpis_ksf`](native/surf_derpis_ksf.json) | [Box](z/surf_derpis_ksf.json) | [Box](bhoptimer/z/surf_derpis_ksf.json)
-[`surf_egypt2`](native/surf_egypt2.json) | [Reshaped](z/surf_egypt2.json) | [Box](bhoptimer/z/surf_egypt2.json)
-[`surf_enlightened_ksf`](native/surf_enlightened_ksf.json) | [Reshaped](z/surf_enlightened_ksf.json) | [Reshaped](bhoptimer/z/surf_enlightened_ksf.json)
-[`surf_eternity`](native/surf_eternity.json) | [Reshaped +](z/surf_eternity.json) | [Reshaped](bhoptimer/z/surf_eternity.json)
-[`surf_ferros`](native/surf_ferros.json) | [Reshaped +](z/surf_ferros.json) | [Reshaped](bhoptimer/z/surf_ferros.json)
-[`surf_ferros_css`](native/surf_ferros_css.json) | [Reshaped +](z/surf_ferros_css.json) | [Reshaped](bhoptimer/z/surf_ferros_css.json)
-[`surf_flow_ksf`](native/surf_flow_ksf.json) | — | [Reshaped](bhoptimer/z/surf_flow_ksf.json)
-[`surf_forgotten`](native/surf_forgotten.json) | [Reshaped](z/surf_forgotten.json) | [Reshaped](bhoptimer/z/surf_forgotten.json)
-[`surf_forgotten_css`](native/surf_forgotten_css.json) | [Reshaped +](z/surf_forgotten_css.json) | [Reshaped](bhoptimer/z/surf_forgotten_css.json)
-[`surf_fornax`](native/surf_fornax.json) | [Reshaped](z/surf_fornax.json) | [Reshaped](bhoptimer/z/surf_fornax.json)
-[`surf_fornax_css`](native/surf_fornax_css.json) | [Reshaped +](z/surf_fornax_css.json) | [Reshaped](bhoptimer/z/surf_fornax_css.json)
-[`surf_frost_css`](native/surf_frost_css.json) | — | [Reshaped](bhoptimer/z/surf_frost_css.json)
-[`surf_funhouse_v1`](native/surf_funhouse_v1.json) | [Box](z/surf_funhouse_v1.json) | [Box](bhoptimer/z/surf_funhouse_v1.json)
-[`surf_garden`](native/surf_garden.json) | [Box](z/surf_garden.json) | [Box](bhoptimer/z/surf_garden.json)
-[`surf_garden_css`](native/surf_garden_css.json) | [Box +](z/surf_garden_css.json) | [Box](bhoptimer/z/surf_garden_css.json)
-[`surf_gradient`](native/surf_gradient.json) | [Reshaped](z/surf_gradient.json) | [Reshaped](bhoptimer/z/surf_gradient.json)
-[`surf_gradient_css`](native/surf_gradient_css.json) | [Reshaped +](z/surf_gradient_css.json) | [Reshaped](bhoptimer/z/surf_gradient_css.json)
-[`surf_het`](native/surf_het.json) | [Reshaped +](z/surf_het.json) | [Reshaped](bhoptimer/z/surf_het.json)
-[`surf_hourglass`](native/surf_hourglass.json) | [Reshaped](z/surf_hourglass.json) | [Reshaped](bhoptimer/z/surf_hourglass.json)
-[`surf_hourglass_css`](native/surf_hourglass_css.json) | [Reshaped +](z/surf_hourglass_css.json) | [Reshaped](bhoptimer/z/surf_hourglass_css.json)
-[`surf_how2surf`](native/surf_how2surf.json) | — | [Box](bhoptimer/z/surf_how2surf.json)
-[`surf_kepler`](native/surf_kepler.json) | [Reshaped](z/surf_kepler.json) | [Reshaped](bhoptimer/z/surf_kepler.json)
-[`surf_kepler_css`](native/surf_kepler_css.json) | [Reshaped +](z/surf_kepler_css.json) | [Reshaped](bhoptimer/z/surf_kepler_css.json)
-[`surf_kitsune`](native/surf_kitsune.json) | — | [Reshaped](bhoptimer/z/surf_kitsune.json)
-[`surf_kitsune_css`](native/surf_kitsune_css.json) | — | [Reshaped](bhoptimer/z/surf_kitsune_css.json)
-[`surf_lament`](native/surf_lament.json) | [Reshaped +](z/surf_lament.json) | [Reshaped](bhoptimer/z/surf_lament.json)
-[`surf_lament_ksf`](native/surf_lament_ksf.json) | [Reshaped](z/surf_lament_ksf.json) | [Reshaped](bhoptimer/z/surf_lament_ksf.json)
-[`surf_leet_xl_beta7z`](native/surf_leet_xl_beta7z.json) | [Box](z/surf_leet_xl_beta7z.json) | [Box](bhoptimer/z/surf_leet_xl_beta7z.json)
-[`surf_leet_xl_beta7z_css`](native/surf_leet_xl_beta7z_css.json) | [Box +](z/surf_leet_xl_beta7z_css.json) | [Box](bhoptimer/z/surf_leet_xl_beta7z_css.json)
-[`surf_legends`](native/surf_legends.json) | [Reshaped](z/surf_legends.json) | [Reshaped](bhoptimer/z/surf_legends.json)
-[`surf_legends_css`](native/surf_legends_css.json) | [Reshaped +](z/surf_legends_css.json) | [Reshaped](bhoptimer/z/surf_legends_css.json)
-[`surf_lessons`](native/surf_lessons.json) | [Reshaped](z/surf_lessons.json) | [Reshaped](bhoptimer/z/surf_lessons.json)
-[`surf_lessons_css`](native/surf_lessons_css.json) | [Reshaped +](z/surf_lessons_css.json) | [Reshaped](bhoptimer/z/surf_lessons_css.json)
-[`surf_listless`](native/surf_listless.json) | [Reshaped +](z/surf_listless.json) | [Reshaped](bhoptimer/z/surf_listless.json)
-[`surf_listless_ksf`](native/surf_listless_ksf.json) | [Reshaped](z/surf_listless_ksf.json) | [Reshaped](bhoptimer/z/surf_listless_ksf.json)
-[`surf_lovetunnel`](native/surf_lovetunnel.json) | [Box](z/surf_lovetunnel.json) | [Box](bhoptimer/z/surf_lovetunnel.json)
-[`surf_lovetunnel_css`](native/surf_lovetunnel_css.json) | [Box +](z/surf_lovetunnel_css.json) | [Box](bhoptimer/z/surf_lovetunnel_css.json)
-[`surf_lux`](native/surf_lux.json) | [Box](z/surf_lux.json) | [Box](bhoptimer/z/surf_lux.json)
-[`surf_lux_css`](native/surf_lux_css.json) | [Box +](z/surf_lux_css.json) | [Box](bhoptimer/z/surf_lux_css.json)
-[`surf_me_css`](native/surf_me_css.json) | [Reshaped +](z/surf_me_css.json) | [Reshaped](bhoptimer/z/surf_me_css.json)
-[`surf_mesa`](native/surf_mesa.json) | [Reshaped +](z/surf_mesa.json) | [Reshaped](bhoptimer/z/surf_mesa.json)
-[`surf_mesa_fixed`](native/surf_mesa_fixed.json) | [Reshaped](z/surf_mesa_fixed.json) | [Reshaped](bhoptimer/z/surf_mesa_fixed.json)
-[`surf_mesa_revo`](native/surf_mesa_revo.json) | [Reshaped +](z/surf_mesa_revo.json) | [Reshaped](bhoptimer/z/surf_mesa_revo.json)
-[`surf_minuet`](native/surf_minuet.json) | [Reshaped +](z/surf_minuet.json) | [Reshaped](bhoptimer/z/surf_minuet.json)
-[`surf_minuet_ksf`](native/surf_minuet_ksf.json) | [Reshaped](z/surf_minuet_ksf.json) | [Reshaped](bhoptimer/z/surf_minuet_ksf.json)
-[`surf_mom`](native/surf_mom.json) | — | [Box](bhoptimer/z/surf_mom.json)
-[`surf_mom_fix`](native/surf_mom_fix.json) | — | [Box](bhoptimer/z/surf_mom_fix.json)
-[`surf_n_turf`](native/surf_n_turf.json) | [Reshaped](z/surf_n_turf.json) | —
-[`surf_n_turf_css`](native/surf_n_turf_css.json) | [Reshaped +](z/surf_n_turf_css.json) | —
-[`surf_network2008_final`](native/surf_network2008_final.json) | [Box](z/surf_network2008_final.json) | [Box](bhoptimer/z/surf_network2008_final.json)
-[`surf_nuclear`](native/surf_nuclear.json) | [Reshaped](z/surf_nuclear.json) | [Reshaped](bhoptimer/z/surf_nuclear.json)
-[`surf_nuclear_css`](native/surf_nuclear_css.json) | [Reshaped +](z/surf_nuclear_css.json) | [Reshaped](bhoptimer/z/surf_nuclear_css.json)
-[`surf_nyx`](native/surf_nyx.json) | [Box](z/surf_nyx.json) | [Box](bhoptimer/z/surf_nyx.json)
-[`surf_nyx_css`](native/surf_nyx_css.json) | [Box +](z/surf_nyx_css.json) | [Box](bhoptimer/z/surf_nyx_css.json)
-[`surf_pantheon`](native/surf_pantheon.json) | [Reshaped](z/surf_pantheon.json) | [Reshaped](bhoptimer/z/surf_pantheon.json)
-[`surf_pantheon_css`](native/surf_pantheon_css.json) | [Reshaped +](z/surf_pantheon_css.json) | [Reshaped](bhoptimer/z/surf_pantheon_css.json)
-[`surf_pools`](native/surf_pools.json) | [Reshaped +](z/surf_pools.json) | [Reshaped](bhoptimer/z/surf_pools.json)
-[`surf_pools_css`](native/surf_pools_css.json) | [Reshaped +](z/surf_pools_css.json) | [Reshaped](bhoptimer/z/surf_pools_css.json)
-[`surf_pox`](native/surf_pox.json) | [Box](z/surf_pox.json) | [Box](bhoptimer/z/surf_pox.json)
-[`surf_pox_css`](native/surf_pox_css.json) | [Box +](z/surf_pox_css.json) | [Box](bhoptimer/z/surf_pox_css.json)
-[`surf_prelude`](native/surf_prelude.json) | [Reshaped +](z/surf_prelude.json) | [Reshaped](bhoptimer/z/surf_prelude.json)
-[`surf_prelude_fix`](native/surf_prelude_fix.json) | [Reshaped](z/surf_prelude_fix.json) | [Reshaped](bhoptimer/z/surf_prelude_fix.json)
-[`surf_prime_time_r3vamp`](native/surf_prime_time_r3vamp.json) | [Box](z/surf_prime_time_r3vamp.json) | [Box](bhoptimer/z/surf_prime_time_r3vamp.json)
-[`surf_r-ne`](native/surf_r-ne.json) | [Reshaped +](z/surf_r-ne.json) | [Reshaped](bhoptimer/z/surf_r-ne.json)
-[`surf_r-ne_css`](native/surf_r-ne_css.json) | [Reshaped +](z/surf_r-ne_css.json) | [Reshaped](bhoptimer/z/surf_r-ne_css.json)
-[`surf_race`](native/surf_race.json) | [Reshaped +](z/surf_race.json) | [Reshaped](bhoptimer/z/surf_race.json)
-[`surf_rebel_resistance_final3`](native/surf_rebel_resistance_final3.json) | [Box](z/surf_rebel_resistance_final3.json) | [Box](bhoptimer/z/surf_rebel_resistance_final3.json)
-[`surf_rebel_scaz`](native/surf_rebel_scaz.json) | [Reshaped +](z/surf_rebel_scaz.json) | [Reshaped](bhoptimer/z/surf_rebel_scaz.json)
-[`surf_rebel_scaz_ksf`](native/surf_rebel_scaz_ksf.json) | [Reshaped](z/surf_rebel_scaz_ksf.json) | [Reshaped](bhoptimer/z/surf_rebel_scaz_ksf.json)
-[`surf_reytx`](native/surf_reytx.json) | [Box +](z/surf_reytx.json) | [Box](bhoptimer/z/surf_reytx.json)
-[`surf_santorini`](native/surf_santorini.json) | [Reshaped +](z/surf_santorini.json) | [Reshaped](bhoptimer/z/surf_santorini.json)
-[`surf_santorini_ksf`](native/surf_santorini_ksf.json) | [Reshaped](z/surf_santorini_ksf.json) | [Reshaped](bhoptimer/z/surf_santorini_ksf.json)
-[`surf_satellite`](native/surf_satellite.json) | [Reshaped +](z/surf_satellite.json) | [Reshaped](bhoptimer/z/surf_satellite.json)
-[`surf_satellite_fix`](native/surf_satellite_fix.json) | [Reshaped](z/surf_satellite_fix.json) | [Reshaped](bhoptimer/z/surf_satellite_fix.json)
-[`surf_school`](native/surf_school.json) | [Reshaped +](z/surf_school.json) | [Reshaped](bhoptimer/z/surf_school.json)
-[`surf_school_fix`](native/surf_school_fix.json) | [Reshaped](z/surf_school_fix.json) | [Reshaped](bhoptimer/z/surf_school_fix.json)
-[`surf_skyhaven`](native/surf_skyhaven.json) | [Reshaped +](z/surf_skyhaven.json) | [Reshaped](bhoptimer/z/surf_skyhaven.json)
-[`surf_sodacity`](native/surf_sodacity.json) | [Reshaped](z/surf_sodacity.json) | [Reshaped](bhoptimer/z/surf_sodacity.json)
-[`surf_sodacity_css`](native/surf_sodacity_css.json) | [Reshaped +](z/surf_sodacity_css.json) | [Reshaped](bhoptimer/z/surf_sodacity_css.json)
-[`surf_sofia`](native/surf_sofia.json) | — | [Reshaped](bhoptimer/z/surf_sofia.json)
-[`surf_sofia_fix`](native/surf_sofia_fix.json) | — | [Reshaped](bhoptimer/z/surf_sofia_fix.json)
-[`surf_spaceracer`](native/surf_spaceracer.json) | [Reshaped +](z/surf_spaceracer.json) | [Reshaped](bhoptimer/z/surf_spaceracer.json)
-[`surf_summit`](native/surf_summit.json) | [Reshaped](z/surf_summit.json) | [Reshaped](bhoptimer/z/surf_summit.json)
-[`surf_summit_css`](native/surf_summit_css.json) | [Reshaped +](z/surf_summit_css.json) | [Reshaped](bhoptimer/z/surf_summit_css.json)
-[`surf_sundown`](native/surf_sundown.json) | [Reshaped](z/surf_sundown.json) | [Box](bhoptimer/z/surf_sundown.json)
-[`surf_surreal`](native/surf_surreal.json) | [Reshaped +](z/surf_surreal.json) | [Reshaped](bhoptimer/z/surf_surreal.json)
-[`surf_surreal_css`](native/surf_surreal_css.json) | [Reshaped +](z/surf_surreal_css.json) | [Reshaped](bhoptimer/z/surf_surreal_css.json)
-[`surf_tendies`](native/surf_tendies.json) | [Box](z/surf_tendies.json) | [Box](bhoptimer/z/surf_tendies.json)
-[`surf_themeless`](native/surf_themeless.json) | [Reshaped +](z/surf_themeless.json) | [Reshaped](bhoptimer/z/surf_themeless.json)
-[`surf_trance`](native/surf_trance.json) | [Reshaped](z/surf_trance.json) | [Reshaped](bhoptimer/z/surf_trance.json)
-[`surf_trance_css`](native/surf_trance_css.json) | [Reshaped +](z/surf_trance_css.json) | [Reshaped](bhoptimer/z/surf_trance_css.json)
-[`surf_utopia`](native/surf_utopia.json) | [Reshaped +](z/surf_utopia.json) | [Reshaped](bhoptimer/z/surf_utopia.json)
-[`surf_utopia_njv`](native/surf_utopia_njv.json) | [Reshaped](z/surf_utopia_njv.json) | [Reshaped](bhoptimer/z/surf_utopia_njv.json)
-[`surf_void`](native/surf_void.json) | [Reshaped](z/surf_void.json) | [Box](bhoptimer/z/surf_void.json)
-[`surf_void_css`](native/surf_void_css.json) | [Reshaped +](z/surf_void_css.json) | [Box](bhoptimer/z/surf_void_css.json)
-[`surf_voyager`](native/surf_voyager.json) | [Reshaped +](z/surf_voyager.json) | [Reshaped](bhoptimer/z/surf_voyager.json)
-[`surf_whiteout_css`](native/surf_whiteout_css.json) | [Reshaped +](z/surf_whiteout_css.json) | [Reshaped](bhoptimer/z/surf_whiteout_css.json)
-[`surf_year3000`](native/surf_year3000.json) | [Reshaped](z/surf_year3000.json) | [Reshaped](bhoptimer/z/surf_year3000.json)
-[`surf_year3000_css`](native/surf_year3000_css.json) | [Reshaped +](z/surf_year3000_css.json) | [Reshaped](bhoptimer/z/surf_year3000_css.json)
-[`surf_zae_css`](native/surf_zae_css.json) | [Box +](z/surf_zae_css.json) | [Box](bhoptimer/z/surf_zae_css.json)
-[`surf_zoomathon`](native/surf_zoomathon.json) | [Reshaped](z/surf_zoomathon.json) | [Reshaped](bhoptimer/z/surf_zoomathon.json)
-[`surf_zoomathon_css`](native/surf_zoomathon_css.json) | [Reshaped +](z/surf_zoomathon_css.json) | [Reshaped](bhoptimer/z/surf_zoomathon_css.json)
+[`surf_1998`](native/surf_1998.json) | Box | Box
+[`surf_4am`](native/surf_4am.json) | Reshaped | Reshaped
+[`surf_4am_css`](native/surf_4am_css.json) | Reshaped + | Reshaped
+[`surf_ace`](native/surf_ace.json) | Reshaped | Reshaped
+[`surf_ace_css`](native/surf_ace_css.json) | Reshaped + | Reshaped
+[`surf_aesthetic`](native/surf_aesthetic.json) | Reshaped + | Reshaped
+[`surf_aircontrol`](native/surf_aircontrol.json) | Box + | Box
+[`surf_aircontrol_ksf`](native/surf_aircontrol_ksf.json) | Box | Box
+[`surf_akai_final`](native/surf_akai_final.json) | Box | Box
+[`surf_andromeda`](native/surf_andromeda.json) | Box | Box
+[`surf_andromeda_css`](native/surf_andromeda_css.json) | Box + | Box
+[`surf_anzchamps`](native/surf_anzchamps.json) | Reshaped + | Reshaped
+[`surf_apollo_css`](native/surf_apollo_css.json) | Reshaped + | Reshaped
+[`surf_artois`](native/surf_artois.json) | Box | Box
+[`surf_artois_css`](native/surf_artois_css.json) | Box + | Box
+[`surf_aser`](native/surf_aser.json) | Reshaped | Reshaped
+[`surf_aser_css`](native/surf_aser_css.json) | Reshaped + | Reshaped
+[`surf_aura`](native/surf_aura.json) | Reshaped | Reshaped
+[`surf_aura_css`](native/surf_aura_css.json) | Reshaped + | Reshaped
+[`surf_aweles`](native/surf_aweles.json) | Reshaped + | Reshaped
+[`surf_beginner_css`](native/surf_beginner_css.json) | Box + | Box
+[`surf_benevolent_refix`](native/surf_benevolent_refix.json) | Reshaped | Reshaped
+[`surf_beyond`](native/surf_beyond.json) | Box | Box
+[`surf_beyond2`](native/surf_beyond2.json) | Reshaped | Reshaped
+[`surf_borderlands_css`](native/surf_borderlands_css.json) | Box + | Box
+[`surf_boreas`](native/surf_boreas.json) | Reshaped | Reshaped
+[`surf_boreas_css`](native/surf_boreas_css.json) | Reshaped + | Reshaped
+[`surf_botanica`](native/surf_botanica.json) | Reshaped | Reshaped
+[`surf_calycate`](native/surf_calycate.json) | Reshaped + | Reshaped
+[`surf_calycate2`](native/surf_calycate2.json) | Box | Box
+[`surf_calycate2_css`](native/surf_calycate2_css.json) | Box + | Box
+[`surf_calycate_ksf`](native/surf_calycate_ksf.json) | Reshaped | Reshaped
+[`surf_castle`](native/surf_castle.json) | Reshaped + | Box
+[`surf_chaos`](native/surf_chaos.json) | Box + | Box
+[`surf_chaos_fix`](native/surf_chaos_fix.json) | Box | Box
+[`surf_citypop`](native/surf_citypop.json) | Reshaped | Reshaped
+[`surf_citypop_css`](native/surf_citypop_css.json) | Reshaped + | Reshaped
+[`surf_colin_blaster_69000`](native/surf_colin_blaster_69000.json) | — | Box
+[`surf_colum_up`](native/surf_colum_up.json) | Reshaped + | Reshaped
+[`surf_deathstar`](native/surf_deathstar.json) | Box | Box
+[`surf_deathstar_css`](native/surf_deathstar_css.json) | Box + | Box
+[`surf_demise`](native/surf_demise.json) | Reshaped | Reshaped
+[`surf_demise_css`](native/surf_demise_css.json) | Reshaped + | Reshaped
+[`surf_deoa`](native/surf_deoa.json) | Box + | Box
+[`surf_derpis`](native/surf_derpis.json) | — | Box
+[`surf_derpis_ksf`](native/surf_derpis_ksf.json) | Box | Box
+[`surf_egypt2`](native/surf_egypt2.json) | Reshaped | Box
+[`surf_enlightened_ksf`](native/surf_enlightened_ksf.json) | Reshaped | Reshaped
+[`surf_eternity`](native/surf_eternity.json) | Reshaped + | Reshaped
+[`surf_ferros`](native/surf_ferros.json) | Reshaped + | Reshaped
+[`surf_ferros_css`](native/surf_ferros_css.json) | Reshaped + | Reshaped
+[`surf_flow_ksf`](native/surf_flow_ksf.json) | — | Reshaped
+[`surf_forgotten`](native/surf_forgotten.json) | Reshaped | Reshaped
+[`surf_forgotten_css`](native/surf_forgotten_css.json) | Reshaped + | Reshaped
+[`surf_fornax`](native/surf_fornax.json) | Reshaped | Reshaped
+[`surf_fornax_css`](native/surf_fornax_css.json) | Reshaped + | Reshaped
+[`surf_frost_css`](native/surf_frost_css.json) | — | Reshaped
+[`surf_funhouse_v1`](native/surf_funhouse_v1.json) | Box | Box
+[`surf_garden`](native/surf_garden.json) | Box | Box
+[`surf_garden_css`](native/surf_garden_css.json) | Box + | Box
+[`surf_gradient`](native/surf_gradient.json) | Reshaped | Reshaped
+[`surf_gradient_css`](native/surf_gradient_css.json) | Reshaped + | Reshaped
+[`surf_het`](native/surf_het.json) | Reshaped + | Reshaped
+[`surf_hourglass`](native/surf_hourglass.json) | Reshaped | Reshaped
+[`surf_hourglass_css`](native/surf_hourglass_css.json) | Reshaped + | Reshaped
+[`surf_how2surf`](native/surf_how2surf.json) | — | Box
+[`surf_kepler`](native/surf_kepler.json) | Reshaped | Reshaped
+[`surf_kepler_css`](native/surf_kepler_css.json) | Reshaped + | Reshaped
+[`surf_kitsune`](native/surf_kitsune.json) | — | Reshaped
+[`surf_kitsune_css`](native/surf_kitsune_css.json) | — | Reshaped
+[`surf_lament`](native/surf_lament.json) | Reshaped + | Reshaped
+[`surf_lament_ksf`](native/surf_lament_ksf.json) | Reshaped | Reshaped
+[`surf_leet_xl_beta7z`](native/surf_leet_xl_beta7z.json) | Box | Box
+[`surf_leet_xl_beta7z_css`](native/surf_leet_xl_beta7z_css.json) | Box + | Box
+[`surf_legends`](native/surf_legends.json) | Reshaped | Reshaped
+[`surf_legends_css`](native/surf_legends_css.json) | Reshaped + | Reshaped
+[`surf_lessons`](native/surf_lessons.json) | Reshaped | Reshaped
+[`surf_lessons_css`](native/surf_lessons_css.json) | Reshaped + | Reshaped
+[`surf_listless`](native/surf_listless.json) | Reshaped + | Reshaped
+[`surf_listless_ksf`](native/surf_listless_ksf.json) | Reshaped | Reshaped
+[`surf_lovetunnel`](native/surf_lovetunnel.json) | Box | Box
+[`surf_lovetunnel_css`](native/surf_lovetunnel_css.json) | Box + | Box
+[`surf_lux`](native/surf_lux.json) | Box | Box
+[`surf_lux_css`](native/surf_lux_css.json) | Box + | Box
+[`surf_me_css`](native/surf_me_css.json) | Reshaped + | Reshaped
+[`surf_mesa`](native/surf_mesa.json) | Reshaped + | Reshaped
+[`surf_mesa_fixed`](native/surf_mesa_fixed.json) | Reshaped | Reshaped
+[`surf_mesa_revo`](native/surf_mesa_revo.json) | Reshaped + | Reshaped
+[`surf_minuet`](native/surf_minuet.json) | Reshaped + | Reshaped
+[`surf_minuet_ksf`](native/surf_minuet_ksf.json) | Reshaped | Reshaped
+[`surf_mom`](native/surf_mom.json) | — | Box
+[`surf_mom_fix`](native/surf_mom_fix.json) | — | Box
+[`surf_n_turf`](native/surf_n_turf.json) | Reshaped | —
+[`surf_n_turf_css`](native/surf_n_turf_css.json) | Reshaped + | —
+[`surf_network2008_final`](native/surf_network2008_final.json) | Box | Box
+[`surf_nuclear`](native/surf_nuclear.json) | Reshaped | Reshaped
+[`surf_nuclear_css`](native/surf_nuclear_css.json) | Reshaped + | Reshaped
+[`surf_nyx`](native/surf_nyx.json) | Box | Box
+[`surf_nyx_css`](native/surf_nyx_css.json) | Box + | Box
+[`surf_pantheon`](native/surf_pantheon.json) | Reshaped | Reshaped
+[`surf_pantheon_css`](native/surf_pantheon_css.json) | Reshaped + | Reshaped
+[`surf_pools`](native/surf_pools.json) | Reshaped + | Reshaped
+[`surf_pools_css`](native/surf_pools_css.json) | Reshaped + | Reshaped
+[`surf_pox`](native/surf_pox.json) | Box | Box
+[`surf_pox_css`](native/surf_pox_css.json) | Box + | Box
+[`surf_prelude`](native/surf_prelude.json) | Reshaped + | Reshaped
+[`surf_prelude_fix`](native/surf_prelude_fix.json) | Reshaped | Reshaped
+[`surf_prime_time_r3vamp`](native/surf_prime_time_r3vamp.json) | Box | Box
+[`surf_r-ne`](native/surf_r-ne.json) | Reshaped + | Reshaped
+[`surf_r-ne_css`](native/surf_r-ne_css.json) | Reshaped + | Reshaped
+[`surf_race`](native/surf_race.json) | Reshaped + | Reshaped
+[`surf_rebel_resistance_final3`](native/surf_rebel_resistance_final3.json) | Box | Box
+[`surf_rebel_scaz`](native/surf_rebel_scaz.json) | Reshaped + | Reshaped
+[`surf_rebel_scaz_ksf`](native/surf_rebel_scaz_ksf.json) | Reshaped | Reshaped
+[`surf_reytx`](native/surf_reytx.json) | Box + | Box
+[`surf_santorini`](native/surf_santorini.json) | Reshaped + | Reshaped
+[`surf_santorini_ksf`](native/surf_santorini_ksf.json) | Reshaped | Reshaped
+[`surf_satellite`](native/surf_satellite.json) | Reshaped + | Reshaped
+[`surf_satellite_fix`](native/surf_satellite_fix.json) | Reshaped | Reshaped
+[`surf_school`](native/surf_school.json) | Reshaped + | Reshaped
+[`surf_school_fix`](native/surf_school_fix.json) | Reshaped | Reshaped
+[`surf_skyhaven`](native/surf_skyhaven.json) | Reshaped + | Reshaped
+[`surf_sodacity`](native/surf_sodacity.json) | Reshaped | Reshaped
+[`surf_sodacity_css`](native/surf_sodacity_css.json) | Reshaped + | Reshaped
+[`surf_sofia`](native/surf_sofia.json) | — | Reshaped
+[`surf_sofia_fix`](native/surf_sofia_fix.json) | — | Reshaped
+[`surf_spaceracer`](native/surf_spaceracer.json) | Reshaped + | Reshaped
+[`surf_summit`](native/surf_summit.json) | Reshaped | Reshaped
+[`surf_summit_css`](native/surf_summit_css.json) | Reshaped + | Reshaped
+[`surf_sundown`](native/surf_sundown.json) | Reshaped | Box
+[`surf_surreal`](native/surf_surreal.json) | Reshaped + | Reshaped
+[`surf_surreal_css`](native/surf_surreal_css.json) | Reshaped + | Reshaped
+[`surf_tendies`](native/surf_tendies.json) | Box | Box
+[`surf_themeless`](native/surf_themeless.json) | Reshaped + | Reshaped
+[`surf_trance`](native/surf_trance.json) | Reshaped | Reshaped
+[`surf_trance_css`](native/surf_trance_css.json) | Reshaped + | Reshaped
+[`surf_utopia`](native/surf_utopia.json) | Reshaped + | Reshaped
+[`surf_utopia_njv`](native/surf_utopia_njv.json) | Reshaped | Reshaped
+[`surf_void`](native/surf_void.json) | Reshaped | Box
+[`surf_void_css`](native/surf_void_css.json) | Reshaped + | Box
+[`surf_voyager`](native/surf_voyager.json) | Reshaped + | Reshaped
+[`surf_whiteout_css`](native/surf_whiteout_css.json) | Reshaped + | Reshaped
+[`surf_year3000`](native/surf_year3000.json) | Reshaped | Reshaped
+[`surf_year3000_css`](native/surf_year3000_css.json) | Reshaped + | Reshaped
+[`surf_zae_css`](native/surf_zae_css.json) | Box + | Box
+[`surf_zoomathon`](native/surf_zoomathon.json) | Reshaped | Reshaped
+[`surf_zoomathon_css`](native/surf_zoomathon_css.json) | Reshaped + | Reshaped
 
 #### Surf · Tier 2 (268)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`surf_004_fix`](native/surf_004_fix.json) | [Box](z/surf_004_fix.json) | [Box](bhoptimer/z/surf_004_fix.json)
-[`surf_2pacisalive`](native/surf_2pacisalive.json) | — | [Reshaped](bhoptimer/z/surf_2pacisalive.json)
-[`surf_2pacisalive_css`](native/surf_2pacisalive_css.json) | — | [Reshaped](bhoptimer/z/surf_2pacisalive_css.json)
-[`surf_3`](native/surf_3.json) | [Reshaped +](z/surf_3.json) | [Reshaped](bhoptimer/z/surf_3.json)
-[`surf_4head`](native/surf_4head.json) | [Reshaped](z/surf_4head.json) | [Reshaped](bhoptimer/z/surf_4head.json)
-[`surf_4head_css`](native/surf_4head_css.json) | [Reshaped +](z/surf_4head_css.json) | [Reshaped](bhoptimer/z/surf_4head_css.json)
-[`surf_6`](native/surf_6.json) | [Reshaped](z/surf_6.json) | [Reshaped](bhoptimer/z/surf_6.json)
-[`surf_6_css`](native/surf_6_css.json) | [Reshaped +](z/surf_6_css.json) | [Reshaped](bhoptimer/z/surf_6_css.json)
-[`surf_8bit`](native/surf_8bit.json) | [Box](z/surf_8bit.json) | [Box](bhoptimer/z/surf_8bit.json)
-[`surf_8bit_css`](native/surf_8bit_css.json) | [Box +](z/surf_8bit_css.json) | [Box](bhoptimer/z/surf_8bit_css.json)
-[`surf_abandoned`](native/surf_abandoned.json) | [Box](z/surf_abandoned.json) | [Box](bhoptimer/z/surf_abandoned.json)
-[`surf_activation`](native/surf_activation.json) | [Reshaped](z/surf_activation.json) | [Reshaped](bhoptimer/z/surf_activation.json)
-[`surf_aether`](native/surf_aether.json) | [Box +](z/surf_aether.json) | [Box](bhoptimer/z/surf_aether.json)
-[`surf_aether_css`](native/surf_aether_css.json) | [Box +](z/surf_aether_css.json) | [Box](bhoptimer/z/surf_aether_css.json)
-[`surf_affliction`](native/surf_affliction.json) | [Reshaped +](z/surf_affliction.json) | —
-[`surf_affliction_css`](native/surf_affliction_css.json) | [Reshaped +](z/surf_affliction_css.json) | —
-[`surf_agony`](native/surf_agony.json) | [Reshaped +](z/surf_agony.json) | [Reshaped](bhoptimer/z/surf_agony.json)
-[`surf_agony_css`](native/surf_agony_css.json) | [Reshaped +](z/surf_agony_css.json) | [Reshaped](bhoptimer/z/surf_agony_css.json)
-[`surf_annoyance`](native/surf_annoyance.json) | [Box +](z/surf_annoyance.json) | [Box](bhoptimer/z/surf_annoyance.json)
-[`surf_annoyance_njv`](native/surf_annoyance_njv.json) | [Box +](z/surf_annoyance_njv.json) | [Box](bhoptimer/z/surf_annoyance_njv.json)
-[`surf_anoobis`](native/surf_anoobis.json) | [Reshaped +](z/surf_anoobis.json) | —
-[`surf_anoobis_css`](native/surf_anoobis_css.json) | [Reshaped +](z/surf_anoobis_css.json) | —
-[`surf_anzchamps_css`](native/surf_anzchamps_css.json) | [Reshaped +](z/surf_anzchamps_css.json) | [Reshaped](bhoptimer/z/surf_anzchamps_css.json)
-[`surf_apollo`](native/surf_apollo.json) | [Reshaped](z/surf_apollo.json) | [Reshaped](bhoptimer/z/surf_apollo.json)
-[`surf_aqua`](native/surf_aqua.json) | [Box +](z/surf_aqua.json) | [Box](bhoptimer/z/surf_aqua.json)
-[`surf_aqua_fix`](native/surf_aqua_fix.json) | [Box +](z/surf_aqua_fix.json) | [Box](bhoptimer/z/surf_aqua_fix.json)
-[`surf_aquaflow`](native/surf_aquaflow.json) | — | [Reshaped](bhoptimer/z/surf_aquaflow.json)
-[`surf_arcade`](native/surf_arcade.json) | [Reshaped +](z/surf_arcade.json) | [Reshaped](bhoptimer/z/surf_arcade.json)
-[`surf_arcade_css`](native/surf_arcade_css.json) | [Reshaped +](z/surf_arcade_css.json) | [Reshaped](bhoptimer/z/surf_arcade_css.json)
-[`surf_ardon`](native/surf_ardon.json) | [Reshaped +](z/surf_ardon.json) | [Reshaped](bhoptimer/z/surf_ardon.json)
-[`surf_ardon_fix`](native/surf_ardon_fix.json) | [Reshaped +](z/surf_ardon_fix.json) | [Reshaped](bhoptimer/z/surf_ardon_fix.json)
-[`surf_autumn_fix`](native/surf_autumn_fix.json) | [Box +](z/surf_autumn_fix.json) | [Box](bhoptimer/z/surf_autumn_fix.json)
-[`surf_beginner`](native/surf_beginner.json) | [Box](z/surf_beginner.json) | [Box](bhoptimer/z/surf_beginner.json)
-[`surf_beginner2`](native/surf_beginner2.json) | — | [Box](bhoptimer/z/surf_beginner2.json)
-[`surf_beginner2_css`](native/surf_beginner2_css.json) | — | [Box](bhoptimer/z/surf_beginner2_css.json)
-[`surf_believe`](native/surf_believe.json) | [Reshaped +](z/surf_believe.json) | [Reshaped](bhoptimer/z/surf_believe.json)
-[`surf_believe_css`](native/surf_believe_css.json) | [Reshaped +](z/surf_believe_css.json) | [Reshaped](bhoptimer/z/surf_believe_css.json)
-[`surf_benevolent`](native/surf_benevolent.json) | [Reshaped +](z/surf_benevolent.json) | [Reshaped](bhoptimer/z/surf_benevolent.json)
-[`surf_beverages_remix`](native/surf_beverages_remix.json) | [Reshaped +](z/surf_beverages_remix.json) | [Reshaped](bhoptimer/z/surf_beverages_remix.json)
-[`surf_bewatermyfriend`](native/surf_bewatermyfriend.json) | — | [Reshaped](bhoptimer/z/surf_bewatermyfriend.json)
-[`surf_bluewall_v2`](native/surf_bluewall_v2.json) | [Box +](z/surf_bluewall_v2.json) | [Box](bhoptimer/z/surf_bluewall_v2.json)
-[`surf_boogie_woogie_css`](native/surf_boogie_woogie_css.json) | [Reshaped +](z/surf_boogie_woogie_css.json) | [Reshaped](bhoptimer/z/surf_boogie_woogie_css.json)
-[`surf_borderlands`](native/surf_borderlands.json) | [Box](z/surf_borderlands.json) | [Box](bhoptimer/z/surf_borderlands.json)
-[`surf_caged`](native/surf_caged.json) | [Reshaped +](z/surf_caged.json) | [Reshaped](bhoptimer/z/surf_caged.json)
-[`surf_calzone`](native/surf_calzone.json) | [Reshaped +](z/surf_calzone.json) | [Reshaped](bhoptimer/z/surf_calzone.json)
-[`surf_calzone_css`](native/surf_calzone_css.json) | [Reshaped +](z/surf_calzone_css.json) | [Reshaped](bhoptimer/z/surf_calzone_css.json)
-[`surf_classics`](native/surf_classics.json) | — | [Reshaped](bhoptimer/z/surf_classics.json)
-[`surf_classics2`](native/surf_classics2.json) | — | [Reshaped](bhoptimer/z/surf_classics2.json)
-[`surf_classics_css`](native/surf_classics_css.json) | — | [Reshaped](bhoptimer/z/surf_classics_css.json)
-[`surf_colors`](native/surf_colors.json) | [Reshaped +](z/surf_colors.json) | [Reshaped](bhoptimer/z/surf_colors.json)
-[`surf_concreteideas`](native/surf_concreteideas.json) | [Box +](z/surf_concreteideas.json) | [Box](bhoptimer/z/surf_concreteideas.json)
-[`surf_crzyfrog_reloaded`](native/surf_crzyfrog_reloaded.json) | [Reshaped +](z/surf_crzyfrog_reloaded.json) | [Reshaped](bhoptimer/z/surf_crzyfrog_reloaded.json)
-[`surf_cyberwave`](native/surf_cyberwave.json) | [Box +](z/surf_cyberwave.json) | [Box](bhoptimer/z/surf_cyberwave.json)
-[`surf_cyberwave_ksf`](native/surf_cyberwave_ksf.json) | [Box +](z/surf_cyberwave_ksf.json) | [Box](bhoptimer/z/surf_cyberwave_ksf.json)
-[`surf_deadline`](native/surf_deadline.json) | [Reshaped +](z/surf_deadline.json) | [Reshaped](bhoptimer/z/surf_deadline.json)
-[`surf_deadline_css`](native/surf_deadline_css.json) | [Reshaped +](z/surf_deadline_css.json) | [Reshaped](bhoptimer/z/surf_deadline_css.json)
-[`surf_delight`](native/surf_delight.json) | [Box +](z/surf_delight.json) | [Box](bhoptimer/z/surf_delight.json)
-[`surf_delight_css`](native/surf_delight_css.json) | [Box +](z/surf_delight_css.json) | [Box](bhoptimer/z/surf_delight_css.json)
-[`surf_destruction`](native/surf_destruction.json) | [Box +](z/surf_destruction.json) | [Box](bhoptimer/z/surf_destruction.json)
-[`surf_dojo`](native/surf_dojo.json) | [Reshaped +](z/surf_dojo.json) | [Reshaped](bhoptimer/z/surf_dojo.json)
-[`surf_doodles`](native/surf_doodles.json) | — | [Reshaped](bhoptimer/z/surf_doodles.json)
-[`surf_doodles_njv`](native/surf_doodles_njv.json) | — | [Reshaped](bhoptimer/z/surf_doodles_njv.json)
-[`surf_dragon`](native/surf_dragon.json) | [Reshaped +](z/surf_dragon.json) | [Reshaped](bhoptimer/z/surf_dragon.json)
-[`surf_dragon_css`](native/surf_dragon_css.json) | [Reshaped +](z/surf_dragon_css.json) | [Reshaped](bhoptimer/z/surf_dragon_css.json)
-[`surf_driftless`](native/surf_driftless.json) | [Reshaped](z/surf_driftless.json) | [Box](bhoptimer/z/surf_driftless.json)
-[`surf_driftless_css`](native/surf_driftless_css.json) | [Reshaped +](z/surf_driftless_css.json) | [Box](bhoptimer/z/surf_driftless_css.json)
-[`surf_duggywuggy`](native/surf_duggywuggy.json) | — | [Reshaped](bhoptimer/z/surf_duggywuggy.json)
-[`surf_duggywuggy_css`](native/surf_duggywuggy_css.json) | — | [Reshaped](bhoptimer/z/surf_duggywuggy_css.json)
-[`surf_ebony`](native/surf_ebony.json) | [Reshaped +](z/surf_ebony.json) | [Reshaped](bhoptimer/z/surf_ebony.json)
-[`surf_ebony_css`](native/surf_ebony_css.json) | [Reshaped +](z/surf_ebony_css.json) | [Reshaped](bhoptimer/z/surf_ebony_css.json)
-[`surf_echo`](native/surf_echo.json) | [Reshaped +](z/surf_echo.json) | [Reshaped](bhoptimer/z/surf_echo.json)
-[`surf_eclipse`](native/surf_eclipse.json) | [Reshaped +](z/surf_eclipse.json) | [Reshaped](bhoptimer/z/surf_eclipse.json)
-[`surf_epicube`](native/surf_epicube.json) | [Box +](z/surf_epicube.json) | [Box](bhoptimer/z/surf_epicube.json)
-[`surf_epicube_css`](native/surf_epicube_css.json) | [Box +](z/surf_epicube_css.json) | [Box](bhoptimer/z/surf_epicube_css.json)
-[`surf_ethereal`](native/surf_ethereal.json) | [Box +](z/surf_ethereal.json) | [Box](bhoptimer/z/surf_ethereal.json)
-[`surf_ethereal_css`](native/surf_ethereal_css.json) | [Box +](z/surf_ethereal_css.json) | [Box](bhoptimer/z/surf_ethereal_css.json)
-[`surf_everdark`](native/surf_everdark.json) | [Reshaped +](z/surf_everdark.json) | [Reshaped](bhoptimer/z/surf_everdark.json)
-[`surf_everdark_css`](native/surf_everdark_css.json) | [Reshaped +](z/surf_everdark_css.json) | [Reshaped](bhoptimer/z/surf_everdark_css.json)
-[`surf_exurbia_v2`](native/surf_exurbia_v2.json) | [Box +](z/surf_exurbia_v2.json) | [Box](bhoptimer/z/surf_exurbia_v2.json)
-[`surf_faint_fix`](native/surf_faint_fix.json) | [Box +](z/surf_faint_fix.json) | [Box](bhoptimer/z/surf_faint_fix.json)
-[`surf_fairy`](native/surf_fairy.json) | [Reshaped +](z/surf_fairy.json) | [Reshaped](bhoptimer/z/surf_fairy.json)
-[`surf_flow`](native/surf_flow.json) | — | [Reshaped](bhoptimer/z/surf_flow.json)
-[`surf_flyin_fortress`](native/surf_flyin_fortress.json) | [Box +](z/surf_flyin_fortress.json) | [Box](bhoptimer/z/surf_flyin_fortress.json)
-[`surf_flyin_fortress_fix`](native/surf_flyin_fortress_fix.json) | [Box +](z/surf_flyin_fortress_fix.json) | [Box](bhoptimer/z/surf_flyin_fortress_fix.json)
-[`surf_for_shareholder_value`](native/surf_for_shareholder_value.json) | [Reshaped +](z/surf_for_shareholder_value.json) | [Reshaped](bhoptimer/z/surf_for_shareholder_value.json)
-[`surf_forbidden_ways`](native/surf_forbidden_ways.json) | [Reshaped +](z/surf_forbidden_ways.json) | [Reshaped](bhoptimer/z/surf_forbidden_ways.json)
-[`surf_forbidden_ways_ksf`](native/surf_forbidden_ways_ksf.json) | [Reshaped +](z/surf_forbidden_ways_ksf.json) | [Reshaped](bhoptimer/z/surf_forbidden_ways_ksf.json)
-[`surf_fortum`](native/surf_fortum.json) | — | [Reshaped](bhoptimer/z/surf_fortum.json)
-[`surf_fortum_fix`](native/surf_fortum_fix.json) | — | [Reshaped](bhoptimer/z/surf_fortum_fix.json)
-[`surf_frey_remake`](native/surf_frey_remake.json) | [Box +](z/surf_frey_remake.json) | [Box](bhoptimer/z/surf_frey_remake.json)
-[`surf_frost`](native/surf_frost.json) | — | [Reshaped](bhoptimer/z/surf_frost.json)
-[`surf_fruits`](native/surf_fruits.json) | [Reshaped +](z/surf_fruits.json) | [Reshaped](bhoptimer/z/surf_fruits.json)
-[`surf_fuchnut`](native/surf_fuchnut.json) | [Box +](z/surf_fuchnut.json) | [Box](bhoptimer/z/surf_fuchnut.json)
-[`surf_giza`](native/surf_giza.json) | [Reshaped +](z/surf_giza.json) | [Reshaped](bhoptimer/z/surf_giza.json)
-[`surf_glass7`](native/surf_glass7.json) | [Reshaped +](z/surf_glass7.json) | [Reshaped](bhoptimer/z/surf_glass7.json)
-[`surf_glass7_ksf`](native/surf_glass7_ksf.json) | [Reshaped +](z/surf_glass7_ksf.json) | [Reshaped](bhoptimer/z/surf_glass7_ksf.json)
-[`surf_glass9`](native/surf_glass9.json) | [Reshaped +](z/surf_glass9.json) | [Box](bhoptimer/z/surf_glass9.json)
-[`surf_glass9_css`](native/surf_glass9_css.json) | [Reshaped +](z/surf_glass9_css.json) | [Box](bhoptimer/z/surf_glass9_css.json)
-[`surf_gleam`](native/surf_gleam.json) | [Reshaped +](z/surf_gleam.json) | [Reshaped](bhoptimer/z/surf_gleam.json)
-[`surf_gleam2`](native/surf_gleam2.json) | [Box +](z/surf_gleam2.json) | [Box](bhoptimer/z/surf_gleam2.json)
-[`surf_gleam2_css`](native/surf_gleam2_css.json) | [Box +](z/surf_gleam2_css.json) | [Box](bhoptimer/z/surf_gleam2_css.json)
-[`surf_gleam_css`](native/surf_gleam_css.json) | [Reshaped +](z/surf_gleam_css.json) | [Reshaped](bhoptimer/z/surf_gleam_css.json)
-[`surf_graphia`](native/surf_graphia.json) | [Reshaped +](z/surf_graphia.json) | [Reshaped](bhoptimer/z/surf_graphia.json)
-[`surf_graphia_css`](native/surf_graphia_css.json) | [Reshaped +](z/surf_graphia_css.json) | [Reshaped](bhoptimer/z/surf_graphia_css.json)
-[`surf_grassland`](native/surf_grassland.json) | [Reshaped +](z/surf_grassland.json) | [Box](bhoptimer/z/surf_grassland.json)
-[`surf_grassland_css`](native/surf_grassland_css.json) | [Reshaped +](z/surf_grassland_css.json) | [Box](bhoptimer/z/surf_grassland_css.json)
-[`surf_greek_ksf`](native/surf_greek_ksf.json) | [Reshaped +](z/surf_greek_ksf.json) | [Reshaped](bhoptimer/z/surf_greek_ksf.json)
-[`surf_greensway`](native/surf_greensway.json) | [Box +](z/surf_greensway.json) | [Box](bhoptimer/z/surf_greensway.json)
-[`surf_greensway_css`](native/surf_greensway_css.json) | [Box +](z/surf_greensway_css.json) | [Box](bhoptimer/z/surf_greensway_css.json)
-[`surf_guitar_hi`](native/surf_guitar_hi.json) | [Box +](z/surf_guitar_hi.json) | [Box](bhoptimer/z/surf_guitar_hi.json)
-[`surf_guitar_hi_css`](native/surf_guitar_hi_css.json) | [Box +](z/surf_guitar_hi_css.json) | [Box](bhoptimer/z/surf_guitar_hi_css.json)
-[`surf_happyhands`](native/surf_happyhands.json) | [Reshaped +](z/surf_happyhands.json) | [Reshaped](bhoptimer/z/surf_happyhands.json)
-[`surf_happyhands_css`](native/surf_happyhands_css.json) | [Reshaped +](z/surf_happyhands_css.json) | [Reshaped](bhoptimer/z/surf_happyhands_css.json)
-[`surf_harmony`](native/surf_harmony.json) | [Reshaped +](z/surf_harmony.json) | [Reshaped](bhoptimer/z/surf_harmony.json)
-[`surf_harmony_fix`](native/surf_harmony_fix.json) | [Reshaped +](z/surf_harmony_fix.json) | [Reshaped](bhoptimer/z/surf_harmony_fix.json)
-[`surf_heaven`](native/surf_heaven.json) | [Reshaped +](z/surf_heaven.json) | [Reshaped](bhoptimer/z/surf_heaven.json)
-[`surf_heaven_njv`](native/surf_heaven_njv.json) | [Reshaped +](z/surf_heaven_njv.json) | [Reshaped](bhoptimer/z/surf_heaven_njv.json)
-[`surf_holiday`](native/surf_holiday.json) | [Box +](z/surf_holiday.json) | [Box](bhoptimer/z/surf_holiday.json)
-[`surf_holiday_css`](native/surf_holiday_css.json) | [Box +](z/surf_holiday_css.json) | [Box](bhoptimer/z/surf_holiday_css.json)
-[`surf_hotwheels`](native/surf_hotwheels.json) | [Box +](z/surf_hotwheels.json) | [Box](bhoptimer/z/surf_hotwheels.json)
-[`surf_hotwheels_fix`](native/surf_hotwheels_fix.json) | [Box +](z/surf_hotwheels_fix.json) | [Box](bhoptimer/z/surf_hotwheels_fix.json)
-[`surf_imex`](native/surf_imex.json) | [Reshaped +](z/surf_imex.json) | [Reshaped](bhoptimer/z/surf_imex.json)
-[`surf_in_space`](native/surf_in_space.json) | [Box +](z/surf_in_space.json) | [Box](bhoptimer/z/surf_in_space.json)
-[`surf_in_space_css`](native/surf_in_space_css.json) | [Box +](z/surf_in_space_css.json) | [Box](bhoptimer/z/surf_in_space_css.json)
-[`surf_indecisive`](native/surf_indecisive.json) | [Reshaped +](z/surf_indecisive.json) | [Reshaped](bhoptimer/z/surf_indecisive.json)
-[`surf_indecisive_css`](native/surf_indecisive_css.json) | [Reshaped +](z/surf_indecisive_css.json) | [Reshaped](bhoptimer/z/surf_indecisive_css.json)
-[`surf_ing`](native/surf_ing.json) | [Reshaped +](z/surf_ing.json) | [Reshaped](bhoptimer/z/surf_ing.json)
-[`surf_ing_css`](native/surf_ing_css.json) | [Reshaped +](z/surf_ing_css.json) | [Reshaped](bhoptimer/z/surf_ing_css.json)
-[`surf_inspire_css`](native/surf_inspire_css.json) | [Reshaped +](z/surf_inspire_css.json) | [Reshaped](bhoptimer/z/surf_inspire_css.json)
-[`surf_interference`](native/surf_interference.json) | [Reshaped +](z/surf_interference.json) | [Reshaped](bhoptimer/z/surf_interference.json)
-[`surf_interference_css`](native/surf_interference_css.json) | [Reshaped +](z/surf_interference_css.json) | [Reshaped](bhoptimer/z/surf_interference_css.json)
-[`surf_island`](native/surf_island.json) | [Box +](z/surf_island.json) | [Box](bhoptimer/z/surf_island.json)
-[`surf_island_css`](native/surf_island_css.json) | [Box +](z/surf_island_css.json) | [Box](bhoptimer/z/surf_island_css.json)
-[`surf_ivory`](native/surf_ivory.json) | [Reshaped +](z/surf_ivory.json) | [Reshaped](bhoptimer/z/surf_ivory.json)
-[`surf_ivory_css`](native/surf_ivory_css.json) | [Reshaped +](z/surf_ivory_css.json) | [Reshaped](bhoptimer/z/surf_ivory_css.json)
-[`surf_journeys`](native/surf_journeys.json) | [Reshaped +](z/surf_journeys.json) | [Reshaped](bhoptimer/z/surf_journeys.json)
-[`surf_kloakk`](native/surf_kloakk.json) | [Reshaped +](z/surf_kloakk.json) | [Reshaped](bhoptimer/z/surf_kloakk.json)
-[`surf_kloakk_css`](native/surf_kloakk_css.json) | [Reshaped +](z/surf_kloakk_css.json) | [Reshaped](bhoptimer/z/surf_kloakk_css.json)
-[`surf_klue`](native/surf_klue.json) | [Reshaped +](z/surf_klue.json) | [Reshaped](bhoptimer/z/surf_klue.json)
-[`surf_kvas_css`](native/surf_kvas_css.json) | [Reshaped +](z/surf_kvas_css.json) | [Reshaped](bhoptimer/z/surf_kvas_css.json)
-[`surf_kz_mix_journeys`](native/surf_kz_mix_journeys.json) | — | [Reshaped](bhoptimer/z/surf_kz_mix_journeys.json)
-[`surf_kz_mix_journeys_css`](native/surf_kz_mix_journeys_css.json) | — | [Reshaped](bhoptimer/z/surf_kz_mix_journeys_css.json)
-[`surf_kz_protraining`](native/surf_kz_protraining.json) | — | [Box](bhoptimer/z/surf_kz_protraining.json)
-[`surf_kz_protraining_css`](native/surf_kz_protraining_css.json) | — | [Box](bhoptimer/z/surf_kz_protraining_css.json)
-[`surf_leidenfrost`](native/surf_leidenfrost.json) | [Reshaped +](z/surf_leidenfrost.json) | [Reshaped](bhoptimer/z/surf_leidenfrost.json)
-[`surf_leidenfrost_css`](native/surf_leidenfrost_css.json) | [Reshaped +](z/surf_leidenfrost_css.json) | [Reshaped](bhoptimer/z/surf_leidenfrost_css.json)
-[`surf_lockdown`](native/surf_lockdown.json) | [Reshaped +](z/surf_lockdown.json) | [Reshaped](bhoptimer/z/surf_lockdown.json)
-[`surf_lore_css`](native/surf_lore_css.json) | [Reshaped +](z/surf_lore_css.json) | [Reshaped](bhoptimer/z/surf_lore_css.json)
-[`surf_lullaby`](native/surf_lullaby.json) | [Reshaped +](z/surf_lullaby.json) | [Reshaped](bhoptimer/z/surf_lullaby.json)
-[`surf_marbleblast_beginner`](native/surf_marbleblast_beginner.json) | [Box +](z/surf_marbleblast_beginner.json) | [Box](bhoptimer/z/surf_marbleblast_beginner.json)
-[`surf_mate`](native/surf_mate.json) | — | [Reshaped](bhoptimer/z/surf_mate.json)
-[`surf_mate_css`](native/surf_mate_css.json) | — | [Reshaped](bhoptimer/z/surf_mate_css.json)
-[`surf_me`](native/surf_me.json) | [Reshaped](z/surf_me.json) | [Reshaped](bhoptimer/z/surf_me.json)
-[`surf_mellow`](native/surf_mellow.json) | [Reshaped +](z/surf_mellow.json) | [Box](bhoptimer/z/surf_mellow.json)
-[`surf_mellow_css`](native/surf_mellow_css.json) | [Reshaped +](z/surf_mellow_css.json) | [Box](bhoptimer/z/surf_mellow_css.json)
-[`surf_meridional`](native/surf_meridional.json) | [Box +](z/surf_meridional.json) | [Box](bhoptimer/z/surf_meridional.json)
-[`surf_mesa_mine`](native/surf_mesa_mine.json) | [Reshaped +](z/surf_mesa_mine.json) | [Reshaped](bhoptimer/z/surf_mesa_mine.json)
-[`surf_mesa_mine_css`](native/surf_mesa_mine_css.json) | [Reshaped +](z/surf_mesa_mine_css.json) | [Reshaped](bhoptimer/z/surf_mesa_mine_css.json)
-[`surf_mjk`](native/surf_mjk.json) | [Reshaped +](z/surf_mjk.json) | [Reshaped](bhoptimer/z/surf_mjk.json)
-[`surf_moonkingdom`](native/surf_moonkingdom.json) | [Reshaped +](z/surf_moonkingdom.json) | [Reshaped](bhoptimer/z/surf_moonkingdom.json)
-[`surf_nebula`](native/surf_nebula.json) | [Reshaped +](z/surf_nebula.json) | [Reshaped](bhoptimer/z/surf_nebula.json)
-[`surf_nebula_css`](native/surf_nebula_css.json) | [Reshaped +](z/surf_nebula_css.json) | [Reshaped](bhoptimer/z/surf_nebula_css.json)
-[`surf_noble`](native/surf_noble.json) | [Reshaped +](z/surf_noble.json) | [Reshaped](bhoptimer/z/surf_noble.json)
-[`surf_not_so_disaster`](native/surf_not_so_disaster.json) | [Reshaped +](z/surf_not_so_disaster.json) | [Reshaped](bhoptimer/z/surf_not_so_disaster.json)
-[`surf_not_so_disaster_css`](native/surf_not_so_disaster_css.json) | [Reshaped +](z/surf_not_so_disaster_css.json) | [Reshaped](bhoptimer/z/surf_not_so_disaster_css.json)
-[`surf_not_so_sinister`](native/surf_not_so_sinister.json) | [Reshaped +](z/surf_not_so_sinister.json) | [Reshaped](bhoptimer/z/surf_not_so_sinister.json)
-[`surf_not_so_sinister_ksf`](native/surf_not_so_sinister_ksf.json) | [Box +](z/surf_not_so_sinister_ksf.json) | [Box](bhoptimer/z/surf_not_so_sinister_ksf.json)
-[`surf_nova`](native/surf_nova.json) | — | [Box](bhoptimer/z/surf_nova.json)
-[`surf_nova_css`](native/surf_nova_css.json) | [Reshaped +](z/surf_nova_css.json) | [Box](bhoptimer/z/surf_nova_css.json)
-[`surf_orthodox`](native/surf_orthodox.json) | [Reshaped +](z/surf_orthodox.json) | [Reshaped](bhoptimer/z/surf_orthodox.json)
-[`surf_orthodox_css`](native/surf_orthodox_css.json) | [Reshaped +](z/surf_orthodox_css.json) | [Reshaped](bhoptimer/z/surf_orthodox_css.json)
-[`surf_palais`](native/surf_palais.json) | [Box +](z/surf_palais.json) | [Box](bhoptimer/z/surf_palais.json)
-[`surf_palais_css`](native/surf_palais_css.json) | [Box +](z/surf_palais_css.json) | [Box](bhoptimer/z/surf_palais_css.json)
-[`surf_palm`](native/surf_palm.json) | — | [Reshaped](bhoptimer/z/surf_palm.json)
-[`surf_palm_css`](native/surf_palm_css.json) | — | [Reshaped](bhoptimer/z/surf_palm_css.json)
-[`surf_pandora`](native/surf_pandora.json) | [Reshaped +](z/surf_pandora.json) | [Box](bhoptimer/z/surf_pandora.json)
-[`surf_papertown`](native/surf_papertown.json) | — | [Reshaped](bhoptimer/z/surf_papertown.json)
-[`surf_papertown_css`](native/surf_papertown_css.json) | — | [Reshaped](bhoptimer/z/surf_papertown_css.json)
-[`surf_pathfinder`](native/surf_pathfinder.json) | [Box +](z/surf_pathfinder.json) | [Box](bhoptimer/z/surf_pathfinder.json)
-[`surf_perennial`](native/surf_perennial.json) | [Box +](z/surf_perennial.json) | [Box](bhoptimer/z/surf_perennial.json)
-[`surf_pinkcubes`](native/surf_pinkcubes.json) | [Box +](z/surf_pinkcubes.json) | [Box](bhoptimer/z/surf_pinkcubes.json)
-[`surf_pipeline`](native/surf_pipeline.json) | [Reshaped +](z/surf_pipeline.json) | [Reshaped](bhoptimer/z/surf_pipeline.json)
-[`surf_pipeline_css`](native/surf_pipeline_css.json) | [Reshaped +](z/surf_pipeline_css.json) | [Reshaped](bhoptimer/z/surf_pipeline_css.json)
-[`surf_premium`](native/surf_premium.json) | [Reshaped +](z/surf_premium.json) | [Reshaped](bhoptimer/z/surf_premium.json)
-[`surf_premium_css`](native/surf_premium_css.json) | [Reshaped +](z/surf_premium_css.json) | [Reshaped](bhoptimer/z/surf_premium_css.json)
-[`surf_progress`](native/surf_progress.json) | [Reshaped +](z/surf_progress.json) | [Reshaped](bhoptimer/z/surf_progress.json)
-[`surf_progress_fix`](native/surf_progress_fix.json) | [Reshaped +](z/surf_progress_fix.json) | [Reshaped](bhoptimer/z/surf_progress_fix.json)
+[`surf_004_fix`](native/surf_004_fix.json) | Box | Box
+[`surf_2pacisalive`](native/surf_2pacisalive.json) | — | Reshaped
+[`surf_2pacisalive_css`](native/surf_2pacisalive_css.json) | — | Reshaped
+[`surf_3`](native/surf_3.json) | Reshaped + | Reshaped
+[`surf_4head`](native/surf_4head.json) | Reshaped | Reshaped
+[`surf_4head_css`](native/surf_4head_css.json) | Reshaped + | Reshaped
+[`surf_6`](native/surf_6.json) | Reshaped | Reshaped
+[`surf_6_css`](native/surf_6_css.json) | Reshaped + | Reshaped
+[`surf_8bit`](native/surf_8bit.json) | Box | Box
+[`surf_8bit_css`](native/surf_8bit_css.json) | Box + | Box
+[`surf_abandoned`](native/surf_abandoned.json) | Box | Box
+[`surf_activation`](native/surf_activation.json) | Reshaped | Reshaped
+[`surf_aether`](native/surf_aether.json) | Box + | Box
+[`surf_aether_css`](native/surf_aether_css.json) | Box + | Box
+[`surf_affliction`](native/surf_affliction.json) | Reshaped + | —
+[`surf_affliction_css`](native/surf_affliction_css.json) | Reshaped + | —
+[`surf_agony`](native/surf_agony.json) | Reshaped + | Reshaped
+[`surf_agony_css`](native/surf_agony_css.json) | Reshaped + | Reshaped
+[`surf_annoyance`](native/surf_annoyance.json) | Box + | Box
+[`surf_annoyance_njv`](native/surf_annoyance_njv.json) | Box + | Box
+[`surf_anoobis`](native/surf_anoobis.json) | Reshaped + | —
+[`surf_anoobis_css`](native/surf_anoobis_css.json) | Reshaped + | —
+[`surf_anzchamps_css`](native/surf_anzchamps_css.json) | Reshaped + | Reshaped
+[`surf_apollo`](native/surf_apollo.json) | Reshaped | Reshaped
+[`surf_aqua`](native/surf_aqua.json) | Box + | Box
+[`surf_aqua_fix`](native/surf_aqua_fix.json) | Box + | Box
+[`surf_aquaflow`](native/surf_aquaflow.json) | — | Reshaped
+[`surf_arcade`](native/surf_arcade.json) | Reshaped + | Reshaped
+[`surf_arcade_css`](native/surf_arcade_css.json) | Reshaped + | Reshaped
+[`surf_ardon`](native/surf_ardon.json) | Reshaped + | Reshaped
+[`surf_ardon_fix`](native/surf_ardon_fix.json) | Reshaped + | Reshaped
+[`surf_autumn_fix`](native/surf_autumn_fix.json) | Box + | Box
+[`surf_beginner`](native/surf_beginner.json) | Box | Box
+[`surf_beginner2`](native/surf_beginner2.json) | — | Box
+[`surf_beginner2_css`](native/surf_beginner2_css.json) | — | Box
+[`surf_believe`](native/surf_believe.json) | Reshaped + | Reshaped
+[`surf_believe_css`](native/surf_believe_css.json) | Reshaped + | Reshaped
+[`surf_benevolent`](native/surf_benevolent.json) | Reshaped + | Reshaped
+[`surf_beverages_remix`](native/surf_beverages_remix.json) | Reshaped + | Reshaped
+[`surf_bewatermyfriend`](native/surf_bewatermyfriend.json) | — | Reshaped
+[`surf_bluewall_v2`](native/surf_bluewall_v2.json) | Box + | Box
+[`surf_boogie_woogie_css`](native/surf_boogie_woogie_css.json) | Reshaped + | Reshaped
+[`surf_borderlands`](native/surf_borderlands.json) | Box | Box
+[`surf_caged`](native/surf_caged.json) | Reshaped + | Reshaped
+[`surf_calzone`](native/surf_calzone.json) | Reshaped + | Reshaped
+[`surf_calzone_css`](native/surf_calzone_css.json) | Reshaped + | Reshaped
+[`surf_classics`](native/surf_classics.json) | — | Reshaped
+[`surf_classics2`](native/surf_classics2.json) | — | Reshaped
+[`surf_classics_css`](native/surf_classics_css.json) | — | Reshaped
+[`surf_colors`](native/surf_colors.json) | Reshaped + | Reshaped
+[`surf_concreteideas`](native/surf_concreteideas.json) | Box + | Box
+[`surf_crzyfrog_reloaded`](native/surf_crzyfrog_reloaded.json) | Reshaped + | Reshaped
+[`surf_cyberwave`](native/surf_cyberwave.json) | Box + | Box
+[`surf_cyberwave_ksf`](native/surf_cyberwave_ksf.json) | Box + | Box
+[`surf_deadline`](native/surf_deadline.json) | Reshaped + | Reshaped
+[`surf_deadline_css`](native/surf_deadline_css.json) | Reshaped + | Reshaped
+[`surf_delight`](native/surf_delight.json) | Box + | Box
+[`surf_delight_css`](native/surf_delight_css.json) | Box + | Box
+[`surf_destruction`](native/surf_destruction.json) | Box + | Box
+[`surf_dojo`](native/surf_dojo.json) | Reshaped + | Reshaped
+[`surf_doodles`](native/surf_doodles.json) | — | Reshaped
+[`surf_doodles_njv`](native/surf_doodles_njv.json) | — | Reshaped
+[`surf_dragon`](native/surf_dragon.json) | Reshaped + | Reshaped
+[`surf_dragon_css`](native/surf_dragon_css.json) | Reshaped + | Reshaped
+[`surf_driftless`](native/surf_driftless.json) | Reshaped | Box
+[`surf_driftless_css`](native/surf_driftless_css.json) | Reshaped + | Box
+[`surf_duggywuggy`](native/surf_duggywuggy.json) | — | Reshaped
+[`surf_duggywuggy_css`](native/surf_duggywuggy_css.json) | — | Reshaped
+[`surf_ebony`](native/surf_ebony.json) | Reshaped + | Reshaped
+[`surf_ebony_css`](native/surf_ebony_css.json) | Reshaped + | Reshaped
+[`surf_echo`](native/surf_echo.json) | Reshaped + | Reshaped
+[`surf_eclipse`](native/surf_eclipse.json) | Reshaped + | Reshaped
+[`surf_epicube`](native/surf_epicube.json) | Box + | Box
+[`surf_epicube_css`](native/surf_epicube_css.json) | Box + | Box
+[`surf_ethereal`](native/surf_ethereal.json) | Box + | Box
+[`surf_ethereal_css`](native/surf_ethereal_css.json) | Box + | Box
+[`surf_everdark`](native/surf_everdark.json) | Reshaped + | Reshaped
+[`surf_everdark_css`](native/surf_everdark_css.json) | Reshaped + | Reshaped
+[`surf_exurbia_v2`](native/surf_exurbia_v2.json) | Box + | Box
+[`surf_faint_fix`](native/surf_faint_fix.json) | Box + | Box
+[`surf_fairy`](native/surf_fairy.json) | Reshaped + | Reshaped
+[`surf_flow`](native/surf_flow.json) | — | Reshaped
+[`surf_flyin_fortress`](native/surf_flyin_fortress.json) | Box + | Box
+[`surf_flyin_fortress_fix`](native/surf_flyin_fortress_fix.json) | Box + | Box
+[`surf_for_shareholder_value`](native/surf_for_shareholder_value.json) | Reshaped + | Reshaped
+[`surf_forbidden_ways`](native/surf_forbidden_ways.json) | Reshaped + | Reshaped
+[`surf_forbidden_ways_ksf`](native/surf_forbidden_ways_ksf.json) | Reshaped + | Reshaped
+[`surf_fortum`](native/surf_fortum.json) | — | Reshaped
+[`surf_fortum_fix`](native/surf_fortum_fix.json) | — | Reshaped
+[`surf_frey_remake`](native/surf_frey_remake.json) | Box + | Box
+[`surf_frost`](native/surf_frost.json) | — | Reshaped
+[`surf_fruits`](native/surf_fruits.json) | Reshaped + | Reshaped
+[`surf_fuchnut`](native/surf_fuchnut.json) | Box + | Box
+[`surf_giza`](native/surf_giza.json) | Reshaped + | Reshaped
+[`surf_glass7`](native/surf_glass7.json) | Reshaped + | Reshaped
+[`surf_glass7_ksf`](native/surf_glass7_ksf.json) | Reshaped + | Reshaped
+[`surf_glass9`](native/surf_glass9.json) | Reshaped + | Box
+[`surf_glass9_css`](native/surf_glass9_css.json) | Reshaped + | Box
+[`surf_gleam`](native/surf_gleam.json) | Reshaped + | Reshaped
+[`surf_gleam2`](native/surf_gleam2.json) | Box + | Box
+[`surf_gleam2_css`](native/surf_gleam2_css.json) | Box + | Box
+[`surf_gleam_css`](native/surf_gleam_css.json) | Reshaped + | Reshaped
+[`surf_graphia`](native/surf_graphia.json) | Reshaped + | Reshaped
+[`surf_graphia_css`](native/surf_graphia_css.json) | Reshaped + | Reshaped
+[`surf_grassland`](native/surf_grassland.json) | Reshaped + | Box
+[`surf_grassland_css`](native/surf_grassland_css.json) | Reshaped + | Box
+[`surf_greek_ksf`](native/surf_greek_ksf.json) | Reshaped + | Reshaped
+[`surf_greensway`](native/surf_greensway.json) | Box + | Box
+[`surf_greensway_css`](native/surf_greensway_css.json) | Box + | Box
+[`surf_guitar_hi`](native/surf_guitar_hi.json) | Box + | Box
+[`surf_guitar_hi_css`](native/surf_guitar_hi_css.json) | Box + | Box
+[`surf_happyhands`](native/surf_happyhands.json) | Reshaped + | Reshaped
+[`surf_happyhands_css`](native/surf_happyhands_css.json) | Reshaped + | Reshaped
+[`surf_harmony`](native/surf_harmony.json) | Reshaped + | Reshaped
+[`surf_harmony_fix`](native/surf_harmony_fix.json) | Reshaped + | Reshaped
+[`surf_heaven`](native/surf_heaven.json) | Reshaped + | Reshaped
+[`surf_heaven_njv`](native/surf_heaven_njv.json) | Reshaped + | Reshaped
+[`surf_holiday`](native/surf_holiday.json) | Box + | Box
+[`surf_holiday_css`](native/surf_holiday_css.json) | Box + | Box
+[`surf_hotwheels`](native/surf_hotwheels.json) | Box + | Box
+[`surf_hotwheels_fix`](native/surf_hotwheels_fix.json) | Box + | Box
+[`surf_imex`](native/surf_imex.json) | Reshaped + | Reshaped
+[`surf_in_space`](native/surf_in_space.json) | Box + | Box
+[`surf_in_space_css`](native/surf_in_space_css.json) | Box + | Box
+[`surf_indecisive`](native/surf_indecisive.json) | Reshaped + | Reshaped
+[`surf_indecisive_css`](native/surf_indecisive_css.json) | Reshaped + | Reshaped
+[`surf_ing`](native/surf_ing.json) | Reshaped + | Reshaped
+[`surf_ing_css`](native/surf_ing_css.json) | Reshaped + | Reshaped
+[`surf_inspire_css`](native/surf_inspire_css.json) | Reshaped + | Reshaped
+[`surf_interference`](native/surf_interference.json) | Reshaped + | Reshaped
+[`surf_interference_css`](native/surf_interference_css.json) | Reshaped + | Reshaped
+[`surf_island`](native/surf_island.json) | Box + | Box
+[`surf_island_css`](native/surf_island_css.json) | Box + | Box
+[`surf_ivory`](native/surf_ivory.json) | Reshaped + | Reshaped
+[`surf_ivory_css`](native/surf_ivory_css.json) | Reshaped + | Reshaped
+[`surf_journeys`](native/surf_journeys.json) | Reshaped + | Reshaped
+[`surf_kloakk`](native/surf_kloakk.json) | Reshaped + | Reshaped
+[`surf_kloakk_css`](native/surf_kloakk_css.json) | Reshaped + | Reshaped
+[`surf_klue`](native/surf_klue.json) | Reshaped + | Reshaped
+[`surf_kvas_css`](native/surf_kvas_css.json) | Reshaped + | Reshaped
+[`surf_kz_mix_journeys`](native/surf_kz_mix_journeys.json) | — | Reshaped
+[`surf_kz_mix_journeys_css`](native/surf_kz_mix_journeys_css.json) | — | Reshaped
+[`surf_kz_protraining`](native/surf_kz_protraining.json) | — | Box
+[`surf_kz_protraining_css`](native/surf_kz_protraining_css.json) | — | Box
+[`surf_leidenfrost`](native/surf_leidenfrost.json) | Reshaped + | Reshaped
+[`surf_leidenfrost_css`](native/surf_leidenfrost_css.json) | Reshaped + | Reshaped
+[`surf_lockdown`](native/surf_lockdown.json) | Reshaped + | Reshaped
+[`surf_lore_css`](native/surf_lore_css.json) | Reshaped + | Reshaped
+[`surf_lullaby`](native/surf_lullaby.json) | Reshaped + | Reshaped
+[`surf_marbleblast_beginner`](native/surf_marbleblast_beginner.json) | Box + | Box
+[`surf_mate`](native/surf_mate.json) | — | Reshaped
+[`surf_mate_css`](native/surf_mate_css.json) | — | Reshaped
+[`surf_me`](native/surf_me.json) | Reshaped | Reshaped
+[`surf_mellow`](native/surf_mellow.json) | Reshaped + | Box
+[`surf_mellow_css`](native/surf_mellow_css.json) | Reshaped + | Box
+[`surf_meridional`](native/surf_meridional.json) | Box + | Box
+[`surf_mesa_mine`](native/surf_mesa_mine.json) | Reshaped + | Reshaped
+[`surf_mesa_mine_css`](native/surf_mesa_mine_css.json) | Reshaped + | Reshaped
+[`surf_mjk`](native/surf_mjk.json) | Reshaped + | Reshaped
+[`surf_moonkingdom`](native/surf_moonkingdom.json) | Reshaped + | Reshaped
+[`surf_nebula`](native/surf_nebula.json) | Reshaped + | Reshaped
+[`surf_nebula_css`](native/surf_nebula_css.json) | Reshaped + | Reshaped
+[`surf_noble`](native/surf_noble.json) | Reshaped + | Reshaped
+[`surf_not_so_disaster`](native/surf_not_so_disaster.json) | Reshaped + | Reshaped
+[`surf_not_so_disaster_css`](native/surf_not_so_disaster_css.json) | Reshaped + | Reshaped
+[`surf_not_so_sinister`](native/surf_not_so_sinister.json) | Reshaped + | Reshaped
+[`surf_not_so_sinister_ksf`](native/surf_not_so_sinister_ksf.json) | Box + | Box
+[`surf_nova`](native/surf_nova.json) | — | Box
+[`surf_nova_css`](native/surf_nova_css.json) | Reshaped + | Box
+[`surf_orthodox`](native/surf_orthodox.json) | Reshaped + | Reshaped
+[`surf_orthodox_css`](native/surf_orthodox_css.json) | Reshaped + | Reshaped
+[`surf_palais`](native/surf_palais.json) | Box + | Box
+[`surf_palais_css`](native/surf_palais_css.json) | Box + | Box
+[`surf_palm`](native/surf_palm.json) | — | Reshaped
+[`surf_palm_css`](native/surf_palm_css.json) | — | Reshaped
+[`surf_pandora`](native/surf_pandora.json) | Reshaped + | Box
+[`surf_papertown`](native/surf_papertown.json) | — | Reshaped
+[`surf_papertown_css`](native/surf_papertown_css.json) | — | Reshaped
+[`surf_pathfinder`](native/surf_pathfinder.json) | Box + | Box
+[`surf_perennial`](native/surf_perennial.json) | Box + | Box
+[`surf_pinkcubes`](native/surf_pinkcubes.json) | Box + | Box
+[`surf_pipeline`](native/surf_pipeline.json) | Reshaped + | Reshaped
+[`surf_pipeline_css`](native/surf_pipeline_css.json) | Reshaped + | Reshaped
+[`surf_premium`](native/surf_premium.json) | Reshaped + | Reshaped
+[`surf_premium_css`](native/surf_premium_css.json) | Reshaped + | Reshaped
+[`surf_progress`](native/surf_progress.json) | Reshaped + | Reshaped
+[`surf_progress_fix`](native/surf_progress_fix.json) | Reshaped + | Reshaped
 [`surf_quirky`](native/surf_quirky.json) | — | —
 [`surf_quirky_css`](native/surf_quirky_css.json) | — | —
-[`surf_ravine`](native/surf_ravine.json) | [Reshaped +](z/surf_ravine.json) | [Reshaped](bhoptimer/z/surf_ravine.json)
-[`surf_reprise`](native/surf_reprise.json) | [Reshaped +](z/surf_reprise.json) | [Reshaped](bhoptimer/z/surf_reprise.json)
-[`surf_reprise_css`](native/surf_reprise_css.json) | [Reshaped +](z/surf_reprise_css.json) | [Reshaped](bhoptimer/z/surf_reprise_css.json)
-[`surf_reverie`](native/surf_reverie.json) | [Reshaped +](z/surf_reverie.json) | [Reshaped](bhoptimer/z/surf_reverie.json)
-[`surf_reverie_css`](native/surf_reverie_css.json) | [Reshaped +](z/surf_reverie_css.json) | [Reshaped](bhoptimer/z/surf_reverie_css.json)
-[`surf_rez`](native/surf_rez.json) | [Reshaped +](z/surf_rez.json) | [Reshaped](bhoptimer/z/surf_rez.json)
-[`surf_rez_css`](native/surf_rez_css.json) | [Reshaped +](z/surf_rez_css.json) | [Reshaped](bhoptimer/z/surf_rez_css.json)
-[`surf_road_to_hell`](native/surf_road_to_hell.json) | [Reshaped +](z/surf_road_to_hell.json) | [Reshaped](bhoptimer/z/surf_road_to_hell.json)
-[`surf_rocco`](native/surf_rocco.json) | [Reshaped +](z/surf_rocco.json) | [Reshaped](bhoptimer/z/surf_rocco.json)
-[`surf_rocco_v2`](native/surf_rocco_v2.json) | [Reshaped +](z/surf_rocco_v2.json) | [Reshaped](bhoptimer/z/surf_rocco_v2.json)
-[`surf_rookie`](native/surf_rookie.json) | [Box +](z/surf_rookie.json) | [Box](bhoptimer/z/surf_rookie.json)
-[`surf_rookie_css`](native/surf_rookie_css.json) | [Box +](z/surf_rookie_css.json) | [Box](bhoptimer/z/surf_rookie_css.json)
-[`surf_salvador`](native/surf_salvador.json) | [Reshaped +](z/surf_salvador.json) | [Reshaped](bhoptimer/z/surf_salvador.json)
-[`surf_salvador_ksf`](native/surf_salvador_ksf.json) | [Reshaped +](z/surf_salvador_ksf.json) | [Reshaped](bhoptimer/z/surf_salvador_ksf.json)
-[`surf_sanctuary`](native/surf_sanctuary.json) | [Reshaped +](z/surf_sanctuary.json) | [Reshaped](bhoptimer/z/surf_sanctuary.json)
-[`surf_sanctuary_css`](native/surf_sanctuary_css.json) | [Reshaped +](z/surf_sanctuary_css.json) | [Reshaped](bhoptimer/z/surf_sanctuary_css.json)
-[`surf_sandtrap`](native/surf_sandtrap.json) | [Reshaped +](z/surf_sandtrap.json) | [Reshaped](bhoptimer/z/surf_sandtrap.json)
-[`surf_sandtrap2`](native/surf_sandtrap2.json) | [Box +](z/surf_sandtrap2.json) | [Box](bhoptimer/z/surf_sandtrap2.json)
-[`surf_sandtrap2_css`](native/surf_sandtrap2_css.json) | [Box +](z/surf_sandtrap2_css.json) | [Box](bhoptimer/z/surf_sandtrap2_css.json)
-[`surf_sandtrap_css`](native/surf_sandtrap_css.json) | [Reshaped +](z/surf_sandtrap_css.json) | [Reshaped](bhoptimer/z/surf_sandtrap_css.json)
-[`surf_saturday`](native/surf_saturday.json) | [Box +](z/surf_saturday.json) | [Box](bhoptimer/z/surf_saturday.json)
-[`surf_saturday_css`](native/surf_saturday_css.json) | [Box +](z/surf_saturday_css.json) | [Box](bhoptimer/z/surf_saturday_css.json)
-[`surf_seaworld`](native/surf_seaworld.json) | [Reshaped +](z/surf_seaworld.json) | [Reshaped](bhoptimer/z/surf_seaworld.json)
-[`surf_seaworld_fix`](native/surf_seaworld_fix.json) | [Reshaped +](z/surf_seaworld_fix.json) | [Reshaped](bhoptimer/z/surf_seaworld_fix.json)
-[`surf_sedona`](native/surf_sedona.json) | [Reshaped +](z/surf_sedona.json) | —
-[`surf_sedona_css`](native/surf_sedona_css.json) | [Reshaped +](z/surf_sedona_css.json) | —
-[`surf_semesterbreak`](native/surf_semesterbreak.json) | [Reshaped +](z/surf_semesterbreak.json) | [Reshaped](bhoptimer/z/surf_semesterbreak.json)
-[`surf_semesterbreak_css`](native/surf_semesterbreak_css.json) | [Reshaped +](z/surf_semesterbreak_css.json) | [Reshaped](bhoptimer/z/surf_semesterbreak_css.json)
-[`surf_shape`](native/surf_shape.json) | [Box +](z/surf_shape.json) | [Box](bhoptimer/z/surf_shape.json)
-[`surf_shy`](native/surf_shy.json) | [Box +](z/surf_shy.json) | [Box](bhoptimer/z/surf_shy.json)
-[`surf_shy_css`](native/surf_shy_css.json) | [Box +](z/surf_shy_css.json) | [Box](bhoptimer/z/surf_shy_css.json)
-[`surf_simpsons_source`](native/surf_simpsons_source.json) | [Reshaped +](z/surf_simpsons_source.json) | [Reshaped](bhoptimer/z/surf_simpsons_source.json)
-[`surf_simpsons_source_css`](native/surf_simpsons_source_css.json) | [Reshaped +](z/surf_simpsons_source_css.json) | [Reshaped](bhoptimer/z/surf_simpsons_source_css.json)
-[`surf_skipalot`](native/surf_skipalot.json) | — | [Reshaped](bhoptimer/z/surf_skipalot.json)
-[`surf_skipalot_css`](native/surf_skipalot_css.json) | — | [Reshaped](bhoptimer/z/surf_skipalot_css.json)
-[`surf_smart`](native/surf_smart.json) | [Box +](z/surf_smart.json) | [Box](bhoptimer/z/surf_smart.json)
-[`surf_solitude`](native/surf_solitude.json) | — | [Reshaped](bhoptimer/z/surf_solitude.json)
-[`surf_solitude_css`](native/surf_solitude_css.json) | — | [Reshaped](bhoptimer/z/surf_solitude_css.json)
-[`surf_spacejam`](native/surf_spacejam.json) | [Box +](z/surf_spacejam.json) | [Box](bhoptimer/z/surf_spacejam.json)
-[`surf_spacejam_css`](native/surf_spacejam_css.json) | [Box +](z/surf_spacejam_css.json) | [Box](bhoptimer/z/surf_spacejam_css.json)
-[`surf_spooky`](native/surf_spooky.json) | [Box +](z/surf_spooky.json) | [Box](bhoptimer/z/surf_spooky.json)
-[`surf_spooky_css`](native/surf_spooky_css.json) | [Box +](z/surf_spooky_css.json) | [Box](bhoptimer/z/surf_spooky_css.json)
-[`surf_squirrelsonvacation_css`](native/surf_squirrelsonvacation_css.json) | — | [Reshaped](bhoptimer/z/surf_squirrelsonvacation_css.json)
-[`surf_stonks`](native/surf_stonks.json) | [Reshaped +](z/surf_stonks.json) | [Reshaped](bhoptimer/z/surf_stonks.json)
-[`surf_stonks_css`](native/surf_stonks_css.json) | [Reshaped +](z/surf_stonks_css.json) | [Reshaped](bhoptimer/z/surf_stonks_css.json)
-[`surf_suburbia`](native/surf_suburbia.json) | [Reshaped +](z/surf_suburbia.json) | [Reshaped](bhoptimer/z/surf_suburbia.json)
-[`surf_suburbia_css`](native/surf_suburbia_css.json) | [Reshaped +](z/surf_suburbia_css.json) | [Reshaped](bhoptimer/z/surf_suburbia_css.json)
-[`surf_summer`](native/surf_summer.json) | [Reshaped +](z/surf_summer.json) | [Reshaped](bhoptimer/z/surf_summer.json)
-[`surf_summer_ksf`](native/surf_summer_ksf.json) | [Reshaped +](z/surf_summer_ksf.json) | [Reshaped](bhoptimer/z/surf_summer_ksf.json)
-[`surf_sunnyhappylove`](native/surf_sunnyhappylove.json) | [Box +](z/surf_sunnyhappylove.json) | [Box](bhoptimer/z/surf_sunnyhappylove.json)
-[`surf_sunnyhappylove_css`](native/surf_sunnyhappylove_css.json) | [Box +](z/surf_sunnyhappylove_css.json) | [Box](bhoptimer/z/surf_sunnyhappylove_css.json)
-[`surf_sup`](native/surf_sup.json) | [Reshaped +](z/surf_sup.json) | [Reshaped](bhoptimer/z/surf_sup.json)
-[`surf_syria`](native/surf_syria.json) | [Reshaped +](z/surf_syria.json) | [Reshaped](bhoptimer/z/surf_syria.json)
-[`surf_syria_css`](native/surf_syria_css.json) | [Reshaped +](z/surf_syria_css.json) | [Reshaped](bhoptimer/z/surf_syria_css.json)
-[`surf_tensile`](native/surf_tensile.json) | [Reshaped +](z/surf_tensile.json) | [Reshaped](bhoptimer/z/surf_tensile.json)
-[`surf_tensile_njv`](native/surf_tensile_njv.json) | [Reshaped +](z/surf_tensile_njv.json) | [Reshaped](bhoptimer/z/surf_tensile_njv.json)
-[`surf_the_gloaming`](native/surf_the_gloaming.json) | [Box +](z/surf_the_gloaming.json) | [Box](bhoptimer/z/surf_the_gloaming.json)
-[`surf_tiltberg`](native/surf_tiltberg.json) | [Reshaped +](z/surf_tiltberg.json) | [Reshaped](bhoptimer/z/surf_tiltberg.json)
-[`surf_tranquil`](native/surf_tranquil.json) | [Reshaped +](z/surf_tranquil.json) | [Reshaped](bhoptimer/z/surf_tranquil.json)
-[`surf_tuscany`](native/surf_tuscany.json) | [Reshaped +](z/surf_tuscany.json) | [Reshaped](bhoptimer/z/surf_tuscany.json)
-[`surf_tuscany_css`](native/surf_tuscany_css.json) | [Reshaped +](z/surf_tuscany_css.json) | [Reshaped](bhoptimer/z/surf_tuscany_css.json)
-[`surf_twilight`](native/surf_twilight.json) | [Reshaped +](z/surf_twilight.json) | [Reshaped](bhoptimer/z/surf_twilight.json)
-[`surf_twilight_njv`](native/surf_twilight_njv.json) | [Reshaped +](z/surf_twilight_njv.json) | [Reshaped](bhoptimer/z/surf_twilight_njv.json)
-[`surf_verge`](native/surf_verge.json) | [Reshaped +](z/surf_verge.json) | [Reshaped](bhoptimer/z/surf_verge.json)
-[`surf_verge_css`](native/surf_verge_css.json) | [Reshaped +](z/surf_verge_css.json) | [Reshaped](bhoptimer/z/surf_verge_css.json)
-[`surf_wank`](native/surf_wank.json) | [Box +](z/surf_wank.json) | [Box](bhoptimer/z/surf_wank.json)
-[`surf_waterworks`](native/surf_waterworks.json) | [Reshaped +](z/surf_waterworks.json) | [Reshaped](bhoptimer/z/surf_waterworks.json)
-[`surf_waterworks_css`](native/surf_waterworks_css.json) | [Reshaped +](z/surf_waterworks_css.json) | [Reshaped](bhoptimer/z/surf_waterworks_css.json)
-[`surf_whatever`](native/surf_whatever.json) | [Reshaped +](z/surf_whatever.json) | [Reshaped](bhoptimer/z/surf_whatever.json)
-[`surf_whatever_css`](native/surf_whatever_css.json) | [Reshaped +](z/surf_whatever_css.json) | [Reshaped](bhoptimer/z/surf_whatever_css.json)
-[`surf_whiteout`](native/surf_whiteout.json) | [Reshaped](z/surf_whiteout.json) | [Reshaped](bhoptimer/z/surf_whiteout.json)
-[`surf_windrunner`](native/surf_windrunner.json) | [Box +](z/surf_windrunner.json) | [Box](bhoptimer/z/surf_windrunner.json)
-[`surf_zae`](native/surf_zae.json) | [Box +](z/surf_zae.json) | [Box](bhoptimer/z/surf_zae.json)
-[`surf_zealand`](native/surf_zealand.json) | [Reshaped +](z/surf_zealand.json) | [Box](bhoptimer/z/surf_zealand.json)
-[`surf_zealand_css`](native/surf_zealand_css.json) | [Reshaped +](z/surf_zealand_css.json) | [Box](bhoptimer/z/surf_zealand_css.json)
-[`surf_zenith`](native/surf_zenith.json) | [Reshaped +](z/surf_zenith.json) | [Reshaped](bhoptimer/z/surf_zenith.json)
-[`surf_zenith_css`](native/surf_zenith_css.json) | [Reshaped +](z/surf_zenith_css.json) | [Reshaped](bhoptimer/z/surf_zenith_css.json)
-[`surf_zor`](native/surf_zor.json) | — | [Reshaped](bhoptimer/z/surf_zor.json)
-[`surf_zor_css`](native/surf_zor_css.json) | — | [Reshaped](bhoptimer/z/surf_zor_css.json)
+[`surf_ravine`](native/surf_ravine.json) | Reshaped + | Reshaped
+[`surf_reprise`](native/surf_reprise.json) | Reshaped + | Reshaped
+[`surf_reprise_css`](native/surf_reprise_css.json) | Reshaped + | Reshaped
+[`surf_reverie`](native/surf_reverie.json) | Reshaped + | Reshaped
+[`surf_reverie_css`](native/surf_reverie_css.json) | Reshaped + | Reshaped
+[`surf_rez`](native/surf_rez.json) | Reshaped + | Reshaped
+[`surf_rez_css`](native/surf_rez_css.json) | Reshaped + | Reshaped
+[`surf_road_to_hell`](native/surf_road_to_hell.json) | Reshaped + | Reshaped
+[`surf_rocco`](native/surf_rocco.json) | Reshaped + | Reshaped
+[`surf_rocco_v2`](native/surf_rocco_v2.json) | Reshaped + | Reshaped
+[`surf_rookie`](native/surf_rookie.json) | Box + | Box
+[`surf_rookie_css`](native/surf_rookie_css.json) | Box + | Box
+[`surf_salvador`](native/surf_salvador.json) | Reshaped + | Reshaped
+[`surf_salvador_ksf`](native/surf_salvador_ksf.json) | Reshaped + | Reshaped
+[`surf_sanctuary`](native/surf_sanctuary.json) | Reshaped + | Reshaped
+[`surf_sanctuary_css`](native/surf_sanctuary_css.json) | Reshaped + | Reshaped
+[`surf_sandtrap`](native/surf_sandtrap.json) | Reshaped + | Reshaped
+[`surf_sandtrap2`](native/surf_sandtrap2.json) | Box + | Box
+[`surf_sandtrap2_css`](native/surf_sandtrap2_css.json) | Box + | Box
+[`surf_sandtrap_css`](native/surf_sandtrap_css.json) | Reshaped + | Reshaped
+[`surf_saturday`](native/surf_saturday.json) | Box + | Box
+[`surf_saturday_css`](native/surf_saturday_css.json) | Box + | Box
+[`surf_seaworld`](native/surf_seaworld.json) | Reshaped + | Reshaped
+[`surf_seaworld_fix`](native/surf_seaworld_fix.json) | Reshaped + | Reshaped
+[`surf_sedona`](native/surf_sedona.json) | Reshaped + | —
+[`surf_sedona_css`](native/surf_sedona_css.json) | Reshaped + | —
+[`surf_semesterbreak`](native/surf_semesterbreak.json) | Reshaped + | Reshaped
+[`surf_semesterbreak_css`](native/surf_semesterbreak_css.json) | Reshaped + | Reshaped
+[`surf_shape`](native/surf_shape.json) | Box + | Box
+[`surf_shy`](native/surf_shy.json) | Box + | Box
+[`surf_shy_css`](native/surf_shy_css.json) | Box + | Box
+[`surf_simpsons_source`](native/surf_simpsons_source.json) | Reshaped + | Reshaped
+[`surf_simpsons_source_css`](native/surf_simpsons_source_css.json) | Reshaped + | Reshaped
+[`surf_skipalot`](native/surf_skipalot.json) | — | Reshaped
+[`surf_skipalot_css`](native/surf_skipalot_css.json) | — | Reshaped
+[`surf_smart`](native/surf_smart.json) | Box + | Box
+[`surf_solitude`](native/surf_solitude.json) | — | Reshaped
+[`surf_solitude_css`](native/surf_solitude_css.json) | — | Reshaped
+[`surf_spacejam`](native/surf_spacejam.json) | Box + | Box
+[`surf_spacejam_css`](native/surf_spacejam_css.json) | Box + | Box
+[`surf_spooky`](native/surf_spooky.json) | Box + | Box
+[`surf_spooky_css`](native/surf_spooky_css.json) | Box + | Box
+[`surf_squirrelsonvacation_css`](native/surf_squirrelsonvacation_css.json) | — | Reshaped
+[`surf_stonks`](native/surf_stonks.json) | Reshaped + | Reshaped
+[`surf_stonks_css`](native/surf_stonks_css.json) | Reshaped + | Reshaped
+[`surf_suburbia`](native/surf_suburbia.json) | Reshaped + | Reshaped
+[`surf_suburbia_css`](native/surf_suburbia_css.json) | Reshaped + | Reshaped
+[`surf_summer`](native/surf_summer.json) | Reshaped + | Reshaped
+[`surf_summer_ksf`](native/surf_summer_ksf.json) | Reshaped + | Reshaped
+[`surf_sunnyhappylove`](native/surf_sunnyhappylove.json) | Box + | Box
+[`surf_sunnyhappylove_css`](native/surf_sunnyhappylove_css.json) | Box + | Box
+[`surf_sup`](native/surf_sup.json) | Reshaped + | Reshaped
+[`surf_syria`](native/surf_syria.json) | Reshaped + | Reshaped
+[`surf_syria_css`](native/surf_syria_css.json) | Reshaped + | Reshaped
+[`surf_tensile`](native/surf_tensile.json) | Reshaped + | Reshaped
+[`surf_tensile_njv`](native/surf_tensile_njv.json) | Reshaped + | Reshaped
+[`surf_the_gloaming`](native/surf_the_gloaming.json) | Box + | Box
+[`surf_tiltberg`](native/surf_tiltberg.json) | Reshaped + | Reshaped
+[`surf_tranquil`](native/surf_tranquil.json) | Reshaped + | Reshaped
+[`surf_tuscany`](native/surf_tuscany.json) | Reshaped + | Reshaped
+[`surf_tuscany_css`](native/surf_tuscany_css.json) | Reshaped + | Reshaped
+[`surf_twilight`](native/surf_twilight.json) | Reshaped + | Reshaped
+[`surf_twilight_njv`](native/surf_twilight_njv.json) | Reshaped + | Reshaped
+[`surf_verge`](native/surf_verge.json) | Reshaped + | Reshaped
+[`surf_verge_css`](native/surf_verge_css.json) | Reshaped + | Reshaped
+[`surf_wank`](native/surf_wank.json) | Box + | Box
+[`surf_waterworks`](native/surf_waterworks.json) | Reshaped + | Reshaped
+[`surf_waterworks_css`](native/surf_waterworks_css.json) | Reshaped + | Reshaped
+[`surf_whatever`](native/surf_whatever.json) | Reshaped + | Reshaped
+[`surf_whatever_css`](native/surf_whatever_css.json) | Reshaped + | Reshaped
+[`surf_whiteout`](native/surf_whiteout.json) | Reshaped | Reshaped
+[`surf_windrunner`](native/surf_windrunner.json) | Box + | Box
+[`surf_zae`](native/surf_zae.json) | Box + | Box
+[`surf_zealand`](native/surf_zealand.json) | Reshaped + | Box
+[`surf_zealand_css`](native/surf_zealand_css.json) | Reshaped + | Box
+[`surf_zenith`](native/surf_zenith.json) | Reshaped + | Reshaped
+[`surf_zenith_css`](native/surf_zenith_css.json) | Reshaped + | Reshaped
+[`surf_zor`](native/surf_zor.json) | — | Reshaped
+[`surf_zor_css`](native/surf_zor_css.json) | — | Reshaped
 
 #### Surf · Tier 3 (223)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`surf_1day`](native/surf_1day.json) | [Reshaped +](z/surf_1day.json) | [Reshaped](bhoptimer/z/surf_1day.json)
-[`surf_abstinens`](native/surf_abstinens.json) | [Reshaped +](z/surf_abstinens.json) | [Reshaped](bhoptimer/z/surf_abstinens.json)
-[`surf_abstinens_css`](native/surf_abstinens_css.json) | [Reshaped +](z/surf_abstinens_css.json) | [Reshaped](bhoptimer/z/surf_abstinens_css.json)
-[`surf_aeron`](native/surf_aeron.json) | [Reshaped +](z/surf_aeron.json) | [Reshaped](bhoptimer/z/surf_aeron.json)
-[`surf_aeron_css`](native/surf_aeron_css.json) | [Reshaped +](z/surf_aeron_css.json) | [Reshaped](bhoptimer/z/surf_aeron_css.json)
-[`surf_amnytas`](native/surf_amnytas.json) | — | [Reshaped](bhoptimer/z/surf_amnytas.json)
-[`surf_anomaly`](native/surf_anomaly.json) | [Reshaped +](z/surf_anomaly.json) | [Reshaped](bhoptimer/z/surf_anomaly.json)
-[`surf_aspect`](native/surf_aspect.json) | [Box +](z/surf_aspect.json) | [Box](bhoptimer/z/surf_aspect.json)
-[`surf_be_gentle`](native/surf_be_gentle.json) | [Box +](z/surf_be_gentle.json) | [Box](bhoptimer/z/surf_be_gentle.json)
-[`surf_ben10`](native/surf_ben10.json) | [Reshaped +](z/surf_ben10.json) | —
-[`surf_ben10_css`](native/surf_ben10_css.json) | [Reshaped +](z/surf_ben10_css.json) | —
-[`surf_beverages`](native/surf_beverages.json) | [Reshaped +](z/surf_beverages.json) | [Reshaped](bhoptimer/z/surf_beverages.json)
-[`surf_bikini_bottom`](native/surf_bikini_bottom.json) | [Reshaped +](z/surf_bikini_bottom.json) | [Reshaped](bhoptimer/z/surf_bikini_bottom.json)
-[`surf_bikini_bottom_css`](native/surf_bikini_bottom_css.json) | [Reshaped +](z/surf_bikini_bottom_css.json) | [Reshaped](bhoptimer/z/surf_bikini_bottom_css.json)
-[`surf_boogie_woogie`](native/surf_boogie_woogie.json) | [Reshaped +](z/surf_boogie_woogie.json) | [Reshaped](bhoptimer/z/surf_boogie_woogie.json)
-[`surf_boomer`](native/surf_boomer.json) | [Reshaped +](z/surf_boomer.json) | [Reshaped](bhoptimer/z/surf_boomer.json)
-[`surf_borderlands_h`](native/surf_borderlands_h.json) | [Box +](z/surf_borderlands_h.json) | [Box](bhoptimer/z/surf_borderlands_h.json)
-[`surf_bossfight`](native/surf_bossfight.json) | [Reshaped +](z/surf_bossfight.json) | [Reshaped](bhoptimer/z/surf_bossfight.json)
-[`surf_bossfight_css`](native/surf_bossfight_css.json) | [Reshaped +](z/surf_bossfight_css.json) | [Reshaped](bhoptimer/z/surf_bossfight_css.json)
-[`surf_bumpybusride`](native/surf_bumpybusride.json) | [Box +](z/surf_bumpybusride.json) | [Box](bhoptimer/z/surf_bumpybusride.json)
-[`surf_calamity`](native/surf_calamity.json) | [Box +](z/surf_calamity.json) | [Box](bhoptimer/z/surf_calamity.json)
-[`surf_calamity_njv`](native/surf_calamity_njv.json) | [Box +](z/surf_calamity_njv.json) | [Box](bhoptimer/z/surf_calamity_njv.json)
-[`surf_carbon`](native/surf_carbon.json) | [Reshaped +](z/surf_carbon.json) | [Reshaped](bhoptimer/z/surf_carbon.json)
-[`surf_carbon_css`](native/surf_carbon_css.json) | [Reshaped +](z/surf_carbon_css.json) | [Reshaped](bhoptimer/z/surf_carbon_css.json)
-[`surf_cartoon`](native/surf_cartoon.json) | [Reshaped +](z/surf_cartoon.json) | [Reshaped](bhoptimer/z/surf_cartoon.json)
-[`surf_cartoon_css`](native/surf_cartoon_css.json) | [Reshaped +](z/surf_cartoon_css.json) | [Reshaped](bhoptimer/z/surf_cartoon_css.json)
-[`surf_cavemissile`](native/surf_cavemissile.json) | [Reshaped +](z/surf_cavemissile.json) | [Reshaped](bhoptimer/z/surf_cavemissile.json)
-[`surf_cavemissile_fix`](native/surf_cavemissile_fix.json) | [Reshaped +](z/surf_cavemissile_fix.json) | [Reshaped](bhoptimer/z/surf_cavemissile_fix.json)
-[`surf_centipedes`](native/surf_centipedes.json) | [Reshaped +](z/surf_centipedes.json) | [Reshaped](bhoptimer/z/surf_centipedes.json)
-[`surf_christmas`](native/surf_christmas.json) | [Reshaped +](z/surf_christmas.json) | [Reshaped](bhoptimer/z/surf_christmas.json)
-[`surf_christmas2_css`](native/surf_christmas2_css.json) | [Reshaped +](z/surf_christmas2_css.json) | [Reshaped](bhoptimer/z/surf_christmas2_css.json)
-[`surf_christmas3_css`](native/surf_christmas3_css.json) | [Box +](z/surf_christmas3_css.json) | [Box](bhoptimer/z/surf_christmas3_css.json)
-[`surf_christmas_css`](native/surf_christmas_css.json) | [Reshaped +](z/surf_christmas_css.json) | [Reshaped](bhoptimer/z/surf_christmas_css.json)
-[`surf_colony`](native/surf_colony.json) | [Box +](z/surf_colony.json) | [Box](bhoptimer/z/surf_colony.json)
-[`surf_compulsive`](native/surf_compulsive.json) | [Reshaped +](z/surf_compulsive.json) | [Reshaped](bhoptimer/z/surf_compulsive.json)
-[`surf_compulsive_njv`](native/surf_compulsive_njv.json) | [Reshaped +](z/surf_compulsive_njv.json) | [Reshaped](bhoptimer/z/surf_compulsive_njv.json)
-[`surf_cosmo`](native/surf_cosmo.json) | [Reshaped +](z/surf_cosmo.json) | [Box](bhoptimer/z/surf_cosmo.json)
-[`surf_cosmo_css`](native/surf_cosmo_css.json) | [Reshaped +](z/surf_cosmo_css.json) | [Box](bhoptimer/z/surf_cosmo_css.json)
-[`surf_cubic`](native/surf_cubic.json) | [Box +](z/surf_cubic.json) | [Box](bhoptimer/z/surf_cubic.json)
-[`surf_cubic_ksf`](native/surf_cubic_ksf.json) | [Box +](z/surf_cubic_ksf.json) | [Box](bhoptimer/z/surf_cubic_ksf.json)
-[`surf_cyanide`](native/surf_cyanide.json) | — | [Box](bhoptimer/z/surf_cyanide.json)
-[`surf_cyka`](native/surf_cyka.json) | [Reshaped +](z/surf_cyka.json) | [Reshaped](bhoptimer/z/surf_cyka.json)
-[`surf_cyka_ksf`](native/surf_cyka_ksf.json) | [Reshaped +](z/surf_cyka_ksf.json) | [Reshaped](bhoptimer/z/surf_cyka_ksf.json)
-[`surf_depths`](native/surf_depths.json) | [Reshaped +](z/surf_depths.json) | [Reshaped](bhoptimer/z/surf_depths.json)
-[`surf_depths_css`](native/surf_depths_css.json) | [Reshaped +](z/surf_depths_css.json) | [Reshaped](bhoptimer/z/surf_depths_css.json)
-[`surf_deteriorate_css`](native/surf_deteriorate_css.json) | [Reshaped +](z/surf_deteriorate_css.json) | [Reshaped](bhoptimer/z/surf_deteriorate_css.json)
-[`surf_dhyana`](native/surf_dhyana.json) | [Box +](z/surf_dhyana.json) | [Box](bhoptimer/z/surf_dhyana.json)
-[`surf_dhyana_css`](native/surf_dhyana_css.json) | [Box +](z/surf_dhyana_css.json) | [Box](bhoptimer/z/surf_dhyana_css.json)
-[`surf_diverge`](native/surf_diverge.json) | — | [Reshaped](bhoptimer/z/surf_diverge.json)
-[`surf_diverge_css`](native/surf_diverge_css.json) | — | [Reshaped](bhoptimer/z/surf_diverge_css.json)
-[`surf_dynasty`](native/surf_dynasty.json) | [Reshaped +](z/surf_dynasty.json) | [Reshaped](bhoptimer/z/surf_dynasty.json)
-[`surf_dynasty_css`](native/surf_dynasty_css.json) | [Reshaped +](z/surf_dynasty_css.json) | [Reshaped](bhoptimer/z/surf_dynasty_css.json)
-[`surf_ecosystem`](native/surf_ecosystem.json) | [Reshaped +](z/surf_ecosystem.json) | [Reshaped](bhoptimer/z/surf_ecosystem.json)
-[`surf_ecosystem_css`](native/surf_ecosystem_css.json) | [Reshaped +](z/surf_ecosystem_css.json) | [Reshaped](bhoptimer/z/surf_ecosystem_css.json)
-[`surf_ember`](native/surf_ember.json) | [Reshaped +](z/surf_ember.json) | [Reshaped](bhoptimer/z/surf_ember.json)
-[`surf_ember_css`](native/surf_ember_css.json) | [Reshaped +](z/surf_ember_css.json) | [Reshaped](bhoptimer/z/surf_ember_css.json)
-[`surf_eunoia_css`](native/surf_eunoia_css.json) | [Reshaped +](z/surf_eunoia_css.json) | [Reshaped](bhoptimer/z/surf_eunoia_css.json)
-[`surf_executioner`](native/surf_executioner.json) | — | [Reshaped](bhoptimer/z/surf_executioner.json)
-[`surf_executioner_css`](native/surf_executioner_css.json) | — | [Reshaped](bhoptimer/z/surf_executioner_css.json)
-[`surf_exxak`](native/surf_exxak.json) | [Box +](z/surf_exxak.json) | [Box](bhoptimer/z/surf_exxak.json)
-[`surf_exxak_css`](native/surf_exxak_css.json) | [Box +](z/surf_exxak_css.json) | [Box](bhoptimer/z/surf_exxak_css.json)
-[`surf_ezclap`](native/surf_ezclap.json) | — | [Reshaped](bhoptimer/z/surf_ezclap.json)
-[`surf_ezclap_css`](native/surf_ezclap_css.json) | — | [Reshaped](bhoptimer/z/surf_ezclap_css.json)
-[`surf_fantasy`](native/surf_fantasy.json) | [Reshaped +](z/surf_fantasy.json) | [Reshaped](bhoptimer/z/surf_fantasy.json)
-[`surf_fantasy_css`](native/surf_fantasy_css.json) | [Reshaped +](z/surf_fantasy_css.json) | [Reshaped](bhoptimer/z/surf_fantasy_css.json)
-[`surf_fast`](native/surf_fast.json) | — | [Box](bhoptimer/z/surf_fast.json)
-[`surf_fast_css`](native/surf_fast_css.json) | [Box +](z/surf_fast_css.json) | [Box](bhoptimer/z/surf_fast_css.json)
-[`surf_fiellu`](native/surf_fiellu.json) | [Reshaped +](z/surf_fiellu.json) | [Reshaped](bhoptimer/z/surf_fiellu.json)
-[`surf_fiellu_ksf`](native/surf_fiellu_ksf.json) | [Reshaped +](z/surf_fiellu_ksf.json) | [Reshaped](bhoptimer/z/surf_fiellu_ksf.json)
-[`surf_frequency`](native/surf_frequency.json) | [Reshaped +](z/surf_frequency.json) | [Reshaped](bhoptimer/z/surf_frequency.json)
-[`surf_frequency_njv`](native/surf_frequency_njv.json) | [Reshaped +](z/surf_frequency_njv.json) | [Reshaped](bhoptimer/z/surf_frequency_njv.json)
-[`surf_frey2_ksf`](native/surf_frey2_ksf.json) | [Box +](z/surf_frey2_ksf.json) | [Box](bhoptimer/z/surf_frey2_ksf.json)
-[`surf_friday`](native/surf_friday.json) | [Box +](z/surf_friday.json) | [Box](bhoptimer/z/surf_friday.json)
-[`surf_friday_css`](native/surf_friday_css.json) | [Box +](z/surf_friday_css.json) | [Box](bhoptimer/z/surf_friday_css.json)
-[`surf_fruits_css`](native/surf_fruits_css.json) | [Reshaped +](z/surf_fruits_css.json) | [Reshaped](bhoptimer/z/surf_fruits_css.json)
-[`surf_frus`](native/surf_frus.json) | [Reshaped +](z/surf_frus.json) | [Reshaped](bhoptimer/z/surf_frus.json)
-[`surf_frus_njv`](native/surf_frus_njv.json) | [Reshaped +](z/surf_frus_njv.json) | [Reshaped](bhoptimer/z/surf_frus_njv.json)
-[`surf_greek`](native/surf_greek.json) | [Reshaped +](z/surf_greek.json) | [Reshaped](bhoptimer/z/surf_greek.json)
-[`surf_happyhands2`](native/surf_happyhands2.json) | [Reshaped +](z/surf_happyhands2.json) | [Reshaped](bhoptimer/z/surf_happyhands2.json)
-[`surf_happyhands2_css`](native/surf_happyhands2_css.json) | [Reshaped +](z/surf_happyhands2_css.json) | [Reshaped](bhoptimer/z/surf_happyhands2_css.json)
-[`surf_happyhands3`](native/surf_happyhands3.json) | [Reshaped +](z/surf_happyhands3.json) | [Reshaped](bhoptimer/z/surf_happyhands3.json)
-[`surf_happyhands3_css`](native/surf_happyhands3_css.json) | [Reshaped +](z/surf_happyhands3_css.json) | [Reshaped](bhoptimer/z/surf_happyhands3_css.json)
-[`surf_happyhands4_css`](native/surf_happyhands4_css.json) | [Reshaped +](z/surf_happyhands4_css.json) | [Reshaped](bhoptimer/z/surf_happyhands4_css.json)
-[`surf_happyhands5`](native/surf_happyhands5.json) | — | [Reshaped](bhoptimer/z/surf_happyhands5.json)
-[`surf_happyhands5_css`](native/surf_happyhands5_css.json) | — | [Reshaped](bhoptimer/z/surf_happyhands5_css.json)
-[`surf_healthy`](native/surf_healthy.json) | [Reshaped +](z/surf_healthy.json) | [Reshaped](bhoptimer/z/surf_healthy.json)
-[`surf_healthy_css`](native/surf_healthy_css.json) | [Reshaped +](z/surf_healthy_css.json) | [Reshaped](bhoptimer/z/surf_healthy_css.json)
-[`surf_hellenic`](native/surf_hellenic.json) | [Box +](z/surf_hellenic.json) | [Box](bhoptimer/z/surf_hellenic.json)
-[`surf_hellenic_css`](native/surf_hellenic_css.json) | [Box +](z/surf_hellenic_css.json) | [Box](bhoptimer/z/surf_hellenic_css.json)
-[`surf_hob`](native/surf_hob.json) | [Reshaped +](z/surf_hob.json) | [Reshaped](bhoptimer/z/surf_hob.json)
-[`surf_hob_css`](native/surf_hob_css.json) | [Reshaped +](z/surf_hob_css.json) | [Reshaped](bhoptimer/z/surf_hob_css.json)
-[`surf_honour`](native/surf_honour.json) | [Reshaped +](z/surf_honour.json) | [Reshaped](bhoptimer/z/surf_honour.json)
-[`surf_honour_css`](native/surf_honour_css.json) | [Reshaped +](z/surf_honour_css.json) | [Reshaped](bhoptimer/z/surf_honour_css.json)
-[`surf_industries`](native/surf_industries.json) | [Box +](z/surf_industries.json) | [Box](bhoptimer/z/surf_industries.json)
-[`surf_inspire`](native/surf_inspire.json) | [Reshaped +](z/surf_inspire.json) | [Reshaped](bhoptimer/z/surf_inspire.json)
-[`surf_kaaba_css`](native/surf_kaaba_css.json) | [Box +](z/surf_kaaba_css.json) | [Box](bhoptimer/z/surf_kaaba_css.json)
-[`surf_kitsune2`](native/surf_kitsune2.json) | [Reshaped +](z/surf_kitsune2.json) | [Reshaped](bhoptimer/z/surf_kitsune2.json)
-[`surf_kitsune2_css`](native/surf_kitsune2_css.json) | [Reshaped +](z/surf_kitsune2_css.json) | [Reshaped](bhoptimer/z/surf_kitsune2_css.json)
-[`surf_krow10`](native/surf_krow10.json) | [Reshaped +](z/surf_krow10.json) | [Reshaped](bhoptimer/z/surf_krow10.json)
-[`surf_krow10_css`](native/surf_krow10_css.json) | [Reshaped +](z/surf_krow10_css.json) | [Reshaped](bhoptimer/z/surf_krow10_css.json)
-[`surf_kvas`](native/surf_kvas.json) | [Reshaped +](z/surf_kvas.json) | [Reshaped](bhoptimer/z/surf_kvas.json)
-[`surf_leesriize`](native/surf_leesriize.json) | [Reshaped +](z/surf_leesriize.json) | [Reshaped](bhoptimer/z/surf_leesriize.json)
-[`surf_leesriize_ksf`](native/surf_leesriize_ksf.json) | [Reshaped +](z/surf_leesriize_ksf.json) | [Reshaped](bhoptimer/z/surf_leesriize_ksf.json)
-[`surf_life_of_cow_css`](native/surf_life_of_cow_css.json) | [Reshaped +](z/surf_life_of_cow_css.json) | [Reshaped](bhoptimer/z/surf_life_of_cow_css.json)
-[`surf_lore`](native/surf_lore.json) | [Reshaped +](z/surf_lore.json) | [Reshaped](bhoptimer/z/surf_lore.json)
-[`surf_lost`](native/surf_lost.json) | — | [Reshaped](bhoptimer/z/surf_lost.json)
-[`surf_lost2`](native/surf_lost2.json) | — | [Reshaped](bhoptimer/z/surf_lost2.json)
-[`surf_lost2_css`](native/surf_lost2_css.json) | — | [Reshaped](bhoptimer/z/surf_lost2_css.json)
-[`surf_lost_css`](native/surf_lost_css.json) | — | [Reshaped](bhoptimer/z/surf_lost_css.json)
-[`surf_low_production`](native/surf_low_production.json) | [Box +](z/surf_low_production.json) | [Box](bhoptimer/z/surf_low_production.json)
-[`surf_low_production_css`](native/surf_low_production_css.json) | [Box +](z/surf_low_production_css.json) | [Box](bhoptimer/z/surf_low_production_css.json)
-[`surf_meme`](native/surf_meme.json) | [Reshaped +](z/surf_meme.json) | [Reshaped](bhoptimer/z/surf_meme.json)
-[`surf_mesa_aether`](native/surf_mesa_aether.json) | [Box +](z/surf_mesa_aether.json) | [Box](bhoptimer/z/surf_mesa_aether.json)
-[`surf_mesa_aether_css`](native/surf_mesa_aether_css.json) | [Box +](z/surf_mesa_aether_css.json) | [Box](bhoptimer/z/surf_mesa_aether_css.json)
-[`surf_methadone`](native/surf_methadone.json) | [Reshaped +](z/surf_methadone.json) | [Reshaped](bhoptimer/z/surf_methadone.json)
-[`surf_midsommar`](native/surf_midsommar.json) | [Box +](z/surf_midsommar.json) | [Box](bhoptimer/z/surf_midsommar.json)
-[`surf_milkyway`](native/surf_milkyway.json) | [Reshaped +](z/surf_milkyway.json) | [Reshaped](bhoptimer/z/surf_milkyway.json)
-[`surf_milkyway_css`](native/surf_milkyway_css.json) | [Reshaped +](z/surf_milkyway_css.json) | [Reshaped](bhoptimer/z/surf_milkyway_css.json)
-[`surf_minigolf`](native/surf_minigolf.json) | [Reshaped +](z/surf_minigolf.json) | [Reshaped](bhoptimer/z/surf_minigolf.json)
-[`surf_minigolf_ksf`](native/surf_minigolf_ksf.json) | [Reshaped +](z/surf_minigolf_ksf.json) | [Reshaped](bhoptimer/z/surf_minigolf_ksf.json)
-[`surf_monolith`](native/surf_monolith.json) | [Reshaped +](z/surf_monolith.json) | —
-[`surf_monolith_css`](native/surf_monolith_css.json) | [Reshaped +](z/surf_monolith_css.json) | —
-[`surf_mushroom_ksf`](native/surf_mushroom_ksf.json) | [Reshaped +](z/surf_mushroom_ksf.json) | [Reshaped](bhoptimer/z/surf_mushroom_ksf.json)
-[`surf_not_quite_goliath`](native/surf_not_quite_goliath.json) | [Reshaped +](z/surf_not_quite_goliath.json) | [Reshaped](bhoptimer/z/surf_not_quite_goliath.json)
-[`surf_not_quite_goliath_css`](native/surf_not_quite_goliath_css.json) | [Reshaped +](z/surf_not_quite_goliath_css.json) | [Reshaped](bhoptimer/z/surf_not_quite_goliath_css.json)
-[`surf_not_so_generated`](native/surf_not_so_generated.json) | — | [Reshaped](bhoptimer/z/surf_not_so_generated.json)
-[`surf_not_so_generated_css`](native/surf_not_so_generated_css.json) | — | [Reshaped](bhoptimer/z/surf_not_so_generated_css.json)
-[`surf_ny_advance`](native/surf_ny_advance.json) | [Reshaped +](z/surf_ny_advance.json) | [Reshaped](bhoptimer/z/surf_ny_advance.json)
-[`surf_ny_advance_css`](native/surf_ny_advance_css.json) | [Reshaped +](z/surf_ny_advance_css.json) | [Reshaped](bhoptimer/z/surf_ny_advance_css.json)
-[`surf_oasis`](native/surf_oasis.json) | [Box +](z/surf_oasis.json) | [Box](bhoptimer/z/surf_oasis.json)
-[`surf_oasis_css`](native/surf_oasis_css.json) | [Box +](z/surf_oasis_css.json) | [Box](bhoptimer/z/surf_oasis_css.json)
-[`surf_ofrenda`](native/surf_ofrenda.json) | — | [Box](bhoptimer/z/surf_ofrenda.json)
-[`surf_ofrenda_css`](native/surf_ofrenda_css.json) | — | [Box](bhoptimer/z/surf_ofrenda_css.json)
-[`surf_ofsfice`](native/surf_ofsfice.json) | [Reshaped +](z/surf_ofsfice.json) | [Reshaped](bhoptimer/z/surf_ofsfice.json)
-[`surf_olympics`](native/surf_olympics.json) | [Reshaped +](z/surf_olympics.json) | [Reshaped](bhoptimer/z/surf_olympics.json)
-[`surf_olympics_css`](native/surf_olympics_css.json) | [Reshaped +](z/surf_olympics_css.json) | [Reshaped](bhoptimer/z/surf_olympics_css.json)
-[`surf_omnibus`](native/surf_omnibus.json) | [Reshaped +](z/surf_omnibus.json) | [Reshaped](bhoptimer/z/surf_omnibus.json)
-[`surf_oompa_loompa`](native/surf_oompa_loompa.json) | [Reshaped +](z/surf_oompa_loompa.json) | [Box](bhoptimer/z/surf_oompa_loompa.json)
-[`surf_oompa_loompa_css`](native/surf_oompa_loompa_css.json) | [Reshaped +](z/surf_oompa_loompa_css.json) | [Box](bhoptimer/z/surf_oompa_loompa_css.json)
-[`surf_outside`](native/surf_outside.json) | [Reshaped +](z/surf_outside.json) | [Reshaped](bhoptimer/z/surf_outside.json)
-[`surf_pagoda`](native/surf_pagoda.json) | — | [Box](bhoptimer/z/surf_pagoda.json)
-[`surf_pagoda_css`](native/surf_pagoda_css.json) | — | [Box](bhoptimer/z/surf_pagoda_css.json)
-[`surf_pandora_css`](native/surf_pandora_css.json) | [Reshaped +](z/surf_pandora_css.json) | [Box](bhoptimer/z/surf_pandora_css.json)
-[`surf_parc_colore`](native/surf_parc_colore.json) | [Reshaped +](z/surf_parc_colore.json) | [Reshaped](bhoptimer/z/surf_parc_colore.json)
-[`surf_parc_colore_css`](native/surf_parc_colore_css.json) | [Reshaped +](z/surf_parc_colore_css.json) | [Reshaped](bhoptimer/z/surf_parc_colore_css.json)
-[`surf_phantasia`](native/surf_phantasia.json) | [Reshaped +](z/surf_phantasia.json) | [Reshaped](bhoptimer/z/surf_phantasia.json)
-[`surf_phantasia_css`](native/surf_phantasia_css.json) | [Reshaped +](z/surf_phantasia_css.json) | [Reshaped](bhoptimer/z/surf_phantasia_css.json)
-[`surf_prevail`](native/surf_prevail.json) | [Box +](z/surf_prevail.json) | [Box](bhoptimer/z/surf_prevail.json)
-[`surf_prevail_css`](native/surf_prevail_css.json) | [Box +](z/surf_prevail_css.json) | [Box](bhoptimer/z/surf_prevail_css.json)
-[`surf_psychedelia`](native/surf_psychedelia.json) | — | [Reshaped](bhoptimer/z/surf_psychedelia.json)
-[`surf_psychedelia_css`](native/surf_psychedelia_css.json) | — | [Reshaped](bhoptimer/z/surf_psychedelia_css.json)
-[`surf_queen_of_the_ween`](native/surf_queen_of_the_ween.json) | [Reshaped +](z/surf_queen_of_the_ween.json) | [Reshaped](bhoptimer/z/surf_queen_of_the_ween.json)
-[`surf_rise_css`](native/surf_rise_css.json) | — | [Reshaped](bhoptimer/z/surf_rise_css.json)
-[`surf_roman`](native/surf_roman.json) | [Box +](z/surf_roman.json) | [Box](bhoptimer/z/surf_roman.json)
-[`surf_roman_v2`](native/surf_roman_v2.json) | [Box +](z/surf_roman_v2.json) | [Box](bhoptimer/z/surf_roman_v2.json)
-[`surf_sandbrick`](native/surf_sandbrick.json) | [Reshaped +](z/surf_sandbrick.json) | [Reshaped](bhoptimer/z/surf_sandbrick.json)
-[`surf_sandbrick_css`](native/surf_sandbrick_css.json) | [Reshaped +](z/surf_sandbrick_css.json) | [Reshaped](bhoptimer/z/surf_sandbrick_css.json)
-[`surf_sandstorm2`](native/surf_sandstorm2.json) | [Reshaped +](z/surf_sandstorm2.json) | [Reshaped](bhoptimer/z/surf_sandstorm2.json)
-[`surf_sandstorm2_css`](native/surf_sandstorm2_css.json) | [Reshaped +](z/surf_sandstorm2_css.json) | [Reshaped](bhoptimer/z/surf_sandstorm2_css.json)
-[`surf_sanguine`](native/surf_sanguine.json) | [Reshaped +](z/surf_sanguine.json) | [Reshaped](bhoptimer/z/surf_sanguine.json)
-[`surf_sanguine_css`](native/surf_sanguine_css.json) | [Reshaped +](z/surf_sanguine_css.json) | [Reshaped](bhoptimer/z/surf_sanguine_css.json)
-[`surf_scarlet_ksf`](native/surf_scarlet_ksf.json) | [Box +](z/surf_scarlet_ksf.json) | [Box](bhoptimer/z/surf_scarlet_ksf.json)
-[`surf_sci_fi`](native/surf_sci_fi.json) | [Reshaped +](z/surf_sci_fi.json) | [Reshaped](bhoptimer/z/surf_sci_fi.json)
-[`surf_sci_fi_css`](native/surf_sci_fi_css.json) | [Reshaped +](z/surf_sci_fi_css.json) | [Reshaped](bhoptimer/z/surf_sci_fi_css.json)
-[`surf_scientist`](native/surf_scientist.json) | — | [Reshaped](bhoptimer/z/surf_scientist.json)
-[`surf_seaside`](native/surf_seaside.json) | [Reshaped +](z/surf_seaside.json) | [Reshaped](bhoptimer/z/surf_seaside.json)
-[`surf_sequoia`](native/surf_sequoia.json) | [Reshaped +](z/surf_sequoia.json) | [Reshaped](bhoptimer/z/surf_sequoia.json)
-[`surf_serenity_css`](native/surf_serenity_css.json) | [Reshaped +](z/surf_serenity_css.json) | [Reshaped](bhoptimer/z/surf_serenity_css.json)
-[`surf_shady`](native/surf_shady.json) | [Box +](z/surf_shady.json) | [Box](bhoptimer/z/surf_shady.json)
-[`surf_simpsons2`](native/surf_simpsons2.json) | — | [Reshaped](bhoptimer/z/surf_simpsons2.json)
-[`surf_simpsons2_css`](native/surf_simpsons2_css.json) | — | [Reshaped](bhoptimer/z/surf_simpsons2_css.json)
-[`surf_sinner_ksf`](native/surf_sinner_ksf.json) | [Reshaped +](z/surf_sinner_ksf.json) | [Reshaped](bhoptimer/z/surf_sinner_ksf.json)
-[`surf_sinsane_ez`](native/surf_sinsane_ez.json) | [Reshaped +](z/surf_sinsane_ez.json) | [Reshaped](bhoptimer/z/surf_sinsane_ez.json)
-[`surf_sirius`](native/surf_sirius.json) | [Reshaped +](z/surf_sirius.json) | [Reshaped](bhoptimer/z/surf_sirius.json)
-[`surf_sketchy`](native/surf_sketchy.json) | [Reshaped +](z/surf_sketchy.json) | [Reshaped](bhoptimer/z/surf_sketchy.json)
-[`surf_sky_ages`](native/surf_sky_ages.json) | [Reshaped +](z/surf_sky_ages.json) | [Reshaped](bhoptimer/z/surf_sky_ages.json)
-[`surf_sky_ages_css`](native/surf_sky_ages_css.json) | [Reshaped +](z/surf_sky_ages_css.json) | [Reshaped](bhoptimer/z/surf_sky_ages_css.json)
-[`surf_slobs`](native/surf_slobs.json) | [Box +](z/surf_slobs.json) | [Box](bhoptimer/z/surf_slobs.json)
-[`surf_slobs_css`](native/surf_slobs_css.json) | [Box +](z/surf_slobs_css.json) | [Box](bhoptimer/z/surf_slobs_css.json)
-[`surf_smaragd`](native/surf_smaragd.json) | [Reshaped +](z/surf_smaragd.json) | [Reshaped](bhoptimer/z/surf_smaragd.json)
-[`surf_smaragd_fix`](native/surf_smaragd_fix.json) | [Reshaped +](z/surf_smaragd_fix.json) | [Reshaped](bhoptimer/z/surf_smaragd_fix.json)
-[`surf_squirrelsonvacation`](native/surf_squirrelsonvacation.json) | — | [Reshaped](bhoptimer/z/surf_squirrelsonvacation.json)
-[`surf_stonework2`](native/surf_stonework2.json) | [Box +](z/surf_stonework2.json) | [Box](bhoptimer/z/surf_stonework2.json)
-[`surf_stonework2_css`](native/surf_stonework2_css.json) | [Box +](z/surf_stonework2_css.json) | [Box](bhoptimer/z/surf_stonework2_css.json)
-[`surf_subway`](native/surf_subway.json) | [Reshaped +](z/surf_subway.json) | [Box](bhoptimer/z/surf_subway.json)
-[`surf_subway_css`](native/surf_subway_css.json) | [Reshaped +](z/surf_subway_css.json) | [Box](bhoptimer/z/surf_subway_css.json)
-[`surf_swagtoast`](native/surf_swagtoast.json) | [Reshaped +](z/surf_swagtoast.json) | [Reshaped](bhoptimer/z/surf_swagtoast.json)
-[`surf_swagtoast_css`](native/surf_swagtoast_css.json) | [Reshaped +](z/surf_swagtoast_css.json) | [Reshaped](bhoptimer/z/surf_swagtoast_css.json)
-[`surf_tempest`](native/surf_tempest.json) | [Box +](z/surf_tempest.json) | [Box](bhoptimer/z/surf_tempest.json)
-[`surf_the_internet`](native/surf_the_internet.json) | [Reshaped +](z/surf_the_internet.json) | [Reshaped](bhoptimer/z/surf_the_internet.json)
-[`surf_threnody`](native/surf_threnody.json) | [Box +](z/surf_threnody.json) | [Box](bhoptimer/z/surf_threnody.json)
-[`surf_threnody_css`](native/surf_threnody_css.json) | [Box +](z/surf_threnody_css.json) | [Box](bhoptimer/z/surf_threnody_css.json)
-[`surf_tron`](native/surf_tron.json) | [Reshaped +](z/surf_tron.json) | [Reshaped](bhoptimer/z/surf_tron.json)
-[`surf_tron_njv`](native/surf_tron_njv.json) | [Reshaped +](z/surf_tron_njv.json) | [Reshaped](bhoptimer/z/surf_tron_njv.json)
-[`surf_tropic`](native/surf_tropic.json) | [Reshaped +](z/surf_tropic.json) | [Reshaped](bhoptimer/z/surf_tropic.json)
-[`surf_tropic_ksf`](native/surf_tropic_ksf.json) | [Reshaped +](z/surf_tropic_ksf.json) | [Reshaped](bhoptimer/z/surf_tropic_ksf.json)
-[`surf_undergrowth`](native/surf_undergrowth.json) | [Reshaped +](z/surf_undergrowth.json) | [Reshaped](bhoptimer/z/surf_undergrowth.json)
-[`surf_unraveled`](native/surf_unraveled.json) | [Box +](z/surf_unraveled.json) | [Box](bhoptimer/z/surf_unraveled.json)
-[`surf_vale2`](native/surf_vale2.json) | [Reshaped +](z/surf_vale2.json) | [Reshaped](bhoptimer/z/surf_vale2.json)
-[`surf_vale2_css`](native/surf_vale2_css.json) | [Reshaped +](z/surf_vale2_css.json) | [Reshaped](bhoptimer/z/surf_vale2_css.json)
-[`surf_vantica`](native/surf_vantica.json) | [Reshaped +](z/surf_vantica.json) | [Reshaped](bhoptimer/z/surf_vantica.json)
-[`surf_vantica_css`](native/surf_vantica_css.json) | [Reshaped +](z/surf_vantica_css.json) | [Reshaped](bhoptimer/z/surf_vantica_css.json)
-[`surf_vegetables`](native/surf_vegetables.json) | [Reshaped +](z/surf_vegetables.json) | [Reshaped](bhoptimer/z/surf_vegetables.json)
-[`surf_vegetables_css`](native/surf_vegetables_css.json) | [Reshaped +](z/surf_vegetables_css.json) | [Reshaped](bhoptimer/z/surf_vegetables_css.json)
-[`surf_vgaport`](native/surf_vgaport.json) | [Reshaped +](z/surf_vgaport.json) | [Reshaped](bhoptimer/z/surf_vgaport.json)
-[`surf_voteforthisone`](native/surf_voteforthisone.json) | — | [Reshaped](bhoptimer/z/surf_voteforthisone.json)
-[`surf_voteforthisone_css`](native/surf_voteforthisone_css.json) | — | [Reshaped](bhoptimer/z/surf_voteforthisone_css.json)
-[`surf_wasteland`](native/surf_wasteland.json) | [Reshaped +](z/surf_wasteland.json) | [Reshaped](bhoptimer/z/surf_wasteland.json)
-[`surf_wasteland2`](native/surf_wasteland2.json) | [Reshaped +](z/surf_wasteland2.json) | [Reshaped](bhoptimer/z/surf_wasteland2.json)
-[`surf_wasteland2_css`](native/surf_wasteland2_css.json) | [Reshaped +](z/surf_wasteland2_css.json) | [Reshaped](bhoptimer/z/surf_wasteland2_css.json)
-[`surf_wasteland_css`](native/surf_wasteland_css.json) | [Reshaped +](z/surf_wasteland_css.json) | [Reshaped](bhoptimer/z/surf_wasteland_css.json)
-[`surf_whoknows`](native/surf_whoknows.json) | [Reshaped +](z/surf_whoknows.json) | [Reshaped](bhoptimer/z/surf_whoknows.json)
-[`surf_whoknows_ksf`](native/surf_whoknows_ksf.json) | [Reshaped +](z/surf_whoknows_ksf.json) | [Reshaped](bhoptimer/z/surf_whoknows_ksf.json)
-[`surf_wizard`](native/surf_wizard.json) | [Box +](z/surf_wizard.json) | [Box](bhoptimer/z/surf_wizard.json)
-[`surf_wizard_css`](native/surf_wizard_css.json) | [Box +](z/surf_wizard_css.json) | [Box](bhoptimer/z/surf_wizard_css.json)
-[`surf_yellow_css`](native/surf_yellow_css.json) | [Reshaped +](z/surf_yellow_css.json) | [Box](bhoptimer/z/surf_yellow_css.json)
-[`surf_zeitgeist`](native/surf_zeitgeist.json) | [Reshaped +](z/surf_zeitgeist.json) | [Reshaped](bhoptimer/z/surf_zeitgeist.json)
-[`surf_zeitgeist_css`](native/surf_zeitgeist_css.json) | [Reshaped +](z/surf_zeitgeist_css.json) | [Reshaped](bhoptimer/z/surf_zeitgeist_css.json)
-[`surf_zen_ez`](native/surf_zen_ez.json) | [Reshaped +](z/surf_zen_ez.json) | [Reshaped](bhoptimer/z/surf_zen_ez.json)
-[`surf_zion`](native/surf_zion.json) | [Box +](z/surf_zion.json) | [Box](bhoptimer/z/surf_zion.json)
-[`surf_zion_css`](native/surf_zion_css.json) | [Box +](z/surf_zion_css.json) | [Box](bhoptimer/z/surf_zion_css.json)
-[`surf_zoomboys`](native/surf_zoomboys.json) | [Reshaped +](z/surf_zoomboys.json) | [Reshaped](bhoptimer/z/surf_zoomboys.json)
-[`surf_zoomboys_css`](native/surf_zoomboys_css.json) | [Reshaped +](z/surf_zoomboys_css.json) | [Reshaped](bhoptimer/z/surf_zoomboys_css.json)
+[`surf_1day`](native/surf_1day.json) | Reshaped + | Reshaped
+[`surf_abstinens`](native/surf_abstinens.json) | Reshaped + | Reshaped
+[`surf_abstinens_css`](native/surf_abstinens_css.json) | Reshaped + | Reshaped
+[`surf_aeron`](native/surf_aeron.json) | Reshaped + | Reshaped
+[`surf_aeron_css`](native/surf_aeron_css.json) | Reshaped + | Reshaped
+[`surf_amnytas`](native/surf_amnytas.json) | — | Reshaped
+[`surf_anomaly`](native/surf_anomaly.json) | Reshaped + | Reshaped
+[`surf_aspect`](native/surf_aspect.json) | Box + | Box
+[`surf_be_gentle`](native/surf_be_gentle.json) | Box + | Box
+[`surf_ben10`](native/surf_ben10.json) | Reshaped + | —
+[`surf_ben10_css`](native/surf_ben10_css.json) | Reshaped + | —
+[`surf_beverages`](native/surf_beverages.json) | Reshaped + | Reshaped
+[`surf_bikini_bottom`](native/surf_bikini_bottom.json) | Reshaped + | Reshaped
+[`surf_bikini_bottom_css`](native/surf_bikini_bottom_css.json) | Reshaped + | Reshaped
+[`surf_boogie_woogie`](native/surf_boogie_woogie.json) | Reshaped + | Reshaped
+[`surf_boomer`](native/surf_boomer.json) | Reshaped + | Reshaped
+[`surf_borderlands_h`](native/surf_borderlands_h.json) | Box + | Box
+[`surf_bossfight`](native/surf_bossfight.json) | Reshaped + | Reshaped
+[`surf_bossfight_css`](native/surf_bossfight_css.json) | Reshaped + | Reshaped
+[`surf_bumpybusride`](native/surf_bumpybusride.json) | Box + | Box
+[`surf_calamity`](native/surf_calamity.json) | Box + | Box
+[`surf_calamity_njv`](native/surf_calamity_njv.json) | Box + | Box
+[`surf_carbon`](native/surf_carbon.json) | Reshaped + | Reshaped
+[`surf_carbon_css`](native/surf_carbon_css.json) | Reshaped + | Reshaped
+[`surf_cartoon`](native/surf_cartoon.json) | Reshaped + | Reshaped
+[`surf_cartoon_css`](native/surf_cartoon_css.json) | Reshaped + | Reshaped
+[`surf_cavemissile`](native/surf_cavemissile.json) | Reshaped + | Reshaped
+[`surf_cavemissile_fix`](native/surf_cavemissile_fix.json) | Reshaped + | Reshaped
+[`surf_centipedes`](native/surf_centipedes.json) | Reshaped + | Reshaped
+[`surf_christmas`](native/surf_christmas.json) | Reshaped + | Reshaped
+[`surf_christmas2_css`](native/surf_christmas2_css.json) | Reshaped + | Reshaped
+[`surf_christmas3_css`](native/surf_christmas3_css.json) | Box + | Box
+[`surf_christmas_css`](native/surf_christmas_css.json) | Reshaped + | Reshaped
+[`surf_colony`](native/surf_colony.json) | Box + | Box
+[`surf_compulsive`](native/surf_compulsive.json) | Reshaped + | Reshaped
+[`surf_compulsive_njv`](native/surf_compulsive_njv.json) | Reshaped + | Reshaped
+[`surf_cosmo`](native/surf_cosmo.json) | Reshaped + | Box
+[`surf_cosmo_css`](native/surf_cosmo_css.json) | Reshaped + | Box
+[`surf_cubic`](native/surf_cubic.json) | Box + | Box
+[`surf_cubic_ksf`](native/surf_cubic_ksf.json) | Box + | Box
+[`surf_cyanide`](native/surf_cyanide.json) | — | Box
+[`surf_cyka`](native/surf_cyka.json) | Reshaped + | Reshaped
+[`surf_cyka_ksf`](native/surf_cyka_ksf.json) | Reshaped + | Reshaped
+[`surf_depths`](native/surf_depths.json) | Reshaped + | Reshaped
+[`surf_depths_css`](native/surf_depths_css.json) | Reshaped + | Reshaped
+[`surf_deteriorate_css`](native/surf_deteriorate_css.json) | Reshaped + | Reshaped
+[`surf_dhyana`](native/surf_dhyana.json) | Box + | Box
+[`surf_dhyana_css`](native/surf_dhyana_css.json) | Box + | Box
+[`surf_diverge`](native/surf_diverge.json) | — | Reshaped
+[`surf_diverge_css`](native/surf_diverge_css.json) | — | Reshaped
+[`surf_dynasty`](native/surf_dynasty.json) | Reshaped + | Reshaped
+[`surf_dynasty_css`](native/surf_dynasty_css.json) | Reshaped + | Reshaped
+[`surf_ecosystem`](native/surf_ecosystem.json) | Reshaped + | Reshaped
+[`surf_ecosystem_css`](native/surf_ecosystem_css.json) | Reshaped + | Reshaped
+[`surf_ember`](native/surf_ember.json) | Reshaped + | Reshaped
+[`surf_ember_css`](native/surf_ember_css.json) | Reshaped + | Reshaped
+[`surf_eunoia_css`](native/surf_eunoia_css.json) | Reshaped + | Reshaped
+[`surf_executioner`](native/surf_executioner.json) | — | Reshaped
+[`surf_executioner_css`](native/surf_executioner_css.json) | — | Reshaped
+[`surf_exxak`](native/surf_exxak.json) | Box + | Box
+[`surf_exxak_css`](native/surf_exxak_css.json) | Box + | Box
+[`surf_ezclap`](native/surf_ezclap.json) | — | Reshaped
+[`surf_ezclap_css`](native/surf_ezclap_css.json) | — | Reshaped
+[`surf_fantasy`](native/surf_fantasy.json) | Reshaped + | Reshaped
+[`surf_fantasy_css`](native/surf_fantasy_css.json) | Reshaped + | Reshaped
+[`surf_fast`](native/surf_fast.json) | — | Box
+[`surf_fast_css`](native/surf_fast_css.json) | Box + | Box
+[`surf_fiellu`](native/surf_fiellu.json) | Reshaped + | Reshaped
+[`surf_fiellu_ksf`](native/surf_fiellu_ksf.json) | Reshaped + | Reshaped
+[`surf_frequency`](native/surf_frequency.json) | Reshaped + | Reshaped
+[`surf_frequency_njv`](native/surf_frequency_njv.json) | Reshaped + | Reshaped
+[`surf_frey2_ksf`](native/surf_frey2_ksf.json) | Box + | Box
+[`surf_friday`](native/surf_friday.json) | Box + | Box
+[`surf_friday_css`](native/surf_friday_css.json) | Box + | Box
+[`surf_fruits_css`](native/surf_fruits_css.json) | Reshaped + | Reshaped
+[`surf_frus`](native/surf_frus.json) | Reshaped + | Reshaped
+[`surf_frus_njv`](native/surf_frus_njv.json) | Reshaped + | Reshaped
+[`surf_greek`](native/surf_greek.json) | Reshaped + | Reshaped
+[`surf_happyhands2`](native/surf_happyhands2.json) | Reshaped + | Reshaped
+[`surf_happyhands2_css`](native/surf_happyhands2_css.json) | Reshaped + | Reshaped
+[`surf_happyhands3`](native/surf_happyhands3.json) | Reshaped + | Reshaped
+[`surf_happyhands3_css`](native/surf_happyhands3_css.json) | Reshaped + | Reshaped
+[`surf_happyhands4_css`](native/surf_happyhands4_css.json) | Reshaped + | Reshaped
+[`surf_happyhands5`](native/surf_happyhands5.json) | — | Reshaped
+[`surf_happyhands5_css`](native/surf_happyhands5_css.json) | — | Reshaped
+[`surf_healthy`](native/surf_healthy.json) | Reshaped + | Reshaped
+[`surf_healthy_css`](native/surf_healthy_css.json) | Reshaped + | Reshaped
+[`surf_hellenic`](native/surf_hellenic.json) | Box + | Box
+[`surf_hellenic_css`](native/surf_hellenic_css.json) | Box + | Box
+[`surf_hob`](native/surf_hob.json) | Reshaped + | Reshaped
+[`surf_hob_css`](native/surf_hob_css.json) | Reshaped + | Reshaped
+[`surf_honour`](native/surf_honour.json) | Reshaped + | Reshaped
+[`surf_honour_css`](native/surf_honour_css.json) | Reshaped + | Reshaped
+[`surf_industries`](native/surf_industries.json) | Box + | Box
+[`surf_inspire`](native/surf_inspire.json) | Reshaped + | Reshaped
+[`surf_kaaba_css`](native/surf_kaaba_css.json) | Box + | Box
+[`surf_kitsune2`](native/surf_kitsune2.json) | Reshaped + | Reshaped
+[`surf_kitsune2_css`](native/surf_kitsune2_css.json) | Reshaped + | Reshaped
+[`surf_krow10`](native/surf_krow10.json) | Reshaped + | Reshaped
+[`surf_krow10_css`](native/surf_krow10_css.json) | Reshaped + | Reshaped
+[`surf_kvas`](native/surf_kvas.json) | Reshaped + | Reshaped
+[`surf_leesriize`](native/surf_leesriize.json) | Reshaped + | Reshaped
+[`surf_leesriize_ksf`](native/surf_leesriize_ksf.json) | Reshaped + | Reshaped
+[`surf_life_of_cow_css`](native/surf_life_of_cow_css.json) | Reshaped + | Reshaped
+[`surf_lore`](native/surf_lore.json) | Reshaped + | Reshaped
+[`surf_lost`](native/surf_lost.json) | — | Reshaped
+[`surf_lost2`](native/surf_lost2.json) | — | Reshaped
+[`surf_lost2_css`](native/surf_lost2_css.json) | — | Reshaped
+[`surf_lost_css`](native/surf_lost_css.json) | — | Reshaped
+[`surf_low_production`](native/surf_low_production.json) | Box + | Box
+[`surf_low_production_css`](native/surf_low_production_css.json) | Box + | Box
+[`surf_meme`](native/surf_meme.json) | Reshaped + | Reshaped
+[`surf_mesa_aether`](native/surf_mesa_aether.json) | Box + | Box
+[`surf_mesa_aether_css`](native/surf_mesa_aether_css.json) | Box + | Box
+[`surf_methadone`](native/surf_methadone.json) | Reshaped + | Reshaped
+[`surf_midsommar`](native/surf_midsommar.json) | Box + | Box
+[`surf_milkyway`](native/surf_milkyway.json) | Reshaped + | Reshaped
+[`surf_milkyway_css`](native/surf_milkyway_css.json) | Reshaped + | Reshaped
+[`surf_minigolf`](native/surf_minigolf.json) | Reshaped + | Reshaped
+[`surf_minigolf_ksf`](native/surf_minigolf_ksf.json) | Reshaped + | Reshaped
+[`surf_monolith`](native/surf_monolith.json) | Reshaped + | —
+[`surf_monolith_css`](native/surf_monolith_css.json) | Reshaped + | —
+[`surf_mushroom_ksf`](native/surf_mushroom_ksf.json) | Reshaped + | Reshaped
+[`surf_not_quite_goliath`](native/surf_not_quite_goliath.json) | Reshaped + | Reshaped
+[`surf_not_quite_goliath_css`](native/surf_not_quite_goliath_css.json) | Reshaped + | Reshaped
+[`surf_not_so_generated`](native/surf_not_so_generated.json) | — | Reshaped
+[`surf_not_so_generated_css`](native/surf_not_so_generated_css.json) | — | Reshaped
+[`surf_ny_advance`](native/surf_ny_advance.json) | Reshaped + | Reshaped
+[`surf_ny_advance_css`](native/surf_ny_advance_css.json) | Reshaped + | Reshaped
+[`surf_oasis`](native/surf_oasis.json) | Box + | Box
+[`surf_oasis_css`](native/surf_oasis_css.json) | Box + | Box
+[`surf_ofrenda`](native/surf_ofrenda.json) | — | Box
+[`surf_ofrenda_css`](native/surf_ofrenda_css.json) | — | Box
+[`surf_ofsfice`](native/surf_ofsfice.json) | Reshaped + | Reshaped
+[`surf_olympics`](native/surf_olympics.json) | Reshaped + | Reshaped
+[`surf_olympics_css`](native/surf_olympics_css.json) | Reshaped + | Reshaped
+[`surf_omnibus`](native/surf_omnibus.json) | Reshaped + | Reshaped
+[`surf_oompa_loompa`](native/surf_oompa_loompa.json) | Reshaped + | Box
+[`surf_oompa_loompa_css`](native/surf_oompa_loompa_css.json) | Reshaped + | Box
+[`surf_outside`](native/surf_outside.json) | Reshaped + | Reshaped
+[`surf_pagoda`](native/surf_pagoda.json) | — | Box
+[`surf_pagoda_css`](native/surf_pagoda_css.json) | — | Box
+[`surf_pandora_css`](native/surf_pandora_css.json) | Reshaped + | Box
+[`surf_parc_colore`](native/surf_parc_colore.json) | Reshaped + | Reshaped
+[`surf_parc_colore_css`](native/surf_parc_colore_css.json) | Reshaped + | Reshaped
+[`surf_phantasia`](native/surf_phantasia.json) | Reshaped + | Reshaped
+[`surf_phantasia_css`](native/surf_phantasia_css.json) | Reshaped + | Reshaped
+[`surf_prevail`](native/surf_prevail.json) | Box + | Box
+[`surf_prevail_css`](native/surf_prevail_css.json) | Box + | Box
+[`surf_psychedelia`](native/surf_psychedelia.json) | — | Reshaped
+[`surf_psychedelia_css`](native/surf_psychedelia_css.json) | — | Reshaped
+[`surf_queen_of_the_ween`](native/surf_queen_of_the_ween.json) | Reshaped + | Reshaped
+[`surf_rise_css`](native/surf_rise_css.json) | — | Reshaped
+[`surf_roman`](native/surf_roman.json) | Box + | Box
+[`surf_roman_v2`](native/surf_roman_v2.json) | Box + | Box
+[`surf_sandbrick`](native/surf_sandbrick.json) | Reshaped + | Reshaped
+[`surf_sandbrick_css`](native/surf_sandbrick_css.json) | Reshaped + | Reshaped
+[`surf_sandstorm2`](native/surf_sandstorm2.json) | Reshaped + | Reshaped
+[`surf_sandstorm2_css`](native/surf_sandstorm2_css.json) | Reshaped + | Reshaped
+[`surf_sanguine`](native/surf_sanguine.json) | Reshaped + | Reshaped
+[`surf_sanguine_css`](native/surf_sanguine_css.json) | Reshaped + | Reshaped
+[`surf_scarlet_ksf`](native/surf_scarlet_ksf.json) | Box + | Box
+[`surf_sci_fi`](native/surf_sci_fi.json) | Reshaped + | Reshaped
+[`surf_sci_fi_css`](native/surf_sci_fi_css.json) | Reshaped + | Reshaped
+[`surf_scientist`](native/surf_scientist.json) | — | Reshaped
+[`surf_seaside`](native/surf_seaside.json) | Reshaped + | Reshaped
+[`surf_sequoia`](native/surf_sequoia.json) | Reshaped + | Reshaped
+[`surf_serenity_css`](native/surf_serenity_css.json) | Reshaped + | Reshaped
+[`surf_shady`](native/surf_shady.json) | Box + | Box
+[`surf_simpsons2`](native/surf_simpsons2.json) | — | Reshaped
+[`surf_simpsons2_css`](native/surf_simpsons2_css.json) | — | Reshaped
+[`surf_sinner_ksf`](native/surf_sinner_ksf.json) | Reshaped + | Reshaped
+[`surf_sinsane_ez`](native/surf_sinsane_ez.json) | Reshaped + | Reshaped
+[`surf_sirius`](native/surf_sirius.json) | Reshaped + | Reshaped
+[`surf_sketchy`](native/surf_sketchy.json) | Reshaped + | Reshaped
+[`surf_sky_ages`](native/surf_sky_ages.json) | Reshaped + | Reshaped
+[`surf_sky_ages_css`](native/surf_sky_ages_css.json) | Reshaped + | Reshaped
+[`surf_slobs`](native/surf_slobs.json) | Box + | Box
+[`surf_slobs_css`](native/surf_slobs_css.json) | Box + | Box
+[`surf_smaragd`](native/surf_smaragd.json) | Reshaped + | Reshaped
+[`surf_smaragd_fix`](native/surf_smaragd_fix.json) | Reshaped + | Reshaped
+[`surf_squirrelsonvacation`](native/surf_squirrelsonvacation.json) | — | Reshaped
+[`surf_stonework2`](native/surf_stonework2.json) | Box + | Box
+[`surf_stonework2_css`](native/surf_stonework2_css.json) | Box + | Box
+[`surf_subway`](native/surf_subway.json) | Reshaped + | Box
+[`surf_subway_css`](native/surf_subway_css.json) | Reshaped + | Box
+[`surf_swagtoast`](native/surf_swagtoast.json) | Reshaped + | Reshaped
+[`surf_swagtoast_css`](native/surf_swagtoast_css.json) | Reshaped + | Reshaped
+[`surf_tempest`](native/surf_tempest.json) | Box + | Box
+[`surf_the_internet`](native/surf_the_internet.json) | Reshaped + | Reshaped
+[`surf_threnody`](native/surf_threnody.json) | Box + | Box
+[`surf_threnody_css`](native/surf_threnody_css.json) | Box + | Box
+[`surf_tron`](native/surf_tron.json) | Reshaped + | Reshaped
+[`surf_tron_njv`](native/surf_tron_njv.json) | Reshaped + | Reshaped
+[`surf_tropic`](native/surf_tropic.json) | Reshaped + | Reshaped
+[`surf_tropic_ksf`](native/surf_tropic_ksf.json) | Reshaped + | Reshaped
+[`surf_undergrowth`](native/surf_undergrowth.json) | Reshaped + | Reshaped
+[`surf_unraveled`](native/surf_unraveled.json) | Box + | Box
+[`surf_vale2`](native/surf_vale2.json) | Reshaped + | Reshaped
+[`surf_vale2_css`](native/surf_vale2_css.json) | Reshaped + | Reshaped
+[`surf_vantica`](native/surf_vantica.json) | Reshaped + | Reshaped
+[`surf_vantica_css`](native/surf_vantica_css.json) | Reshaped + | Reshaped
+[`surf_vegetables`](native/surf_vegetables.json) | Reshaped + | Reshaped
+[`surf_vegetables_css`](native/surf_vegetables_css.json) | Reshaped + | Reshaped
+[`surf_vgaport`](native/surf_vgaport.json) | Reshaped + | Reshaped
+[`surf_voteforthisone`](native/surf_voteforthisone.json) | — | Reshaped
+[`surf_voteforthisone_css`](native/surf_voteforthisone_css.json) | — | Reshaped
+[`surf_wasteland`](native/surf_wasteland.json) | Reshaped + | Reshaped
+[`surf_wasteland2`](native/surf_wasteland2.json) | Reshaped + | Reshaped
+[`surf_wasteland2_css`](native/surf_wasteland2_css.json) | Reshaped + | Reshaped
+[`surf_wasteland_css`](native/surf_wasteland_css.json) | Reshaped + | Reshaped
+[`surf_whoknows`](native/surf_whoknows.json) | Reshaped + | Reshaped
+[`surf_whoknows_ksf`](native/surf_whoknows_ksf.json) | Reshaped + | Reshaped
+[`surf_wizard`](native/surf_wizard.json) | Box + | Box
+[`surf_wizard_css`](native/surf_wizard_css.json) | Box + | Box
+[`surf_yellow_css`](native/surf_yellow_css.json) | Reshaped + | Box
+[`surf_zeitgeist`](native/surf_zeitgeist.json) | Reshaped + | Reshaped
+[`surf_zeitgeist_css`](native/surf_zeitgeist_css.json) | Reshaped + | Reshaped
+[`surf_zen_ez`](native/surf_zen_ez.json) | Reshaped + | Reshaped
+[`surf_zion`](native/surf_zion.json) | Box + | Box
+[`surf_zion_css`](native/surf_zion_css.json) | Box + | Box
+[`surf_zoomboys`](native/surf_zoomboys.json) | Reshaped + | Reshaped
+[`surf_zoomboys_css`](native/surf_zoomboys_css.json) | Reshaped + | Reshaped
 
 #### Surf · Tier 4 (201)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`surf_25_lighters`](native/surf_25_lighters.json) | — | [Reshaped](bhoptimer/z/surf_25_lighters.json)
-[`surf_25_lighters_css`](native/surf_25_lighters_css.json) | — | [Reshaped](bhoptimer/z/surf_25_lighters_css.json)
-[`surf_4dimensional`](native/surf_4dimensional.json) | [Reshaped +](z/surf_4dimensional.json) | [Box](bhoptimer/z/surf_4dimensional.json)
-[`surf_4dimensional_css`](native/surf_4dimensional_css.json) | [Reshaped +](z/surf_4dimensional_css.json) | [Box](bhoptimer/z/surf_4dimensional_css.json)
-[`surf_adrift`](native/surf_adrift.json) | [Reshaped +](z/surf_adrift.json) | [Reshaped](bhoptimer/z/surf_adrift.json)
-[`surf_adrift_fix`](native/surf_adrift_fix.json) | [Reshaped +](z/surf_adrift_fix.json) | [Reshaped](bhoptimer/z/surf_adrift_fix.json)
-[`surf_alend`](native/surf_alend.json) | [Reshaped +](z/surf_alend.json) | [Reshaped](bhoptimer/z/surf_alend.json)
-[`surf_alend_css`](native/surf_alend_css.json) | [Reshaped +](z/surf_alend_css.json) | [Reshaped](bhoptimer/z/surf_alend_css.json)
-[`surf_ambient`](native/surf_ambient.json) | [Reshaped +](z/surf_ambient.json) | [Reshaped](bhoptimer/z/surf_ambient.json)
-[`surf_ambient_njv`](native/surf_ambient_njv.json) | [Reshaped +](z/surf_ambient_njv.json) | [Reshaped](bhoptimer/z/surf_ambient_njv.json)
-[`surf_angst_css`](native/surf_angst_css.json) | [Reshaped +](z/surf_angst_css.json) | [Reshaped](bhoptimer/z/surf_angst_css.json)
-[`surf_apollonian_css`](native/surf_apollonian_css.json) | [Box +](z/surf_apollonian_css.json) | [Box](bhoptimer/z/surf_apollonian_css.json)
-[`surf_artifex`](native/surf_artifex.json) | [Reshaped +](z/surf_artifex.json) | [Reshaped](bhoptimer/z/surf_artifex.json)
-[`surf_auroria2`](native/surf_auroria2.json) | [Reshaped +](z/surf_auroria2.json) | [Reshaped](bhoptimer/z/surf_auroria2.json)
-[`surf_auroria2_css`](native/surf_auroria2_css.json) | [Reshaped +](z/surf_auroria2_css.json) | [Reshaped](bhoptimer/z/surf_auroria2_css.json)
-[`surf_aux`](native/surf_aux.json) | [Box +](z/surf_aux.json) | [Box](bhoptimer/z/surf_aux.json)
-[`surf_axil`](native/surf_axil.json) | [Box +](z/surf_axil.json) | [Box](bhoptimer/z/surf_axil.json)
-[`surf_axiom`](native/surf_axiom.json) | [Reshaped +](z/surf_axiom.json) | [Reshaped](bhoptimer/z/surf_axiom.json)
-[`surf_axiom_css`](native/surf_axiom_css.json) | [Reshaped +](z/surf_axiom_css.json) | [Reshaped](bhoptimer/z/surf_axiom_css.json)
-[`surf_barbies_malibu_adventure_css`](native/surf_barbies_malibu_adventure_css.json) | [Reshaped +](z/surf_barbies_malibu_adventure_css.json) | —
-[`surf_beginner_hell_css`](native/surf_beginner_hell_css.json) | [Box +](z/surf_beginner_hell_css.json) | [Box](bhoptimer/z/surf_beginner_hell_css.json)
-[`surf_beyer2`](native/surf_beyer2.json) | [Reshaped +](z/surf_beyer2.json) | [Reshaped](bhoptimer/z/surf_beyer2.json)
-[`surf_blackside`](native/surf_blackside.json) | [Reshaped +](z/surf_blackside.json) | [Reshaped](bhoptimer/z/surf_blackside.json)
-[`surf_blackside_css`](native/surf_blackside_css.json) | [Reshaped +](z/surf_blackside_css.json) | [Reshaped](bhoptimer/z/surf_blackside_css.json)
-[`surf_brodderlands`](native/surf_brodderlands.json) | [Box +](z/surf_brodderlands.json) | [Box](bhoptimer/z/surf_brodderlands.json)
-[`surf_brodderlands_css`](native/surf_brodderlands_css.json) | [Box +](z/surf_brodderlands_css.json) | [Box](bhoptimer/z/surf_brodderlands_css.json)
-[`surf_bubblegum`](native/surf_bubblegum.json) | [Reshaped +](z/surf_bubblegum.json) | [Reshaped](bhoptimer/z/surf_bubblegum.json)
-[`surf_calibration`](native/surf_calibration.json) | [Reshaped +](z/surf_calibration.json) | [Reshaped](bhoptimer/z/surf_calibration.json)
-[`surf_calibration_css`](native/surf_calibration_css.json) | [Reshaped +](z/surf_calibration_css.json) | [Reshaped](bhoptimer/z/surf_calibration_css.json)
-[`surf_cannonball`](native/surf_cannonball.json) | [Reshaped +](z/surf_cannonball.json) | [Reshaped](bhoptimer/z/surf_cannonball.json)
-[`surf_cannonball_css`](native/surf_cannonball_css.json) | [Reshaped +](z/surf_cannonball_css.json) | [Reshaped](bhoptimer/z/surf_cannonball_css.json)
-[`surf_catalyst2`](native/surf_catalyst2.json) | [Reshaped +](z/surf_catalyst2.json) | [Reshaped](bhoptimer/z/surf_catalyst2.json)
-[`surf_catalyst2_css`](native/surf_catalyst2_css.json) | [Reshaped +](z/surf_catalyst2_css.json) | [Reshaped](bhoptimer/z/surf_catalyst2_css.json)
-[`surf_cement`](native/surf_cement.json) | [Reshaped +](z/surf_cement.json) | [Reshaped](bhoptimer/z/surf_cement.json)
-[`surf_cement_css`](native/surf_cement_css.json) | [Reshaped +](z/surf_cement_css.json) | [Reshaped](bhoptimer/z/surf_cement_css.json)
-[`surf_chasm`](native/surf_chasm.json) | [Reshaped +](z/surf_chasm.json) | [Reshaped](bhoptimer/z/surf_chasm.json)
-[`surf_chasm_css`](native/surf_chasm_css.json) | [Reshaped +](z/surf_chasm_css.json) | [Reshaped](bhoptimer/z/surf_chasm_css.json)
-[`surf_chateau`](native/surf_chateau.json) | [Box +](z/surf_chateau.json) | [Box](bhoptimer/z/surf_chateau.json)
-[`surf_chateau_fix`](native/surf_chateau_fix.json) | [Box +](z/surf_chateau_fix.json) | [Box](bhoptimer/z/surf_chateau_fix.json)
-[`surf_christmas2`](native/surf_christmas2.json) | [Reshaped +](z/surf_christmas2.json) | [Reshaped](bhoptimer/z/surf_christmas2.json)
-[`surf_christmas3`](native/surf_christmas3.json) | [Box +](z/surf_christmas3.json) | [Box](bhoptimer/z/surf_christmas3.json)
-[`surf_commune_too_beta5`](native/surf_commune_too_beta5.json) | [Reshaped +](z/surf_commune_too_beta5.json) | [Reshaped](bhoptimer/z/surf_commune_too_beta5.json)
-[`surf_commune_too_beta5_css`](native/surf_commune_too_beta5_css.json) | [Reshaped +](z/surf_commune_too_beta5_css.json) | [Reshaped](bhoptimer/z/surf_commune_too_beta5_css.json)
-[`surf_concretejungle`](native/surf_concretejungle.json) | [Reshaped +](z/surf_concretejungle.json) | [Reshaped](bhoptimer/z/surf_concretejungle.json)
-[`surf_concretejungle_fix`](native/surf_concretejungle_fix.json) | [Reshaped +](z/surf_concretejungle_fix.json) | [Reshaped](bhoptimer/z/surf_concretejungle_fix.json)
-[`surf_cozy`](native/surf_cozy.json) | [Reshaped +](z/surf_cozy.json) | [Reshaped](bhoptimer/z/surf_cozy.json)
-[`surf_cozy_css`](native/surf_cozy_css.json) | [Reshaped +](z/surf_cozy_css.json) | [Reshaped](bhoptimer/z/surf_cozy_css.json)
-[`surf_curious`](native/surf_curious.json) | [Reshaped +](z/surf_curious.json) | [Reshaped](bhoptimer/z/surf_curious.json)
-[`surf_curious_css`](native/surf_curious_css.json) | [Reshaped +](z/surf_curious_css.json) | [Reshaped](bhoptimer/z/surf_curious_css.json)
-[`surf_desolate`](native/surf_desolate.json) | [Reshaped +](z/surf_desolate.json) | [Reshaped](bhoptimer/z/surf_desolate.json)
-[`surf_desolate_css`](native/surf_desolate_css.json) | [Reshaped +](z/surf_desolate_css.json) | [Reshaped](bhoptimer/z/surf_desolate_css.json)
-[`surf_despair`](native/surf_despair.json) | [Box +](z/surf_despair.json) | [Box](bhoptimer/z/surf_despair.json)
-[`surf_deteriorate`](native/surf_deteriorate.json) | [Reshaped +](z/surf_deteriorate.json) | [Reshaped](bhoptimer/z/surf_deteriorate.json)
-[`surf_dragonfall`](native/surf_dragonfall.json) | [Reshaped +](z/surf_dragonfall.json) | [Reshaped](bhoptimer/z/surf_dragonfall.json)
-[`surf_efficacy`](native/surf_efficacy.json) | — | [Reshaped](bhoptimer/z/surf_efficacy.json)
-[`surf_efficacy_css`](native/surf_efficacy_css.json) | — | [Reshaped](bhoptimer/z/surf_efficacy_css.json)
-[`surf_ember2`](native/surf_ember2.json) | [Box +](z/surf_ember2.json) | [Box](bhoptimer/z/surf_ember2.json)
-[`surf_ember2_css`](native/surf_ember2_css.json) | [Box +](z/surf_ember2_css.json) | [Box](bhoptimer/z/surf_ember2_css.json)
-[`surf_emerald`](native/surf_emerald.json) | [Reshaped +](z/surf_emerald.json) | [Reshaped](bhoptimer/z/surf_emerald.json)
-[`surf_epithet`](native/surf_epithet.json) | [Reshaped +](z/surf_epithet.json) | [Reshaped](bhoptimer/z/surf_epithet.json)
-[`surf_epithet_css`](native/surf_epithet_css.json) | [Reshaped +](z/surf_epithet_css.json) | [Reshaped](bhoptimer/z/surf_epithet_css.json)
-[`surf_eryr`](native/surf_eryr.json) | — | [Reshaped](bhoptimer/z/surf_eryr.json)
-[`surf_eryr_css`](native/surf_eryr_css.json) | — | [Reshaped](bhoptimer/z/surf_eryr_css.json)
-[`surf_eunoia`](native/surf_eunoia.json) | [Reshaped +](z/surf_eunoia.json) | [Reshaped](bhoptimer/z/surf_eunoia.json)
-[`surf_excess`](native/surf_excess.json) | [Reshaped +](z/surf_excess.json) | —
-[`surf_excess_css`](native/surf_excess_css.json) | [Reshaped +](z/surf_excess_css.json) | —
-[`surf_fabas`](native/surf_fabas.json) | [Box +](z/surf_fabas.json) | [Box](bhoptimer/z/surf_fabas.json)
-[`surf_facility`](native/surf_facility.json) | [Reshaped +](z/surf_facility.json) | [Reshaped](bhoptimer/z/surf_facility.json)
-[`surf_facility_css`](native/surf_facility_css.json) | [Reshaped +](z/surf_facility_css.json) | [Reshaped](bhoptimer/z/surf_facility_css.json)
-[`surf_firedancer`](native/surf_firedancer.json) | [Reshaped +](z/surf_firedancer.json) | [Reshaped](bhoptimer/z/surf_firedancer.json)
-[`surf_fortress`](native/surf_fortress.json) | — | [Reshaped](bhoptimer/z/surf_fortress.json)
-[`surf_fortress_ksf`](native/surf_fortress_ksf.json) | — | [Reshaped](bhoptimer/z/surf_fortress_ksf.json)
-[`surf_fuckyall`](native/surf_fuckyall.json) | [Reshaped +](z/surf_fuckyall.json) | [Reshaped](bhoptimer/z/surf_fuckyall.json)
-[`surf_fuckyall_css`](native/surf_fuckyall_css.json) | [Reshaped +](z/surf_fuckyall_css.json) | [Reshaped](bhoptimer/z/surf_fuckyall_css.json)
-[`surf_gekar`](native/surf_gekar.json) | [Reshaped +](z/surf_gekar.json) | [Reshaped](bhoptimer/z/surf_gekar.json)
-[`surf_gekar_css`](native/surf_gekar_css.json) | [Reshaped +](z/surf_gekar_css.json) | [Reshaped](bhoptimer/z/surf_gekar_css.json)
-[`surf_happyhands4`](native/surf_happyhands4.json) | [Reshaped +](z/surf_happyhands4.json) | [Reshaped](bhoptimer/z/surf_happyhands4.json)
-[`surf_hektik_css`](native/surf_hektik_css.json) | [Reshaped +](z/surf_hektik_css.json) | [Reshaped](bhoptimer/z/surf_hektik_css.json)
-[`surf_heliosphere`](native/surf_heliosphere.json) | [Box +](z/surf_heliosphere.json) | [Box](bhoptimer/z/surf_heliosphere.json)
-[`surf_hope`](native/surf_hope.json) | — | [Reshaped](bhoptimer/z/surf_hope.json)
-[`surf_hope_css`](native/surf_hope_css.json) | — | [Reshaped](bhoptimer/z/surf_hope_css.json)
-[`surf_hydroponics`](native/surf_hydroponics.json) | [Reshaped +](z/surf_hydroponics.json) | [Reshaped](bhoptimer/z/surf_hydroponics.json)
-[`surf_illumination`](native/surf_illumination.json) | [Reshaped +](z/surf_illumination.json) | [Reshaped](bhoptimer/z/surf_illumination.json)
-[`surf_illumination2`](native/surf_illumination2.json) | [Reshaped +](z/surf_illumination2.json) | [Reshaped](bhoptimer/z/surf_illumination2.json)
-[`surf_illumination2_css`](native/surf_illumination2_css.json) | [Reshaped +](z/surf_illumination2_css.json) | [Reshaped](bhoptimer/z/surf_illumination2_css.json)
-[`surf_illumination_css`](native/surf_illumination_css.json) | [Reshaped +](z/surf_illumination_css.json) | [Reshaped](bhoptimer/z/surf_illumination_css.json)
-[`surf_imaginarium`](native/surf_imaginarium.json) | [Reshaped +](z/surf_imaginarium.json) | [Reshaped](bhoptimer/z/surf_imaginarium.json)
-[`surf_imaginarium_css`](native/surf_imaginarium_css.json) | [Reshaped +](z/surf_imaginarium_css.json) | [Reshaped](bhoptimer/z/surf_imaginarium_css.json)
-[`surf_kaaba`](native/surf_kaaba.json) | [Box +](z/surf_kaaba.json) | [Box](bhoptimer/z/surf_kaaba.json)
-[`surf_koa`](native/surf_koa.json) | [Reshaped +](z/surf_koa.json) | [Reshaped](bhoptimer/z/surf_koa.json)
-[`surf_koa_css`](native/surf_koa_css.json) | [Reshaped +](z/surf_koa_css.json) | [Reshaped](bhoptimer/z/surf_koa_css.json)
-[`surf_lab`](native/surf_lab.json) | [Box +](z/surf_lab.json) | [Box](bhoptimer/z/surf_lab.json)
-[`surf_lax`](native/surf_lax.json) | [Reshaped +](z/surf_lax.json) | [Reshaped](bhoptimer/z/surf_lax.json)
-[`surf_lax_css`](native/surf_lax_css.json) | [Reshaped +](z/surf_lax_css.json) | [Reshaped](bhoptimer/z/surf_lax_css.json)
-[`surf_life_of_cow`](native/surf_life_of_cow.json) | [Reshaped +](z/surf_life_of_cow.json) | [Reshaped](bhoptimer/z/surf_life_of_cow.json)
-[`surf_limbo`](native/surf_limbo.json) | [Reshaped +](z/surf_limbo.json) | [Reshaped](bhoptimer/z/surf_limbo.json)
-[`surf_limbo_css`](native/surf_limbo_css.json) | [Reshaped +](z/surf_limbo_css.json) | [Reshaped](bhoptimer/z/surf_limbo_css.json)
-[`surf_loweffort`](native/surf_loweffort.json) | [Reshaped +](z/surf_loweffort.json) | [Reshaped](bhoptimer/z/surf_loweffort.json)
-[`surf_loweffort_css`](native/surf_loweffort_css.json) | [Reshaped +](z/surf_loweffort_css.json) | [Reshaped](bhoptimer/z/surf_loweffort_css.json)
-[`surf_lt_unicorn`](native/surf_lt_unicorn.json) | [Reshaped +](z/surf_lt_unicorn.json) | [Reshaped](bhoptimer/z/surf_lt_unicorn.json)
-[`surf_lt_unicorn_css`](native/surf_lt_unicorn_css.json) | [Reshaped +](z/surf_lt_unicorn_css.json) | [Reshaped](bhoptimer/z/surf_lt_unicorn_css.json)
-[`surf_masonry`](native/surf_masonry.json) | [Reshaped +](z/surf_masonry.json) | [Reshaped](bhoptimer/z/surf_masonry.json)
-[`surf_medley`](native/surf_medley.json) | — | [Reshaped](bhoptimer/z/surf_medley.json)
-[`surf_medley_fix`](native/surf_medley_fix.json) | — | [Reshaped](bhoptimer/z/surf_medley_fix.json)
-[`surf_memories`](native/surf_memories.json) | [Box +](z/surf_memories.json) | [Box](bhoptimer/z/surf_memories.json)
-[`surf_memories_css`](native/surf_memories_css.json) | [Box +](z/surf_memories_css.json) | [Box](bhoptimer/z/surf_memories_css.json)
-[`surf_metalpipes`](native/surf_metalpipes.json) | [Reshaped +](z/surf_metalpipes.json) | [Reshaped](bhoptimer/z/surf_metalpipes.json)
-[`surf_metalpipes_css`](native/surf_metalpipes_css.json) | [Reshaped +](z/surf_metalpipes_css.json) | [Reshaped](bhoptimer/z/surf_metalpipes_css.json)
-[`surf_midnight`](native/surf_midnight.json) | [Box +](z/surf_midnight.json) | [Box](bhoptimer/z/surf_midnight.json)
-[`surf_midnight_css`](native/surf_midnight_css.json) | [Reshaped +](z/surf_midnight_css.json) | [Reshaped](bhoptimer/z/surf_midnight_css.json)
-[`surf_misc`](native/surf_misc.json) | [Reshaped +](z/surf_misc.json) | [Reshaped](bhoptimer/z/surf_misc.json)
-[`surf_monotony`](native/surf_monotony.json) | [Reshaped +](z/surf_monotony.json) | [Reshaped](bhoptimer/z/surf_monotony.json)
-[`surf_monotony_ksf`](native/surf_monotony_ksf.json) | [Reshaped +](z/surf_monotony_ksf.json) | [Reshaped](bhoptimer/z/surf_monotony_ksf.json)
-[`surf_mudkip`](native/surf_mudkip.json) | — | [Reshaped](bhoptimer/z/surf_mudkip.json)
-[`surf_mudkip_css`](native/surf_mudkip_css.json) | — | [Reshaped](bhoptimer/z/surf_mudkip_css.json)
-[`surf_muerto`](native/surf_muerto.json) | — | [Reshaped](bhoptimer/z/surf_muerto.json)
-[`surf_neoplasma`](native/surf_neoplasma.json) | [Reshaped +](z/surf_neoplasma.json) | [Reshaped](bhoptimer/z/surf_neoplasma.json)
-[`surf_neoplasma_ksf`](native/surf_neoplasma_ksf.json) | [Reshaped +](z/surf_neoplasma_ksf.json) | [Reshaped](bhoptimer/z/surf_neoplasma_ksf.json)
-[`surf_neoteric_retexture`](native/surf_neoteric_retexture.json) | [Reshaped +](z/surf_neoteric_retexture.json) | [Reshaped](bhoptimer/z/surf_neoteric_retexture.json)
-[`surf_nightingale`](native/surf_nightingale.json) | [Box +](z/surf_nightingale.json) | [Box](bhoptimer/z/surf_nightingale.json)
-[`surf_not_so_quick`](native/surf_not_so_quick.json) | [Reshaped +](z/surf_not_so_quick.json) | [Reshaped](bhoptimer/z/surf_not_so_quick.json)
-[`surf_not_so_quick_css`](native/surf_not_so_quick_css.json) | [Reshaped +](z/surf_not_so_quick_css.json) | [Reshaped](bhoptimer/z/surf_not_so_quick_css.json)
-[`surf_outra`](native/surf_outra.json) | [Reshaped +](z/surf_outra.json) | [Reshaped](bhoptimer/z/surf_outra.json)
-[`surf_overgrowth`](native/surf_overgrowth.json) | [Reshaped +](z/surf_overgrowth.json) | [Reshaped](bhoptimer/z/surf_overgrowth.json)
-[`surf_overgrowth2`](native/surf_overgrowth2.json) | [Reshaped +](z/surf_overgrowth2.json) | [Reshaped](bhoptimer/z/surf_overgrowth2.json)
-[`surf_overgrowth2_css`](native/surf_overgrowth2_css.json) | [Reshaped +](z/surf_overgrowth2_css.json) | [Reshaped](bhoptimer/z/surf_overgrowth2_css.json)
-[`surf_overgrowth_css`](native/surf_overgrowth_css.json) | [Reshaped +](z/surf_overgrowth_css.json) | [Reshaped](bhoptimer/z/surf_overgrowth_css.json)
-[`surf_pancake`](native/surf_pancake.json) | [Box +](z/surf_pancake.json) | [Box](bhoptimer/z/surf_pancake.json)
-[`surf_paradigm`](native/surf_paradigm.json) | [Reshaped +](z/surf_paradigm.json) | [Reshaped](bhoptimer/z/surf_paradigm.json)
-[`surf_paradigm_css`](native/surf_paradigm_css.json) | [Reshaped +](z/surf_paradigm_css.json) | [Reshaped](bhoptimer/z/surf_paradigm_css.json)
-[`surf_polygon`](native/surf_polygon.json) | [Reshaped +](z/surf_polygon.json) | [Reshaped](bhoptimer/z/surf_polygon.json)
-[`surf_polygon_css`](native/surf_polygon_css.json) | [Reshaped +](z/surf_polygon_css.json) | [Reshaped](bhoptimer/z/surf_polygon_css.json)
-[`surf_pride`](native/surf_pride.json) | [Reshaped +](z/surf_pride.json) | [Reshaped](bhoptimer/z/surf_pride.json)
-[`surf_pride_css`](native/surf_pride_css.json) | [Reshaped +](z/surf_pride_css.json) | [Reshaped](bhoptimer/z/surf_pride_css.json)
-[`surf_proliferation`](native/surf_proliferation.json) | [Box +](z/surf_proliferation.json) | [Box](bhoptimer/z/surf_proliferation.json)
-[`surf_proliferation_css`](native/surf_proliferation_css.json) | [Box +](z/surf_proliferation_css.json) | [Box](bhoptimer/z/surf_proliferation_css.json)
-[`surf_pyzire`](native/surf_pyzire.json) | [Reshaped +](z/surf_pyzire.json) | [Box](bhoptimer/z/surf_pyzire.json)
-[`surf_pyzire_retexture`](native/surf_pyzire_retexture.json) | [Reshaped +](z/surf_pyzire_retexture.json) | [Box](bhoptimer/z/surf_pyzire_retexture.json)
-[`surf_quartus`](native/surf_quartus.json) | [Reshaped +](z/surf_quartus.json) | [Reshaped](bhoptimer/z/surf_quartus.json)
-[`surf_quartus_ksf`](native/surf_quartus_ksf.json) | [Reshaped +](z/surf_quartus_ksf.json) | [Reshaped](bhoptimer/z/surf_quartus_ksf.json)
-[`surf_quickie`](native/surf_quickie.json) | [Reshaped +](z/surf_quickie.json) | [Reshaped](bhoptimer/z/surf_quickie.json)
-[`surf_quickie_fix`](native/surf_quickie_fix.json) | [Reshaped +](z/surf_quickie_fix.json) | [Reshaped](bhoptimer/z/surf_quickie_fix.json)
-[`surf_radiant`](native/surf_radiant.json) | [Reshaped +](z/surf_radiant.json) | [Reshaped](bhoptimer/z/surf_radiant.json)
-[`surf_radiant_css`](native/surf_radiant_css.json) | [Reshaped +](z/surf_radiant_css.json) | [Reshaped](bhoptimer/z/surf_radiant_css.json)
-[`surf_resource`](native/surf_resource.json) | [Reshaped +](z/surf_resource.json) | [Reshaped](bhoptimer/z/surf_resource.json)
-[`surf_resource_css`](native/surf_resource_css.json) | [Reshaped +](z/surf_resource_css.json) | [Reshaped](bhoptimer/z/surf_resource_css.json)
-[`surf_rez2`](native/surf_rez2.json) | [Reshaped +](z/surf_rez2.json) | [Reshaped](bhoptimer/z/surf_rez2.json)
-[`surf_rez2_css`](native/surf_rez2_css.json) | [Reshaped +](z/surf_rez2_css.json) | [Reshaped](bhoptimer/z/surf_rez2_css.json)
-[`surf_rise`](native/surf_rise.json) | — | [Reshaped](bhoptimer/z/surf_rise.json)
-[`surf_rst`](native/surf_rst.json) | [Reshaped +](z/surf_rst.json) | [Reshaped](bhoptimer/z/surf_rst.json)
-[`surf_rst_css`](native/surf_rst_css.json) | [Reshaped +](z/surf_rst_css.json) | [Reshaped](bhoptimer/z/surf_rst_css.json)
-[`surf_rubiks_cube`](native/surf_rubiks_cube.json) | [Reshaped +](z/surf_rubiks_cube.json) | [Reshaped](bhoptimer/z/surf_rubiks_cube.json)
-[`surf_rubiks_cube_css`](native/surf_rubiks_cube_css.json) | [Reshaped +](z/surf_rubiks_cube_css.json) | [Reshaped](bhoptimer/z/surf_rubiks_cube_css.json)
-[`surf_runewords`](native/surf_runewords.json) | [Reshaped +](z/surf_runewords.json) | [Reshaped](bhoptimer/z/surf_runewords.json)
-[`surf_runewords2`](native/surf_runewords2.json) | [Reshaped +](z/surf_runewords2.json) | [Reshaped](bhoptimer/z/surf_runewords2.json)
-[`surf_runewords2_css`](native/surf_runewords2_css.json) | [Reshaped +](z/surf_runewords2_css.json) | [Reshaped](bhoptimer/z/surf_runewords2_css.json)
-[`surf_runewords2_lod`](native/surf_runewords2_lod.json) | — | [Reshaped](bhoptimer/z/surf_runewords2_lod.json)
-[`surf_runewords2_lod_css`](native/surf_runewords2_lod_css.json) | — | [Reshaped](bhoptimer/z/surf_runewords2_lod_css.json)
-[`surf_runewords_css`](native/surf_runewords_css.json) | [Reshaped +](z/surf_runewords_css.json) | [Reshaped](bhoptimer/z/surf_runewords_css.json)
-[`surf_sacrifice`](native/surf_sacrifice.json) | [Reshaped +](z/surf_sacrifice.json) | [Reshaped](bhoptimer/z/surf_sacrifice.json)
-[`surf_sacrifice_css`](native/surf_sacrifice_css.json) | [Reshaped +](z/surf_sacrifice_css.json) | [Reshaped](bhoptimer/z/surf_sacrifice_css.json)
-[`surf_santorini2`](native/surf_santorini2.json) | [Reshaped +](z/surf_santorini2.json) | [Reshaped](bhoptimer/z/surf_santorini2.json)
-[`surf_santorini2_css`](native/surf_santorini2_css.json) | [Reshaped +](z/surf_santorini2_css.json) | [Reshaped](bhoptimer/z/surf_santorini2_css.json)
-[`surf_serenity`](native/surf_serenity.json) | [Reshaped +](z/surf_serenity.json) | [Reshaped](bhoptimer/z/surf_serenity.json)
-[`surf_serenity2`](native/surf_serenity2.json) | — | [Reshaped](bhoptimer/z/surf_serenity2.json)
-[`surf_serenity2_css`](native/surf_serenity2_css.json) | — | [Reshaped](bhoptimer/z/surf_serenity2_css.json)
-[`surf_sippysip`](native/surf_sippysip.json) | [Reshaped +](z/surf_sippysip.json) | [Box](bhoptimer/z/surf_sippysip.json)
-[`surf_sippysip_css`](native/surf_sippysip_css.json) | [Reshaped +](z/surf_sippysip_css.json) | [Box](bhoptimer/z/surf_sippysip_css.json)
-[`surf_slate`](native/surf_slate.json) | — | [Reshaped](bhoptimer/z/surf_slate.json)
-[`surf_sleeper`](native/surf_sleeper.json) | [Reshaped +](z/surf_sleeper.json) | [Reshaped](bhoptimer/z/surf_sleeper.json)
-[`surf_sleeper_css`](native/surf_sleeper_css.json) | [Reshaped +](z/surf_sleeper_css.json) | [Reshaped](bhoptimer/z/surf_sleeper_css.json)
-[`surf_sluice2`](native/surf_sluice2.json) | [Reshaped +](z/surf_sluice2.json) | [Reshaped](bhoptimer/z/surf_sluice2.json)
-[`surf_sluice2_css`](native/surf_sluice2_css.json) | [Reshaped +](z/surf_sluice2_css.json) | [Reshaped](bhoptimer/z/surf_sluice2_css.json)
-[`surf_sluice_final`](native/surf_sluice_final.json) | [Reshaped +](z/surf_sluice_final.json) | [Reshaped](bhoptimer/z/surf_sluice_final.json)
-[`surf_stonework`](native/surf_stonework.json) | [Reshaped +](z/surf_stonework.json) | [Reshaped](bhoptimer/z/surf_stonework.json)
-[`surf_stonework_css`](native/surf_stonework_css.json) | [Reshaped +](z/surf_stonework_css.json) | [Reshaped](bhoptimer/z/surf_stonework_css.json)
-[`surf_sunday`](native/surf_sunday.json) | [Box +](z/surf_sunday.json) | [Box](bhoptimer/z/surf_sunday.json)
-[`surf_sunday_css`](native/surf_sunday_css.json) | [Box +](z/surf_sunday_css.json) | [Box](bhoptimer/z/surf_sunday_css.json)
-[`surf_synada`](native/surf_synada.json) | [Box +](z/surf_synada.json) | [Box](bhoptimer/z/surf_synada.json)
-[`surf_synada_css`](native/surf_synada_css.json) | [Box +](z/surf_synada_css.json) | [Box](bhoptimer/z/surf_synada_css.json)
-[`surf_tensor`](native/surf_tensor.json) | [Reshaped +](z/surf_tensor.json) | [Reshaped](bhoptimer/z/surf_tensor.json)
-[`surf_tensor_css`](native/surf_tensor_css.json) | [Reshaped +](z/surf_tensor_css.json) | [Reshaped](bhoptimer/z/surf_tensor_css.json)
-[`surf_tequila`](native/surf_tequila.json) | [Reshaped +](z/surf_tequila.json) | [Reshaped](bhoptimer/z/surf_tequila.json)
-[`surf_tequila_css`](native/surf_tequila_css.json) | [Reshaped +](z/surf_tequila_css.json) | [Reshaped](bhoptimer/z/surf_tequila_css.json)
-[`surf_theme_css`](native/surf_theme_css.json) | [Reshaped +](z/surf_theme_css.json) | [Reshaped](bhoptimer/z/surf_theme_css.json)
-[`surf_trapped2`](native/surf_trapped2.json) | [Box +](z/surf_trapped2.json) | [Box](bhoptimer/z/surf_trapped2.json)
-[`surf_trapped2_css`](native/surf_trapped2_css.json) | [Box +](z/surf_trapped2_css.json) | [Box](bhoptimer/z/surf_trapped2_css.json)
-[`surf_trihard`](native/surf_trihard.json) | — | [Reshaped](bhoptimer/z/surf_trihard.json)
-[`surf_trihard_css`](native/surf_trihard_css.json) | — | [Reshaped](bhoptimer/z/surf_trihard_css.json)
-[`surf_tundra`](native/surf_tundra.json) | — | [Reshaped](bhoptimer/z/surf_tundra.json)
-[`surf_tundra_v2`](native/surf_tundra_v2.json) | — | [Reshaped](bhoptimer/z/surf_tundra_v2.json)
-[`surf_vestige`](native/surf_vestige.json) | [Reshaped +](z/surf_vestige.json) | [Reshaped](bhoptimer/z/surf_vestige.json)
-[`surf_vestige_fix`](native/surf_vestige_fix.json) | [Reshaped +](z/surf_vestige_fix.json) | [Reshaped](bhoptimer/z/surf_vestige_fix.json)
-[`surf_vitamin_e`](native/surf_vitamin_e.json) | [Box +](z/surf_vitamin_e.json) | [Box](bhoptimer/z/surf_vitamin_e.json)
-[`surf_volcanic`](native/surf_volcanic.json) | [Reshaped +](z/surf_volcanic.json) | [Reshaped](bhoptimer/z/surf_volcanic.json)
-[`surf_volcanic_css`](native/surf_volcanic_css.json) | [Reshaped +](z/surf_volcanic_css.json) | [Reshaped](bhoptimer/z/surf_volcanic_css.json)
-[`surf_whoknows2`](native/surf_whoknows2.json) | [Reshaped +](z/surf_whoknows2.json) | [Reshaped](bhoptimer/z/surf_whoknows2.json)
-[`surf_whoknows2_css`](native/surf_whoknows2_css.json) | [Reshaped +](z/surf_whoknows2_css.json) | [Reshaped](bhoptimer/z/surf_whoknows2_css.json)
-[`surf_whoknows3`](native/surf_whoknows3.json) | [Reshaped +](z/surf_whoknows3.json) | [Reshaped](bhoptimer/z/surf_whoknows3.json)
-[`surf_whoknows3_css`](native/surf_whoknows3_css.json) | [Reshaped +](z/surf_whoknows3_css.json) | [Reshaped](bhoptimer/z/surf_whoknows3_css.json)
-[`surf_yellow`](native/surf_yellow.json) | [Reshaped +](z/surf_yellow.json) | [Box](bhoptimer/z/surf_yellow.json)
+[`surf_25_lighters`](native/surf_25_lighters.json) | — | Reshaped
+[`surf_25_lighters_css`](native/surf_25_lighters_css.json) | — | Reshaped
+[`surf_4dimensional`](native/surf_4dimensional.json) | Reshaped + | Box
+[`surf_4dimensional_css`](native/surf_4dimensional_css.json) | Reshaped + | Box
+[`surf_adrift`](native/surf_adrift.json) | Reshaped + | Reshaped
+[`surf_adrift_fix`](native/surf_adrift_fix.json) | Reshaped + | Reshaped
+[`surf_alend`](native/surf_alend.json) | Reshaped + | Reshaped
+[`surf_alend_css`](native/surf_alend_css.json) | Reshaped + | Reshaped
+[`surf_ambient`](native/surf_ambient.json) | Reshaped + | Reshaped
+[`surf_ambient_njv`](native/surf_ambient_njv.json) | Reshaped + | Reshaped
+[`surf_angst_css`](native/surf_angst_css.json) | Reshaped + | Reshaped
+[`surf_apollonian_css`](native/surf_apollonian_css.json) | Box + | Box
+[`surf_artifex`](native/surf_artifex.json) | Reshaped + | Reshaped
+[`surf_auroria2`](native/surf_auroria2.json) | Reshaped + | Reshaped
+[`surf_auroria2_css`](native/surf_auroria2_css.json) | Reshaped + | Reshaped
+[`surf_aux`](native/surf_aux.json) | Box + | Box
+[`surf_axil`](native/surf_axil.json) | Box + | Box
+[`surf_axiom`](native/surf_axiom.json) | Reshaped + | Reshaped
+[`surf_axiom_css`](native/surf_axiom_css.json) | Reshaped + | Reshaped
+[`surf_barbies_malibu_adventure_css`](native/surf_barbies_malibu_adventure_css.json) | Reshaped + | —
+[`surf_beginner_hell_css`](native/surf_beginner_hell_css.json) | Box + | Box
+[`surf_beyer2`](native/surf_beyer2.json) | Reshaped + | Reshaped
+[`surf_blackside`](native/surf_blackside.json) | Reshaped + | Reshaped
+[`surf_blackside_css`](native/surf_blackside_css.json) | Reshaped + | Reshaped
+[`surf_brodderlands`](native/surf_brodderlands.json) | Box + | Box
+[`surf_brodderlands_css`](native/surf_brodderlands_css.json) | Box + | Box
+[`surf_bubblegum`](native/surf_bubblegum.json) | Reshaped + | Reshaped
+[`surf_calibration`](native/surf_calibration.json) | Reshaped + | Reshaped
+[`surf_calibration_css`](native/surf_calibration_css.json) | Reshaped + | Reshaped
+[`surf_cannonball`](native/surf_cannonball.json) | Reshaped + | Reshaped
+[`surf_cannonball_css`](native/surf_cannonball_css.json) | Reshaped + | Reshaped
+[`surf_catalyst2`](native/surf_catalyst2.json) | Reshaped + | Reshaped
+[`surf_catalyst2_css`](native/surf_catalyst2_css.json) | Reshaped + | Reshaped
+[`surf_cement`](native/surf_cement.json) | Reshaped + | Reshaped
+[`surf_cement_css`](native/surf_cement_css.json) | Reshaped + | Reshaped
+[`surf_chasm`](native/surf_chasm.json) | Reshaped + | Reshaped
+[`surf_chasm_css`](native/surf_chasm_css.json) | Reshaped + | Reshaped
+[`surf_chateau`](native/surf_chateau.json) | Box + | Box
+[`surf_chateau_fix`](native/surf_chateau_fix.json) | Box + | Box
+[`surf_christmas2`](native/surf_christmas2.json) | Reshaped + | Reshaped
+[`surf_christmas3`](native/surf_christmas3.json) | Box + | Box
+[`surf_commune_too_beta5`](native/surf_commune_too_beta5.json) | Reshaped + | Reshaped
+[`surf_commune_too_beta5_css`](native/surf_commune_too_beta5_css.json) | Reshaped + | Reshaped
+[`surf_concretejungle`](native/surf_concretejungle.json) | Reshaped + | Reshaped
+[`surf_concretejungle_fix`](native/surf_concretejungle_fix.json) | Reshaped + | Reshaped
+[`surf_cozy`](native/surf_cozy.json) | Reshaped + | Reshaped
+[`surf_cozy_css`](native/surf_cozy_css.json) | Reshaped + | Reshaped
+[`surf_curious`](native/surf_curious.json) | Reshaped + | Reshaped
+[`surf_curious_css`](native/surf_curious_css.json) | Reshaped + | Reshaped
+[`surf_desolate`](native/surf_desolate.json) | Reshaped + | Reshaped
+[`surf_desolate_css`](native/surf_desolate_css.json) | Reshaped + | Reshaped
+[`surf_despair`](native/surf_despair.json) | Box + | Box
+[`surf_deteriorate`](native/surf_deteriorate.json) | Reshaped + | Reshaped
+[`surf_dragonfall`](native/surf_dragonfall.json) | Reshaped + | Reshaped
+[`surf_efficacy`](native/surf_efficacy.json) | — | Reshaped
+[`surf_efficacy_css`](native/surf_efficacy_css.json) | — | Reshaped
+[`surf_ember2`](native/surf_ember2.json) | Box + | Box
+[`surf_ember2_css`](native/surf_ember2_css.json) | Box + | Box
+[`surf_emerald`](native/surf_emerald.json) | Reshaped + | Reshaped
+[`surf_epithet`](native/surf_epithet.json) | Reshaped + | Reshaped
+[`surf_epithet_css`](native/surf_epithet_css.json) | Reshaped + | Reshaped
+[`surf_eryr`](native/surf_eryr.json) | — | Reshaped
+[`surf_eryr_css`](native/surf_eryr_css.json) | — | Reshaped
+[`surf_eunoia`](native/surf_eunoia.json) | Reshaped + | Reshaped
+[`surf_excess`](native/surf_excess.json) | Reshaped + | —
+[`surf_excess_css`](native/surf_excess_css.json) | Reshaped + | —
+[`surf_fabas`](native/surf_fabas.json) | Box + | Box
+[`surf_facility`](native/surf_facility.json) | Reshaped + | Reshaped
+[`surf_facility_css`](native/surf_facility_css.json) | Reshaped + | Reshaped
+[`surf_firedancer`](native/surf_firedancer.json) | Reshaped + | Reshaped
+[`surf_fortress`](native/surf_fortress.json) | — | Reshaped
+[`surf_fortress_ksf`](native/surf_fortress_ksf.json) | — | Reshaped
+[`surf_fuckyall`](native/surf_fuckyall.json) | Reshaped + | Reshaped
+[`surf_fuckyall_css`](native/surf_fuckyall_css.json) | Reshaped + | Reshaped
+[`surf_gekar`](native/surf_gekar.json) | Reshaped + | Reshaped
+[`surf_gekar_css`](native/surf_gekar_css.json) | Reshaped + | Reshaped
+[`surf_happyhands4`](native/surf_happyhands4.json) | Reshaped + | Reshaped
+[`surf_hektik_css`](native/surf_hektik_css.json) | Reshaped + | Reshaped
+[`surf_heliosphere`](native/surf_heliosphere.json) | Box + | Box
+[`surf_hope`](native/surf_hope.json) | — | Reshaped
+[`surf_hope_css`](native/surf_hope_css.json) | — | Reshaped
+[`surf_hydroponics`](native/surf_hydroponics.json) | Reshaped + | Reshaped
+[`surf_illumination`](native/surf_illumination.json) | Reshaped + | Reshaped
+[`surf_illumination2`](native/surf_illumination2.json) | Reshaped + | Reshaped
+[`surf_illumination2_css`](native/surf_illumination2_css.json) | Reshaped + | Reshaped
+[`surf_illumination_css`](native/surf_illumination_css.json) | Reshaped + | Reshaped
+[`surf_imaginarium`](native/surf_imaginarium.json) | Reshaped + | Reshaped
+[`surf_imaginarium_css`](native/surf_imaginarium_css.json) | Reshaped + | Reshaped
+[`surf_kaaba`](native/surf_kaaba.json) | Box + | Box
+[`surf_koa`](native/surf_koa.json) | Reshaped + | Reshaped
+[`surf_koa_css`](native/surf_koa_css.json) | Reshaped + | Reshaped
+[`surf_lab`](native/surf_lab.json) | Box + | Box
+[`surf_lax`](native/surf_lax.json) | Reshaped + | Reshaped
+[`surf_lax_css`](native/surf_lax_css.json) | Reshaped + | Reshaped
+[`surf_life_of_cow`](native/surf_life_of_cow.json) | Reshaped + | Reshaped
+[`surf_limbo`](native/surf_limbo.json) | Reshaped + | Reshaped
+[`surf_limbo_css`](native/surf_limbo_css.json) | Reshaped + | Reshaped
+[`surf_loweffort`](native/surf_loweffort.json) | Reshaped + | Reshaped
+[`surf_loweffort_css`](native/surf_loweffort_css.json) | Reshaped + | Reshaped
+[`surf_lt_unicorn`](native/surf_lt_unicorn.json) | Reshaped + | Reshaped
+[`surf_lt_unicorn_css`](native/surf_lt_unicorn_css.json) | Reshaped + | Reshaped
+[`surf_masonry`](native/surf_masonry.json) | Reshaped + | Reshaped
+[`surf_medley`](native/surf_medley.json) | — | Reshaped
+[`surf_medley_fix`](native/surf_medley_fix.json) | — | Reshaped
+[`surf_memories`](native/surf_memories.json) | Box + | Box
+[`surf_memories_css`](native/surf_memories_css.json) | Box + | Box
+[`surf_metalpipes`](native/surf_metalpipes.json) | Reshaped + | Reshaped
+[`surf_metalpipes_css`](native/surf_metalpipes_css.json) | Reshaped + | Reshaped
+[`surf_midnight`](native/surf_midnight.json) | Box + | Box
+[`surf_midnight_css`](native/surf_midnight_css.json) | Reshaped + | Reshaped
+[`surf_misc`](native/surf_misc.json) | Reshaped + | Reshaped
+[`surf_monotony`](native/surf_monotony.json) | Reshaped + | Reshaped
+[`surf_monotony_ksf`](native/surf_monotony_ksf.json) | Reshaped + | Reshaped
+[`surf_mudkip`](native/surf_mudkip.json) | — | Reshaped
+[`surf_mudkip_css`](native/surf_mudkip_css.json) | — | Reshaped
+[`surf_muerto`](native/surf_muerto.json) | — | Reshaped
+[`surf_neoplasma`](native/surf_neoplasma.json) | Reshaped + | Reshaped
+[`surf_neoplasma_ksf`](native/surf_neoplasma_ksf.json) | Reshaped + | Reshaped
+[`surf_neoteric_retexture`](native/surf_neoteric_retexture.json) | Reshaped + | Reshaped
+[`surf_nightingale`](native/surf_nightingale.json) | Box + | Box
+[`surf_not_so_quick`](native/surf_not_so_quick.json) | Reshaped + | Reshaped
+[`surf_not_so_quick_css`](native/surf_not_so_quick_css.json) | Reshaped + | Reshaped
+[`surf_outra`](native/surf_outra.json) | Reshaped + | Reshaped
+[`surf_overgrowth`](native/surf_overgrowth.json) | Reshaped + | Reshaped
+[`surf_overgrowth2`](native/surf_overgrowth2.json) | Reshaped + | Reshaped
+[`surf_overgrowth2_css`](native/surf_overgrowth2_css.json) | Reshaped + | Reshaped
+[`surf_overgrowth_css`](native/surf_overgrowth_css.json) | Reshaped + | Reshaped
+[`surf_pancake`](native/surf_pancake.json) | Box + | Box
+[`surf_paradigm`](native/surf_paradigm.json) | Reshaped + | Reshaped
+[`surf_paradigm_css`](native/surf_paradigm_css.json) | Reshaped + | Reshaped
+[`surf_polygon`](native/surf_polygon.json) | Reshaped + | Reshaped
+[`surf_polygon_css`](native/surf_polygon_css.json) | Reshaped + | Reshaped
+[`surf_pride`](native/surf_pride.json) | Reshaped + | Reshaped
+[`surf_pride_css`](native/surf_pride_css.json) | Reshaped + | Reshaped
+[`surf_proliferation`](native/surf_proliferation.json) | Box + | Box
+[`surf_proliferation_css`](native/surf_proliferation_css.json) | Box + | Box
+[`surf_pyzire`](native/surf_pyzire.json) | Reshaped + | Box
+[`surf_pyzire_retexture`](native/surf_pyzire_retexture.json) | Reshaped + | Box
+[`surf_quartus`](native/surf_quartus.json) | Reshaped + | Reshaped
+[`surf_quartus_ksf`](native/surf_quartus_ksf.json) | Reshaped + | Reshaped
+[`surf_quickie`](native/surf_quickie.json) | Reshaped + | Reshaped
+[`surf_quickie_fix`](native/surf_quickie_fix.json) | Reshaped + | Reshaped
+[`surf_radiant`](native/surf_radiant.json) | Reshaped + | Reshaped
+[`surf_radiant_css`](native/surf_radiant_css.json) | Reshaped + | Reshaped
+[`surf_resource`](native/surf_resource.json) | Reshaped + | Reshaped
+[`surf_resource_css`](native/surf_resource_css.json) | Reshaped + | Reshaped
+[`surf_rez2`](native/surf_rez2.json) | Reshaped + | Reshaped
+[`surf_rez2_css`](native/surf_rez2_css.json) | Reshaped + | Reshaped
+[`surf_rise`](native/surf_rise.json) | — | Reshaped
+[`surf_rst`](native/surf_rst.json) | Reshaped + | Reshaped
+[`surf_rst_css`](native/surf_rst_css.json) | Reshaped + | Reshaped
+[`surf_rubiks_cube`](native/surf_rubiks_cube.json) | Reshaped + | Reshaped
+[`surf_rubiks_cube_css`](native/surf_rubiks_cube_css.json) | Reshaped + | Reshaped
+[`surf_runewords`](native/surf_runewords.json) | Reshaped + | Reshaped
+[`surf_runewords2`](native/surf_runewords2.json) | Reshaped + | Reshaped
+[`surf_runewords2_css`](native/surf_runewords2_css.json) | Reshaped + | Reshaped
+[`surf_runewords2_lod`](native/surf_runewords2_lod.json) | — | Reshaped
+[`surf_runewords2_lod_css`](native/surf_runewords2_lod_css.json) | — | Reshaped
+[`surf_runewords_css`](native/surf_runewords_css.json) | Reshaped + | Reshaped
+[`surf_sacrifice`](native/surf_sacrifice.json) | Reshaped + | Reshaped
+[`surf_sacrifice_css`](native/surf_sacrifice_css.json) | Reshaped + | Reshaped
+[`surf_santorini2`](native/surf_santorini2.json) | Reshaped + | Reshaped
+[`surf_santorini2_css`](native/surf_santorini2_css.json) | Reshaped + | Reshaped
+[`surf_serenity`](native/surf_serenity.json) | Reshaped + | Reshaped
+[`surf_serenity2`](native/surf_serenity2.json) | — | Reshaped
+[`surf_serenity2_css`](native/surf_serenity2_css.json) | — | Reshaped
+[`surf_sippysip`](native/surf_sippysip.json) | Reshaped + | Box
+[`surf_sippysip_css`](native/surf_sippysip_css.json) | Reshaped + | Box
+[`surf_slate`](native/surf_slate.json) | — | Reshaped
+[`surf_sleeper`](native/surf_sleeper.json) | Reshaped + | Reshaped
+[`surf_sleeper_css`](native/surf_sleeper_css.json) | Reshaped + | Reshaped
+[`surf_sluice2`](native/surf_sluice2.json) | Reshaped + | Reshaped
+[`surf_sluice2_css`](native/surf_sluice2_css.json) | Reshaped + | Reshaped
+[`surf_sluice_final`](native/surf_sluice_final.json) | Reshaped + | Reshaped
+[`surf_stonework`](native/surf_stonework.json) | Reshaped + | Reshaped
+[`surf_stonework_css`](native/surf_stonework_css.json) | Reshaped + | Reshaped
+[`surf_sunday`](native/surf_sunday.json) | Box + | Box
+[`surf_sunday_css`](native/surf_sunday_css.json) | Box + | Box
+[`surf_synada`](native/surf_synada.json) | Box + | Box
+[`surf_synada_css`](native/surf_synada_css.json) | Box + | Box
+[`surf_tensor`](native/surf_tensor.json) | Reshaped + | Reshaped
+[`surf_tensor_css`](native/surf_tensor_css.json) | Reshaped + | Reshaped
+[`surf_tequila`](native/surf_tequila.json) | Reshaped + | Reshaped
+[`surf_tequila_css`](native/surf_tequila_css.json) | Reshaped + | Reshaped
+[`surf_theme_css`](native/surf_theme_css.json) | Reshaped + | Reshaped
+[`surf_trapped2`](native/surf_trapped2.json) | Box + | Box
+[`surf_trapped2_css`](native/surf_trapped2_css.json) | Box + | Box
+[`surf_trihard`](native/surf_trihard.json) | — | Reshaped
+[`surf_trihard_css`](native/surf_trihard_css.json) | — | Reshaped
+[`surf_tundra`](native/surf_tundra.json) | — | Reshaped
+[`surf_tundra_v2`](native/surf_tundra_v2.json) | — | Reshaped
+[`surf_vestige`](native/surf_vestige.json) | Reshaped + | Reshaped
+[`surf_vestige_fix`](native/surf_vestige_fix.json) | Reshaped + | Reshaped
+[`surf_vitamin_e`](native/surf_vitamin_e.json) | Box + | Box
+[`surf_volcanic`](native/surf_volcanic.json) | Reshaped + | Reshaped
+[`surf_volcanic_css`](native/surf_volcanic_css.json) | Reshaped + | Reshaped
+[`surf_whoknows2`](native/surf_whoknows2.json) | Reshaped + | Reshaped
+[`surf_whoknows2_css`](native/surf_whoknows2_css.json) | Reshaped + | Reshaped
+[`surf_whoknows3`](native/surf_whoknows3.json) | Reshaped + | Reshaped
+[`surf_whoknows3_css`](native/surf_whoknows3_css.json) | Reshaped + | Reshaped
+[`surf_yellow`](native/surf_yellow.json) | Reshaped + | Box
 
 #### Surf · Tier 5 (122)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`surf_ab`](native/surf_ab.json) | [Reshaped +](z/surf_ab.json) | [Reshaped](bhoptimer/z/surf_ab.json)
-[`surf_ab_css`](native/surf_ab_css.json) | [Reshaped +](z/surf_ab_css.json) | [Reshaped](bhoptimer/z/surf_ab_css.json)
-[`surf_android_ksf`](native/surf_android_ksf.json) | [Reshaped +](z/surf_android_ksf.json) | [Reshaped](bhoptimer/z/surf_android_ksf.json)
-[`surf_angst`](native/surf_angst.json) | [Reshaped +](z/surf_angst.json) | [Reshaped](bhoptimer/z/surf_angst.json)
-[`surf_antimatter2`](native/surf_antimatter2.json) | [Reshaped +](z/surf_antimatter2.json) | [Reshaped](bhoptimer/z/surf_antimatter2.json)
-[`surf_antimatter2_css`](native/surf_antimatter2_css.json) | [Reshaped +](z/surf_antimatter2_css.json) | [Reshaped](bhoptimer/z/surf_antimatter2_css.json)
-[`surf_aphelion`](native/surf_aphelion.json) | [Reshaped +](z/surf_aphelion.json) | [Reshaped](bhoptimer/z/surf_aphelion.json)
-[`surf_aphelion_css`](native/surf_aphelion_css.json) | [Reshaped +](z/surf_aphelion_css.json) | [Reshaped](bhoptimer/z/surf_aphelion_css.json)
-[`surf_apollonian`](native/surf_apollonian.json) | [Box +](z/surf_apollonian.json) | [Box](bhoptimer/z/surf_apollonian.json)
-[`surf_assail`](native/surf_assail.json) | [Reshaped +](z/surf_assail.json) | [Reshaped](bhoptimer/z/surf_assail.json)
-[`surf_assail_css`](native/surf_assail_css.json) | [Reshaped +](z/surf_assail_css.json) | [Reshaped](bhoptimer/z/surf_assail_css.json)
-[`surf_autosave_fix`](native/surf_autosave_fix.json) | [Reshaped +](z/surf_autosave_fix.json) | [Reshaped](bhoptimer/z/surf_autosave_fix.json)
-[`surf_barbies_malibu_adventure`](native/surf_barbies_malibu_adventure.json) | [Reshaped +](z/surf_barbies_malibu_adventure.json) | —
-[`surf_beginner_hell`](native/surf_beginner_hell.json) | [Box +](z/surf_beginner_hell.json) | [Box](bhoptimer/z/surf_beginner_hell.json)
-[`surf_breach`](native/surf_breach.json) | [Reshaped +](z/surf_breach.json) | [Reshaped](bhoptimer/z/surf_breach.json)
-[`surf_breach_css`](native/surf_breach_css.json) | [Reshaped +](z/surf_breach_css.json) | [Reshaped](bhoptimer/z/surf_breach_css.json)
-[`surf_brutalist`](native/surf_brutalist.json) | [Reshaped +](z/surf_brutalist.json) | [Reshaped](bhoptimer/z/surf_brutalist.json)
-[`surf_cinnamon`](native/surf_cinnamon.json) | [Reshaped +](z/surf_cinnamon.json) | [Reshaped](bhoptimer/z/surf_cinnamon.json)
-[`surf_cinnamon_fix`](native/surf_cinnamon_fix.json) | [Reshaped +](z/surf_cinnamon_fix.json) | [Reshaped](bhoptimer/z/surf_cinnamon_fix.json)
-[`surf_clavius`](native/surf_clavius.json) | [Reshaped +](z/surf_clavius.json) | [Reshaped](bhoptimer/z/surf_clavius.json)
-[`surf_clavius_css`](native/surf_clavius_css.json) | [Reshaped +](z/surf_clavius_css.json) | [Reshaped](bhoptimer/z/surf_clavius_css.json)
-[`surf_conserve`](native/surf_conserve.json) | [Reshaped +](z/surf_conserve.json) | [Reshaped](bhoptimer/z/surf_conserve.json)
-[`surf_crucible`](native/surf_crucible.json) | [Box +](z/surf_crucible.json) | [Box](bhoptimer/z/surf_crucible.json)
-[`surf_crush`](native/surf_crush.json) | [Reshaped +](z/surf_crush.json) | [Reshaped](bhoptimer/z/surf_crush.json)
-[`surf_crush_css`](native/surf_crush_css.json) | [Reshaped +](z/surf_crush_css.json) | [Reshaped](bhoptimer/z/surf_crush_css.json)
-[`surf_damn`](native/surf_damn.json) | [Reshaped +](z/surf_damn.json) | [Reshaped](bhoptimer/z/surf_damn.json)
-[`surf_disneyland`](native/surf_disneyland.json) | [Box +](z/surf_disneyland.json) | [Box](bhoptimer/z/surf_disneyland.json)
-[`surf_disneyland_css`](native/surf_disneyland_css.json) | [Box +](z/surf_disneyland_css.json) | [Box](bhoptimer/z/surf_disneyland_css.json)
-[`surf_drift`](native/surf_drift.json) | — | [Reshaped](bhoptimer/z/surf_drift.json)
-[`surf_drift_css`](native/surf_drift_css.json) | — | [Reshaped](bhoptimer/z/surf_drift_css.json)
-[`surf_elysium`](native/surf_elysium.json) | [Reshaped +](z/surf_elysium.json) | [Reshaped](bhoptimer/z/surf_elysium.json)
-[`surf_elysium2`](native/surf_elysium2.json) | [Reshaped +](z/surf_elysium2.json) | [Reshaped](bhoptimer/z/surf_elysium2.json)
-[`surf_elysium2_css`](native/surf_elysium2_css.json) | [Reshaped +](z/surf_elysium2_css.json) | [Reshaped](bhoptimer/z/surf_elysium2_css.json)
-[`surf_elysium3`](native/surf_elysium3.json) | [Reshaped +](z/surf_elysium3.json) | [Reshaped](bhoptimer/z/surf_elysium3.json)
-[`surf_elysium3_css`](native/surf_elysium3_css.json) | [Reshaped +](z/surf_elysium3_css.json) | [Reshaped](bhoptimer/z/surf_elysium3_css.json)
-[`surf_elysium4`](native/surf_elysium4.json) | [Reshaped +](z/surf_elysium4.json) | [Reshaped](bhoptimer/z/surf_elysium4.json)
-[`surf_elysium4_css`](native/surf_elysium4_css.json) | [Reshaped +](z/surf_elysium4_css.json) | [Reshaped](bhoptimer/z/surf_elysium4_css.json)
-[`surf_elysium5_css`](native/surf_elysium5_css.json) | [Reshaped +](z/surf_elysium5_css.json) | [Reshaped](bhoptimer/z/surf_elysium5_css.json)
-[`surf_elysium_css`](native/surf_elysium_css.json) | [Reshaped +](z/surf_elysium_css.json) | [Reshaped](bhoptimer/z/surf_elysium_css.json)
-[`surf_enigma`](native/surf_enigma.json) | [Reshaped +](z/surf_enigma.json) | [Reshaped](bhoptimer/z/surf_enigma.json)
-[`surf_eon`](native/surf_eon.json) | — | [Reshaped](bhoptimer/z/surf_eon.json)
-[`surf_eon_fix`](native/surf_eon_fix.json) | — | [Reshaped](bhoptimer/z/surf_eon_fix.json)
-[`surf_eryr2_fix`](native/surf_eryr2_fix.json) | [Reshaped +](z/surf_eryr2_fix.json) | [Reshaped](bhoptimer/z/surf_eryr2_fix.json)
-[`surf_excavation`](native/surf_excavation.json) | [Reshaped +](z/surf_excavation.json) | [Reshaped](bhoptimer/z/surf_excavation.json)
-[`surf_excavation_css`](native/surf_excavation_css.json) | [Reshaped +](z/surf_excavation_css.json) | [Reshaped](bhoptimer/z/surf_excavation_css.json)
-[`surf_forsaken`](native/surf_forsaken.json) | [Reshaped +](z/surf_forsaken.json) | [Reshaped](bhoptimer/z/surf_forsaken.json)
-[`surf_forsaken_css`](native/surf_forsaken_css.json) | [Reshaped +](z/surf_forsaken_css.json) | [Reshaped](bhoptimer/z/surf_forsaken_css.json)
-[`surf_gary_barlow`](native/surf_gary_barlow.json) | [Reshaped +](z/surf_gary_barlow.json) | [Reshaped](bhoptimer/z/surf_gary_barlow.json)
-[`surf_grid`](native/surf_grid.json) | [Reshaped +](z/surf_grid.json) | [Reshaped](bhoptimer/z/surf_grid.json)
-[`surf_grid_ksf`](native/surf_grid_ksf.json) | [Reshaped +](z/surf_grid_ksf.json) | [Reshaped](bhoptimer/z/surf_grid_ksf.json)
-[`surf_gurus_fix`](native/surf_gurus_fix.json) | [Reshaped +](z/surf_gurus_fix.json) | [Reshaped](bhoptimer/z/surf_gurus_fix.json)
-[`surf_hallow`](native/surf_hallow.json) | [Reshaped +](z/surf_hallow.json) | [Reshaped](bhoptimer/z/surf_hallow.json)
-[`surf_hedron`](native/surf_hedron.json) | [Box +](z/surf_hedron.json) | [Box](bhoptimer/z/surf_hedron.json)
-[`surf_hedron_css`](native/surf_hedron_css.json) | [Box +](z/surf_hedron_css.json) | [Box](bhoptimer/z/surf_hedron_css.json)
-[`surf_hektik`](native/surf_hektik.json) | [Reshaped +](z/surf_hektik.json) | [Reshaped](bhoptimer/z/surf_hektik.json)
-[`surf_helloworld`](native/surf_helloworld.json) | [Box +](z/surf_helloworld.json) | [Box](bhoptimer/z/surf_helloworld.json)
-[`surf_helloworld_css`](native/surf_helloworld_css.json) | [Box +](z/surf_helloworld_css.json) | [Box](bhoptimer/z/surf_helloworld_css.json)
-[`surf_highlands`](native/surf_highlands.json) | [Reshaped +](z/surf_highlands.json) | [Reshaped](bhoptimer/z/surf_highlands.json)
-[`surf_highlands_css`](native/surf_highlands_css.json) | [Reshaped +](z/surf_highlands_css.json) | [Reshaped](bhoptimer/z/surf_highlands_css.json)
-[`surf_insects`](native/surf_insects.json) | — | [Reshaped](bhoptimer/z/surf_insects.json)
-[`surf_insects_css`](native/surf_insects_css.json) | — | [Reshaped](bhoptimer/z/surf_insects_css.json)
-[`surf_interloper`](native/surf_interloper.json) | [Reshaped +](z/surf_interloper.json) | [Reshaped](bhoptimer/z/surf_interloper.json)
-[`surf_izded`](native/surf_izded.json) | [Box +](z/surf_izded.json) | [Box](bhoptimer/z/surf_izded.json)
-[`surf_kairo`](native/surf_kairo.json) | [Reshaped +](z/surf_kairo.json) | [Reshaped](bhoptimer/z/surf_kairo.json)
-[`surf_kairo_css`](native/surf_kairo_css.json) | [Reshaped +](z/surf_kairo_css.json) | [Reshaped](bhoptimer/z/surf_kairo_css.json)
-[`surf_kira`](native/surf_kira.json) | [Reshaped +](z/surf_kira.json) | [Reshaped](bhoptimer/z/surf_kira.json)
-[`surf_kraken`](native/surf_kraken.json) | [Box +](z/surf_kraken.json) | [Box](bhoptimer/z/surf_kraken.json)
-[`surf_legendary`](native/surf_legendary.json) | [Reshaped +](z/surf_legendary.json) | [Reshaped](bhoptimer/z/surf_legendary.json)
-[`surf_liminal`](native/surf_liminal.json) | [Reshaped +](z/surf_liminal.json) | [Reshaped](bhoptimer/z/surf_liminal.json)
-[`surf_liminal_css`](native/surf_liminal_css.json) | [Reshaped +](z/surf_liminal_css.json) | [Reshaped](bhoptimer/z/surf_liminal_css.json)
-[`surf_loentra`](native/surf_loentra.json) | [Reshaped +](z/surf_loentra.json) | [Reshaped](bhoptimer/z/surf_loentra.json)
-[`surf_loentra_css`](native/surf_loentra_css.json) | [Reshaped +](z/surf_loentra_css.json) | [Reshaped](bhoptimer/z/surf_loentra_css.json)
-[`surf_loweffort2`](native/surf_loweffort2.json) | [Reshaped +](z/surf_loweffort2.json) | [Reshaped](bhoptimer/z/surf_loweffort2.json)
-[`surf_loweffort2_css`](native/surf_loweffort2_css.json) | [Reshaped +](z/surf_loweffort2_css.json) | [Reshaped](bhoptimer/z/surf_loweffort2_css.json)
-[`surf_lowestbidder`](native/surf_lowestbidder.json) | [Box +](z/surf_lowestbidder.json) | [Box](bhoptimer/z/surf_lowestbidder.json)
-[`surf_lowestbidder_css`](native/surf_lowestbidder_css.json) | [Box +](z/surf_lowestbidder_css.json) | [Box](bhoptimer/z/surf_lowestbidder_css.json)
-[`surf_mdrn`](native/surf_mdrn.json) | [Reshaped +](z/surf_mdrn.json) | [Reshaped](bhoptimer/z/surf_mdrn.json)
-[`surf_mdrn_css`](native/surf_mdrn_css.json) | [Reshaped +](z/surf_mdrn_css.json) | [Reshaped](bhoptimer/z/surf_mdrn_css.json)
-[`surf_misc_css`](native/surf_misc_css.json) | [Reshaped +](z/surf_misc_css.json) | [Reshaped](bhoptimer/z/surf_misc_css.json)
-[`surf_monkeys2`](native/surf_monkeys2.json) | — | [Reshaped](bhoptimer/z/surf_monkeys2.json)
-[`surf_monkeys2_css`](native/surf_monkeys2_css.json) | — | [Reshaped](bhoptimer/z/surf_monkeys2_css.json)
-[`surf_muerto_css`](native/surf_muerto_css.json) | — | [Reshaped](bhoptimer/z/surf_muerto_css.json)
-[`surf_neoteric`](native/surf_neoteric.json) | [Reshaped +](z/surf_neoteric.json) | [Reshaped](bhoptimer/z/surf_neoteric.json)
-[`surf_nesquik_css`](native/surf_nesquik_css.json) | — | [Reshaped](bhoptimer/z/surf_nesquik_css.json)
-[`surf_nightmare`](native/surf_nightmare.json) | [Reshaped +](z/surf_nightmare.json) | [Reshaped](bhoptimer/z/surf_nightmare.json)
-[`surf_nostromo_css`](native/surf_nostromo_css.json) | [Reshaped +](z/surf_nostromo_css.json) | [Reshaped](bhoptimer/z/surf_nostromo_css.json)
-[`surf_our`](native/surf_our.json) | — | [Reshaped](bhoptimer/z/surf_our.json)
-[`surf_our_css`](native/surf_our_css.json) | — | [Reshaped](bhoptimer/z/surf_our_css.json)
-[`surf_panta_rhei`](native/surf_panta_rhei.json) | [Reshaped +](z/surf_panta_rhei.json) | [Reshaped](bhoptimer/z/surf_panta_rhei.json)
-[`surf_panta_rhei_css`](native/surf_panta_rhei_css.json) | [Reshaped +](z/surf_panta_rhei_css.json) | [Reshaped](bhoptimer/z/surf_panta_rhei_css.json)
-[`surf_polytron`](native/surf_polytron.json) | [Reshaped +](z/surf_polytron.json) | [Reshaped](bhoptimer/z/surf_polytron.json)
-[`surf_polytron_css`](native/surf_polytron_css.json) | [Reshaped +](z/surf_polytron_css.json) | [Reshaped](bhoptimer/z/surf_polytron_css.json)
-[`surf_remeanian`](native/surf_remeanian.json) | [Box +](z/surf_remeanian.json) | [Box](bhoptimer/z/surf_remeanian.json)
-[`surf_salient`](native/surf_salient.json) | [Reshaped +](z/surf_salient.json) | [Reshaped](bhoptimer/z/surf_salient.json)
-[`surf_salient_css`](native/surf_salient_css.json) | [Reshaped +](z/surf_salient_css.json) | [Reshaped](bhoptimer/z/surf_salient_css.json)
-[`surf_secluded`](native/surf_secluded.json) | [Reshaped +](z/surf_secluded.json) | [Reshaped](bhoptimer/z/surf_secluded.json)
-[`surf_secluded_css`](native/surf_secluded_css.json) | [Reshaped +](z/surf_secluded_css.json) | [Reshaped](bhoptimer/z/surf_secluded_css.json)
-[`surf_selenka`](native/surf_selenka.json) | [Reshaped +](z/surf_selenka.json) | [Reshaped](bhoptimer/z/surf_selenka.json)
-[`surf_seraph`](native/surf_seraph.json) | [Reshaped +](z/surf_seraph.json) | [Reshaped](bhoptimer/z/surf_seraph.json)
-[`surf_seraph_css`](native/surf_seraph_css.json) | [Reshaped +](z/surf_seraph_css.json) | [Reshaped](bhoptimer/z/surf_seraph_css.json)
-[`surf_shoria`](native/surf_shoria.json) | [Reshaped +](z/surf_shoria.json) | [Reshaped](bhoptimer/z/surf_shoria.json)
-[`surf_shoria_css`](native/surf_shoria_css.json) | [Reshaped +](z/surf_shoria_css.json) | [Reshaped](bhoptimer/z/surf_shoria_css.json)
-[`surf_spacemonkeys`](native/surf_spacemonkeys.json) | — | [Reshaped](bhoptimer/z/surf_spacemonkeys.json)
-[`surf_spacemonkeys_css`](native/surf_spacemonkeys_css.json) | — | [Reshaped](bhoptimer/z/surf_spacemonkeys_css.json)
-[`surf_stonework3`](native/surf_stonework3.json) | [Box +](z/surf_stonework3.json) | [Box](bhoptimer/z/surf_stonework3.json)
-[`surf_stonework3_css`](native/surf_stonework3_css.json) | [Box +](z/surf_stonework3_css.json) | [Box](bhoptimer/z/surf_stonework3_css.json)
-[`surf_technical`](native/surf_technical.json) | [Reshaped +](z/surf_technical.json) | [Reshaped](bhoptimer/z/surf_technical.json)
-[`surf_technical_css`](native/surf_technical_css.json) | [Reshaped +](z/surf_technical_css.json) | [Reshaped](bhoptimer/z/surf_technical_css.json)
-[`surf_technique`](native/surf_technique.json) | [Box +](z/surf_technique.json) | [Box](bhoptimer/z/surf_technique.json)
-[`surf_technique_css`](native/surf_technique_css.json) | [Box +](z/surf_technique_css.json) | [Box](bhoptimer/z/surf_technique_css.json)
-[`surf_theme`](native/surf_theme.json) | [Reshaped +](z/surf_theme.json) | [Reshaped](bhoptimer/z/surf_theme.json)
-[`surf_timewarp`](native/surf_timewarp.json) | [Reshaped +](z/surf_timewarp.json) | [Reshaped](bhoptimer/z/surf_timewarp.json)
-[`surf_torrential`](native/surf_torrential.json) | [Reshaped +](z/surf_torrential.json) | [Reshaped](bhoptimer/z/surf_torrential.json)
-[`surf_torrential_css`](native/surf_torrential_css.json) | [Reshaped +](z/surf_torrential_css.json) | [Reshaped](bhoptimer/z/surf_torrential_css.json)
-[`surf_trapped`](native/surf_trapped.json) | [Box +](z/surf_trapped.json) | [Box](bhoptimer/z/surf_trapped.json)
-[`surf_trapped_css`](native/surf_trapped_css.json) | [Box +](z/surf_trapped_css.json) | [Box](bhoptimer/z/surf_trapped_css.json)
-[`surf_treefort`](native/surf_treefort.json) | [Reshaped +](z/surf_treefort.json) | [Reshaped](bhoptimer/z/surf_treefort.json)
-[`surf_treefort_css`](native/surf_treefort_css.json) | [Reshaped +](z/surf_treefort_css.json) | [Reshaped](bhoptimer/z/surf_treefort_css.json)
-[`surf_tronic`](native/surf_tronic.json) | [Reshaped +](z/surf_tronic.json) | [Reshaped](bhoptimer/z/surf_tronic.json)
-[`surf_tronic_njv`](native/surf_tronic_njv.json) | [Reshaped +](z/surf_tronic_njv.json) | [Reshaped](bhoptimer/z/surf_tronic_njv.json)
-[`surf_tycho`](native/surf_tycho.json) | [Reshaped +](z/surf_tycho.json) | [Reshaped](bhoptimer/z/surf_tycho.json)
-[`surf_tycho_fix`](native/surf_tycho_fix.json) | [Reshaped +](z/surf_tycho_fix.json) | [Reshaped](bhoptimer/z/surf_tycho_fix.json)
+[`surf_ab`](native/surf_ab.json) | Reshaped + | Reshaped
+[`surf_ab_css`](native/surf_ab_css.json) | Reshaped + | Reshaped
+[`surf_android_ksf`](native/surf_android_ksf.json) | Reshaped + | Reshaped
+[`surf_angst`](native/surf_angst.json) | Reshaped + | Reshaped
+[`surf_antimatter2`](native/surf_antimatter2.json) | Reshaped + | Reshaped
+[`surf_antimatter2_css`](native/surf_antimatter2_css.json) | Reshaped + | Reshaped
+[`surf_aphelion`](native/surf_aphelion.json) | Reshaped + | Reshaped
+[`surf_aphelion_css`](native/surf_aphelion_css.json) | Reshaped + | Reshaped
+[`surf_apollonian`](native/surf_apollonian.json) | Box + | Box
+[`surf_assail`](native/surf_assail.json) | Reshaped + | Reshaped
+[`surf_assail_css`](native/surf_assail_css.json) | Reshaped + | Reshaped
+[`surf_autosave_fix`](native/surf_autosave_fix.json) | Reshaped + | Reshaped
+[`surf_barbies_malibu_adventure`](native/surf_barbies_malibu_adventure.json) | Reshaped + | —
+[`surf_beginner_hell`](native/surf_beginner_hell.json) | Box + | Box
+[`surf_breach`](native/surf_breach.json) | Reshaped + | Reshaped
+[`surf_breach_css`](native/surf_breach_css.json) | Reshaped + | Reshaped
+[`surf_brutalist`](native/surf_brutalist.json) | Reshaped + | Reshaped
+[`surf_cinnamon`](native/surf_cinnamon.json) | Reshaped + | Reshaped
+[`surf_cinnamon_fix`](native/surf_cinnamon_fix.json) | Reshaped + | Reshaped
+[`surf_clavius`](native/surf_clavius.json) | Reshaped + | Reshaped
+[`surf_clavius_css`](native/surf_clavius_css.json) | Reshaped + | Reshaped
+[`surf_conserve`](native/surf_conserve.json) | Reshaped + | Reshaped
+[`surf_crucible`](native/surf_crucible.json) | Box + | Box
+[`surf_crush`](native/surf_crush.json) | Reshaped + | Reshaped
+[`surf_crush_css`](native/surf_crush_css.json) | Reshaped + | Reshaped
+[`surf_damn`](native/surf_damn.json) | Reshaped + | Reshaped
+[`surf_disneyland`](native/surf_disneyland.json) | Box + | Box
+[`surf_disneyland_css`](native/surf_disneyland_css.json) | Box + | Box
+[`surf_drift`](native/surf_drift.json) | — | Reshaped
+[`surf_drift_css`](native/surf_drift_css.json) | — | Reshaped
+[`surf_elysium`](native/surf_elysium.json) | Reshaped + | Reshaped
+[`surf_elysium2`](native/surf_elysium2.json) | Reshaped + | Reshaped
+[`surf_elysium2_css`](native/surf_elysium2_css.json) | Reshaped + | Reshaped
+[`surf_elysium3`](native/surf_elysium3.json) | Reshaped + | Reshaped
+[`surf_elysium3_css`](native/surf_elysium3_css.json) | Reshaped + | Reshaped
+[`surf_elysium4`](native/surf_elysium4.json) | Reshaped + | Reshaped
+[`surf_elysium4_css`](native/surf_elysium4_css.json) | Reshaped + | Reshaped
+[`surf_elysium5_css`](native/surf_elysium5_css.json) | Reshaped + | Reshaped
+[`surf_elysium_css`](native/surf_elysium_css.json) | Reshaped + | Reshaped
+[`surf_enigma`](native/surf_enigma.json) | Reshaped + | Reshaped
+[`surf_eon`](native/surf_eon.json) | — | Reshaped
+[`surf_eon_fix`](native/surf_eon_fix.json) | — | Reshaped
+[`surf_eryr2_fix`](native/surf_eryr2_fix.json) | Reshaped + | Reshaped
+[`surf_excavation`](native/surf_excavation.json) | Reshaped + | Reshaped
+[`surf_excavation_css`](native/surf_excavation_css.json) | Reshaped + | Reshaped
+[`surf_forsaken`](native/surf_forsaken.json) | Reshaped + | Reshaped
+[`surf_forsaken_css`](native/surf_forsaken_css.json) | Reshaped + | Reshaped
+[`surf_gary_barlow`](native/surf_gary_barlow.json) | Reshaped + | Reshaped
+[`surf_grid`](native/surf_grid.json) | Reshaped + | Reshaped
+[`surf_grid_ksf`](native/surf_grid_ksf.json) | Reshaped + | Reshaped
+[`surf_gurus_fix`](native/surf_gurus_fix.json) | Reshaped + | Reshaped
+[`surf_hallow`](native/surf_hallow.json) | Reshaped + | Reshaped
+[`surf_hedron`](native/surf_hedron.json) | Box + | Box
+[`surf_hedron_css`](native/surf_hedron_css.json) | Box + | Box
+[`surf_hektik`](native/surf_hektik.json) | Reshaped + | Reshaped
+[`surf_helloworld`](native/surf_helloworld.json) | Box + | Box
+[`surf_helloworld_css`](native/surf_helloworld_css.json) | Box + | Box
+[`surf_highlands`](native/surf_highlands.json) | Reshaped + | Reshaped
+[`surf_highlands_css`](native/surf_highlands_css.json) | Reshaped + | Reshaped
+[`surf_insects`](native/surf_insects.json) | — | Reshaped
+[`surf_insects_css`](native/surf_insects_css.json) | — | Reshaped
+[`surf_interloper`](native/surf_interloper.json) | Reshaped + | Reshaped
+[`surf_izded`](native/surf_izded.json) | Box + | Box
+[`surf_kairo`](native/surf_kairo.json) | Reshaped + | Reshaped
+[`surf_kairo_css`](native/surf_kairo_css.json) | Reshaped + | Reshaped
+[`surf_kira`](native/surf_kira.json) | Reshaped + | Reshaped
+[`surf_kraken`](native/surf_kraken.json) | Box + | Box
+[`surf_legendary`](native/surf_legendary.json) | Reshaped + | Reshaped
+[`surf_liminal`](native/surf_liminal.json) | Reshaped + | Reshaped
+[`surf_liminal_css`](native/surf_liminal_css.json) | Reshaped + | Reshaped
+[`surf_loentra`](native/surf_loentra.json) | Reshaped + | Reshaped
+[`surf_loentra_css`](native/surf_loentra_css.json) | Reshaped + | Reshaped
+[`surf_loweffort2`](native/surf_loweffort2.json) | Reshaped + | Reshaped
+[`surf_loweffort2_css`](native/surf_loweffort2_css.json) | Reshaped + | Reshaped
+[`surf_lowestbidder`](native/surf_lowestbidder.json) | Box + | Box
+[`surf_lowestbidder_css`](native/surf_lowestbidder_css.json) | Box + | Box
+[`surf_mdrn`](native/surf_mdrn.json) | Reshaped + | Reshaped
+[`surf_mdrn_css`](native/surf_mdrn_css.json) | Reshaped + | Reshaped
+[`surf_misc_css`](native/surf_misc_css.json) | Reshaped + | Reshaped
+[`surf_monkeys2`](native/surf_monkeys2.json) | — | Reshaped
+[`surf_monkeys2_css`](native/surf_monkeys2_css.json) | — | Reshaped
+[`surf_muerto_css`](native/surf_muerto_css.json) | — | Reshaped
+[`surf_neoteric`](native/surf_neoteric.json) | Reshaped + | Reshaped
+[`surf_nesquik_css`](native/surf_nesquik_css.json) | — | Reshaped
+[`surf_nightmare`](native/surf_nightmare.json) | Reshaped + | Reshaped
+[`surf_nostromo_css`](native/surf_nostromo_css.json) | Reshaped + | Reshaped
+[`surf_our`](native/surf_our.json) | — | Reshaped
+[`surf_our_css`](native/surf_our_css.json) | — | Reshaped
+[`surf_panta_rhei`](native/surf_panta_rhei.json) | Reshaped + | Reshaped
+[`surf_panta_rhei_css`](native/surf_panta_rhei_css.json) | Reshaped + | Reshaped
+[`surf_polytron`](native/surf_polytron.json) | Reshaped + | Reshaped
+[`surf_polytron_css`](native/surf_polytron_css.json) | Reshaped + | Reshaped
+[`surf_remeanian`](native/surf_remeanian.json) | Box + | Box
+[`surf_salient`](native/surf_salient.json) | Reshaped + | Reshaped
+[`surf_salient_css`](native/surf_salient_css.json) | Reshaped + | Reshaped
+[`surf_secluded`](native/surf_secluded.json) | Reshaped + | Reshaped
+[`surf_secluded_css`](native/surf_secluded_css.json) | Reshaped + | Reshaped
+[`surf_selenka`](native/surf_selenka.json) | Reshaped + | Reshaped
+[`surf_seraph`](native/surf_seraph.json) | Reshaped + | Reshaped
+[`surf_seraph_css`](native/surf_seraph_css.json) | Reshaped + | Reshaped
+[`surf_shoria`](native/surf_shoria.json) | Reshaped + | Reshaped
+[`surf_shoria_css`](native/surf_shoria_css.json) | Reshaped + | Reshaped
+[`surf_spacemonkeys`](native/surf_spacemonkeys.json) | — | Reshaped
+[`surf_spacemonkeys_css`](native/surf_spacemonkeys_css.json) | — | Reshaped
+[`surf_stonework3`](native/surf_stonework3.json) | Box + | Box
+[`surf_stonework3_css`](native/surf_stonework3_css.json) | Box + | Box
+[`surf_technical`](native/surf_technical.json) | Reshaped + | Reshaped
+[`surf_technical_css`](native/surf_technical_css.json) | Reshaped + | Reshaped
+[`surf_technique`](native/surf_technique.json) | Box + | Box
+[`surf_technique_css`](native/surf_technique_css.json) | Box + | Box
+[`surf_theme`](native/surf_theme.json) | Reshaped + | Reshaped
+[`surf_timewarp`](native/surf_timewarp.json) | Reshaped + | Reshaped
+[`surf_torrential`](native/surf_torrential.json) | Reshaped + | Reshaped
+[`surf_torrential_css`](native/surf_torrential_css.json) | Reshaped + | Reshaped
+[`surf_trapped`](native/surf_trapped.json) | Box + | Box
+[`surf_trapped_css`](native/surf_trapped_css.json) | Box + | Box
+[`surf_treefort`](native/surf_treefort.json) | Reshaped + | Reshaped
+[`surf_treefort_css`](native/surf_treefort_css.json) | Reshaped + | Reshaped
+[`surf_tronic`](native/surf_tronic.json) | Reshaped + | Reshaped
+[`surf_tronic_njv`](native/surf_tronic_njv.json) | Reshaped + | Reshaped
+[`surf_tycho`](native/surf_tycho.json) | Reshaped + | Reshaped
+[`surf_tycho_fix`](native/surf_tycho_fix.json) | Reshaped + | Reshaped
 
 #### Surf · Tier 6 (85)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`surf_666`](native/surf_666.json) | [Reshaped +](z/surf_666.json) | [Reshaped](bhoptimer/z/surf_666.json)
-[`surf_666_css`](native/surf_666_css.json) | [Reshaped +](z/surf_666_css.json) | [Reshaped](bhoptimer/z/surf_666_css.json)
-[`surf_amaro`](native/surf_amaro.json) | [Reshaped +](z/surf_amaro.json) | [Reshaped](bhoptimer/z/surf_amaro.json)
-[`surf_amaro_css`](native/surf_amaro_css.json) | [Reshaped +](z/surf_amaro_css.json) | [Reshaped](bhoptimer/z/surf_amaro_css.json)
-[`surf_atonement`](native/surf_atonement.json) | — | [Reshaped](bhoptimer/z/surf_atonement.json)
-[`surf_atonement_css`](native/surf_atonement_css.json) | — | [Reshaped](bhoptimer/z/surf_atonement_css.json)
-[`surf_autonomy`](native/surf_autonomy.json) | [Reshaped +](z/surf_autonomy.json) | [Reshaped](bhoptimer/z/surf_autonomy.json)
-[`surf_autonomy_css`](native/surf_autonomy_css.json) | [Reshaped +](z/surf_autonomy_css.json) | [Reshaped](bhoptimer/z/surf_autonomy_css.json)
-[`surf_autosave`](native/surf_autosave.json) | [Reshaped +](z/surf_autosave.json) | [Reshaped](bhoptimer/z/surf_autosave.json)
-[`surf_blink`](native/surf_blink.json) | [Reshaped +](z/surf_blink.json) | [Reshaped](bhoptimer/z/surf_blink.json)
-[`surf_bugs`](native/surf_bugs.json) | [Box +](z/surf_bugs.json) | [Box](bhoptimer/z/surf_bugs.json)
-[`surf_bugs_css`](native/surf_bugs_css.json) | [Box +](z/surf_bugs_css.json) | [Box](bhoptimer/z/surf_bugs_css.json)
-[`surf_chromatic`](native/surf_chromatic.json) | — | [Reshaped](bhoptimer/z/surf_chromatic.json)
-[`surf_chromatic_css`](native/surf_chromatic_css.json) | — | [Reshaped](bhoptimer/z/surf_chromatic_css.json)
-[`surf_chungus_fungus`](native/surf_chungus_fungus.json) | [Reshaped +](z/surf_chungus_fungus.json) | [Reshaped](bhoptimer/z/surf_chungus_fungus.json)
-[`surf_corrosion`](native/surf_corrosion.json) | [Reshaped +](z/surf_corrosion.json) | [Reshaped](bhoptimer/z/surf_corrosion.json)
-[`surf_crimson`](native/surf_crimson.json) | [Reshaped +](z/surf_crimson.json) | [Reshaped](bhoptimer/z/surf_crimson.json)
-[`surf_crimson_css`](native/surf_crimson_css.json) | [Reshaped +](z/surf_crimson_css.json) | [Reshaped](bhoptimer/z/surf_crimson_css.json)
-[`surf_crush2`](native/surf_crush2.json) | [Reshaped +](z/surf_crush2.json) | [Reshaped](bhoptimer/z/surf_crush2.json)
-[`surf_crush2_css`](native/surf_crush2_css.json) | [Reshaped +](z/surf_crush2_css.json) | [Reshaped](bhoptimer/z/surf_crush2_css.json)
-[`surf_diet_mountain_dew`](native/surf_diet_mountain_dew.json) | [Box +](z/surf_diet_mountain_dew.json) | [Box](bhoptimer/z/surf_diet_mountain_dew.json)
-[`surf_disaster_css`](native/surf_disaster_css.json) | [Box +](z/surf_disaster_css.json) | [Box](bhoptimer/z/surf_disaster_css.json)
-[`surf_earthmover_css`](native/surf_earthmover_css.json) | — | [Reshaped](bhoptimer/z/surf_earthmover_css.json)
-[`surf_edge_css`](native/surf_edge_css.json) | [Reshaped +](z/surf_edge_css.json) | [Reshaped](bhoptimer/z/surf_edge_css.json)
-[`surf_elysium5`](native/surf_elysium5.json) | [Reshaped +](z/surf_elysium5.json) | [Reshaped](bhoptimer/z/surf_elysium5.json)
-[`surf_embrace`](native/surf_embrace.json) | [Reshaped +](z/surf_embrace.json) | [Reshaped](bhoptimer/z/surf_embrace.json)
-[`surf_embrace_css`](native/surf_embrace_css.json) | [Reshaped +](z/surf_embrace_css.json) | [Reshaped](bhoptimer/z/surf_embrace_css.json)
-[`surf_epiphany`](native/surf_epiphany.json) | — | [Reshaped](bhoptimer/z/surf_epiphany.json)
-[`surf_epiphany_css`](native/surf_epiphany_css.json) | — | [Reshaped](bhoptimer/z/surf_epiphany_css.json)
-[`surf_eryr2`](native/surf_eryr2.json) | [Reshaped +](z/surf_eryr2.json) | [Reshaped](bhoptimer/z/surf_eryr2.json)
-[`surf_exile`](native/surf_exile.json) | [Reshaped +](z/surf_exile.json) | [Reshaped](bhoptimer/z/surf_exile.json)
-[`surf_feudal`](native/surf_feudal.json) | [Reshaped +](z/surf_feudal.json) | [Reshaped](bhoptimer/z/surf_feudal.json)
-[`surf_garden_h`](native/surf_garden_h.json) | [Box +](z/surf_garden_h.json) | [Box](bhoptimer/z/surf_garden_h.json)
-[`surf_garden_h_css`](native/surf_garden_h_css.json) | [Box +](z/surf_garden_h_css.json) | [Box](bhoptimer/z/surf_garden_h_css.json)
-[`surf_gloomy`](native/surf_gloomy.json) | [Reshaped +](z/surf_gloomy.json) | [Reshaped](bhoptimer/z/surf_gloomy.json)
-[`surf_gloomy_css`](native/surf_gloomy_css.json) | [Reshaped +](z/surf_gloomy_css.json) | [Reshaped](bhoptimer/z/surf_gloomy_css.json)
-[`surf_hades`](native/surf_hades.json) | [Reshaped +](z/surf_hades.json) | [Reshaped](bhoptimer/z/surf_hades.json)
-[`surf_hades_css`](native/surf_hades_css.json) | [Reshaped +](z/surf_hades_css.json) | [Reshaped](bhoptimer/z/surf_hades_css.json)
-[`surf_haze`](native/surf_haze.json) | [Reshaped +](z/surf_haze.json) | [Reshaped](bhoptimer/z/surf_haze.json)
-[`surf_innokia`](native/surf_innokia.json) | [Box +](z/surf_innokia.json) | [Box](bhoptimer/z/surf_innokia.json)
-[`surf_innokia_css`](native/surf_innokia_css.json) | [Box +](z/surf_innokia_css.json) | [Box](bhoptimer/z/surf_innokia_css.json)
-[`surf_insomnia`](native/surf_insomnia.json) | [Reshaped +](z/surf_insomnia.json) | [Reshaped](bhoptimer/z/surf_insomnia.json)
-[`surf_jitterbug`](native/surf_jitterbug.json) | [Reshaped +](z/surf_jitterbug.json) | [Reshaped](bhoptimer/z/surf_jitterbug.json)
-[`surf_jitterbug_css`](native/surf_jitterbug_css.json) | [Reshaped +](z/surf_jitterbug_css.json) | [Reshaped](bhoptimer/z/surf_jitterbug_css.json)
-[`surf_jumble`](native/surf_jumble.json) | — | [Reshaped](bhoptimer/z/surf_jumble.json)
-[`surf_jumble_css`](native/surf_jumble_css.json) | — | [Reshaped](bhoptimer/z/surf_jumble_css.json)
-[`surf_kartune`](native/surf_kartune.json) | [Box +](z/surf_kartune.json) | [Box](bhoptimer/z/surf_kartune.json)
-[`surf_kultur_css`](native/surf_kultur_css.json) | [Reshaped +](z/surf_kultur_css.json) | [Reshaped](bhoptimer/z/surf_kultur_css.json)
-[`surf_lt_omnific`](native/surf_lt_omnific.json) | [Reshaped +](z/surf_lt_omnific.json) | [Reshaped](bhoptimer/z/surf_lt_omnific.json)
-[`surf_lt_omnific_css`](native/surf_lt_omnific_css.json) | [Reshaped +](z/surf_lt_omnific_css.json) | [Reshaped](bhoptimer/z/surf_lt_omnific_css.json)
-[`surf_monkeys`](native/surf_monkeys.json) | — | [Reshaped](bhoptimer/z/surf_monkeys.json)
-[`surf_monkeys_css`](native/surf_monkeys_css.json) | — | [Reshaped](bhoptimer/z/surf_monkeys_css.json)
-[`surf_nesquik`](native/surf_nesquik.json) | — | [Reshaped](bhoptimer/z/surf_nesquik.json)
-[`surf_north`](native/surf_north.json) | [Reshaped +](z/surf_north.json) | [Reshaped](bhoptimer/z/surf_north.json)
-[`surf_north_css`](native/surf_north_css.json) | [Reshaped +](z/surf_north_css.json) | [Reshaped](bhoptimer/z/surf_north_css.json)
-[`surf_nostromo`](native/surf_nostromo.json) | [Reshaped +](z/surf_nostromo.json) | [Reshaped](bhoptimer/z/surf_nostromo.json)
-[`surf_perihelion`](native/surf_perihelion.json) | [Reshaped +](z/surf_perihelion.json) | [Reshaped](bhoptimer/z/surf_perihelion.json)
-[`surf_perihelion_css`](native/surf_perihelion_css.json) | [Reshaped +](z/surf_perihelion_css.json) | [Reshaped](bhoptimer/z/surf_perihelion_css.json)
-[`surf_quake`](native/surf_quake.json) | [Reshaped +](z/surf_quake.json) | —
-[`surf_quake_css`](native/surf_quake_css.json) | [Reshaped +](z/surf_quake_css.json) | —
-[`surf_replicant_css`](native/surf_replicant_css.json) | [Reshaped +](z/surf_replicant_css.json) | [Reshaped](bhoptimer/z/surf_replicant_css.json)
-[`surf_royal`](native/surf_royal.json) | [Box +](z/surf_royal.json) | [Box](bhoptimer/z/surf_royal.json)
-[`surf_royal_fix`](native/surf_royal_fix.json) | [Box +](z/surf_royal_fix.json) | [Box](bhoptimer/z/surf_royal_fix.json)
-[`surf_santorini3`](native/surf_santorini3.json) | [Reshaped +](z/surf_santorini3.json) | [Reshaped](bhoptimer/z/surf_santorini3.json)
-[`surf_santorini3_css`](native/surf_santorini3_css.json) | [Reshaped +](z/surf_santorini3_css.json) | [Reshaped](bhoptimer/z/surf_santorini3_css.json)
-[`surf_sidelines`](native/surf_sidelines.json) | [Box +](z/surf_sidelines.json) | [Box](bhoptimer/z/surf_sidelines.json)
-[`surf_sinister2_css`](native/surf_sinister2_css.json) | — | [Box](bhoptimer/z/surf_sinister2_css.json)
-[`surf_sinister_evil`](native/surf_sinister_evil.json) | [Box +](z/surf_sinister_evil.json) | [Box](bhoptimer/z/surf_sinister_evil.json)
-[`surf_sinsane`](native/surf_sinsane.json) | — | [Reshaped](bhoptimer/z/surf_sinsane.json)
-[`surf_sinsane_ksf`](native/surf_sinsane_ksf.json) | — | [Reshaped](bhoptimer/z/surf_sinsane_ksf.json)
-[`surf_solace`](native/surf_solace.json) | [Reshaped +](z/surf_solace.json) | [Reshaped](bhoptimer/z/surf_solace.json)
-[`surf_solace_css`](native/surf_solace_css.json) | [Reshaped +](z/surf_solace_css.json) | [Reshaped](bhoptimer/z/surf_solace_css.json)
-[`surf_stonework4`](native/surf_stonework4.json) | [Reshaped +](z/surf_stonework4.json) | [Reshaped](bhoptimer/z/surf_stonework4.json)
-[`surf_stonework4_css`](native/surf_stonework4_css.json) | [Reshaped +](z/surf_stonework4_css.json) | [Reshaped](bhoptimer/z/surf_stonework4_css.json)
-[`surf_thesteve`](native/surf_thesteve.json) | [Reshaped +](z/surf_thesteve.json) | [Reshaped](bhoptimer/z/surf_thesteve.json)
-[`surf_thesteve_css`](native/surf_thesteve_css.json) | [Reshaped +](z/surf_thesteve_css.json) | [Reshaped](bhoptimer/z/surf_thesteve_css.json)
-[`surf_tormentor`](native/surf_tormentor.json) | [Reshaped +](z/surf_tormentor.json) | —
-[`surf_tormentor_css`](native/surf_tormentor_css.json) | [Reshaped +](z/surf_tormentor_css.json) | —
-[`surf_treespam`](native/surf_treespam.json) | [Reshaped +](z/surf_treespam.json) | [Reshaped](bhoptimer/z/surf_treespam.json)
-[`surf_valpect`](native/surf_valpect.json) | [Reshaped +](z/surf_valpect.json) | [Reshaped](bhoptimer/z/surf_valpect.json)
-[`surf_weirdcore`](native/surf_weirdcore.json) | [Box +](z/surf_weirdcore.json) | [Box](bhoptimer/z/surf_weirdcore.json)
-[`surf_whynot`](native/surf_whynot.json) | [Reshaped +](z/surf_whynot.json) | [Reshaped](bhoptimer/z/surf_whynot.json)
-[`surf_whynot_css`](native/surf_whynot_css.json) | [Reshaped +](z/surf_whynot_css.json) | [Reshaped](bhoptimer/z/surf_whynot_css.json)
-[`surf_zen`](native/surf_zen.json) | [Box +](z/surf_zen.json) | [Box](bhoptimer/z/surf_zen.json)
-[`surf_zen_css`](native/surf_zen_css.json) | [Box +](z/surf_zen_css.json) | [Box](bhoptimer/z/surf_zen_css.json)
+[`surf_666`](native/surf_666.json) | Reshaped + | Reshaped
+[`surf_666_css`](native/surf_666_css.json) | Reshaped + | Reshaped
+[`surf_amaro`](native/surf_amaro.json) | Reshaped + | Reshaped
+[`surf_amaro_css`](native/surf_amaro_css.json) | Reshaped + | Reshaped
+[`surf_atonement`](native/surf_atonement.json) | — | Reshaped
+[`surf_atonement_css`](native/surf_atonement_css.json) | — | Reshaped
+[`surf_autonomy`](native/surf_autonomy.json) | Reshaped + | Reshaped
+[`surf_autonomy_css`](native/surf_autonomy_css.json) | Reshaped + | Reshaped
+[`surf_autosave`](native/surf_autosave.json) | Reshaped + | Reshaped
+[`surf_blink`](native/surf_blink.json) | Reshaped + | Reshaped
+[`surf_bugs`](native/surf_bugs.json) | Box + | Box
+[`surf_bugs_css`](native/surf_bugs_css.json) | Box + | Box
+[`surf_chromatic`](native/surf_chromatic.json) | — | Reshaped
+[`surf_chromatic_css`](native/surf_chromatic_css.json) | — | Reshaped
+[`surf_chungus_fungus`](native/surf_chungus_fungus.json) | Reshaped + | Reshaped
+[`surf_corrosion`](native/surf_corrosion.json) | Reshaped + | Reshaped
+[`surf_crimson`](native/surf_crimson.json) | Reshaped + | Reshaped
+[`surf_crimson_css`](native/surf_crimson_css.json) | Reshaped + | Reshaped
+[`surf_crush2`](native/surf_crush2.json) | Reshaped + | Reshaped
+[`surf_crush2_css`](native/surf_crush2_css.json) | Reshaped + | Reshaped
+[`surf_diet_mountain_dew`](native/surf_diet_mountain_dew.json) | Box + | Box
+[`surf_disaster_css`](native/surf_disaster_css.json) | Box + | Box
+[`surf_earthmover_css`](native/surf_earthmover_css.json) | — | Reshaped
+[`surf_edge_css`](native/surf_edge_css.json) | Reshaped + | Reshaped
+[`surf_elysium5`](native/surf_elysium5.json) | Reshaped + | Reshaped
+[`surf_embrace`](native/surf_embrace.json) | Reshaped + | Reshaped
+[`surf_embrace_css`](native/surf_embrace_css.json) | Reshaped + | Reshaped
+[`surf_epiphany`](native/surf_epiphany.json) | — | Reshaped
+[`surf_epiphany_css`](native/surf_epiphany_css.json) | — | Reshaped
+[`surf_eryr2`](native/surf_eryr2.json) | Reshaped + | Reshaped
+[`surf_exile`](native/surf_exile.json) | Reshaped + | Reshaped
+[`surf_feudal`](native/surf_feudal.json) | Reshaped + | Reshaped
+[`surf_garden_h`](native/surf_garden_h.json) | Box + | Box
+[`surf_garden_h_css`](native/surf_garden_h_css.json) | Box + | Box
+[`surf_gloomy`](native/surf_gloomy.json) | Reshaped + | Reshaped
+[`surf_gloomy_css`](native/surf_gloomy_css.json) | Reshaped + | Reshaped
+[`surf_hades`](native/surf_hades.json) | Reshaped + | Reshaped
+[`surf_hades_css`](native/surf_hades_css.json) | Reshaped + | Reshaped
+[`surf_haze`](native/surf_haze.json) | Reshaped + | Reshaped
+[`surf_innokia`](native/surf_innokia.json) | Box + | Box
+[`surf_innokia_css`](native/surf_innokia_css.json) | Box + | Box
+[`surf_insomnia`](native/surf_insomnia.json) | Reshaped + | Reshaped
+[`surf_jitterbug`](native/surf_jitterbug.json) | Reshaped + | Reshaped
+[`surf_jitterbug_css`](native/surf_jitterbug_css.json) | Reshaped + | Reshaped
+[`surf_jumble`](native/surf_jumble.json) | — | Reshaped
+[`surf_jumble_css`](native/surf_jumble_css.json) | — | Reshaped
+[`surf_kartune`](native/surf_kartune.json) | Box + | Box
+[`surf_kultur_css`](native/surf_kultur_css.json) | Reshaped + | Reshaped
+[`surf_lt_omnific`](native/surf_lt_omnific.json) | Reshaped + | Reshaped
+[`surf_lt_omnific_css`](native/surf_lt_omnific_css.json) | Reshaped + | Reshaped
+[`surf_monkeys`](native/surf_monkeys.json) | — | Reshaped
+[`surf_monkeys_css`](native/surf_monkeys_css.json) | — | Reshaped
+[`surf_nesquik`](native/surf_nesquik.json) | — | Reshaped
+[`surf_north`](native/surf_north.json) | Reshaped + | Reshaped
+[`surf_north_css`](native/surf_north_css.json) | Reshaped + | Reshaped
+[`surf_nostromo`](native/surf_nostromo.json) | Reshaped + | Reshaped
+[`surf_perihelion`](native/surf_perihelion.json) | Reshaped + | Reshaped
+[`surf_perihelion_css`](native/surf_perihelion_css.json) | Reshaped + | Reshaped
+[`surf_quake`](native/surf_quake.json) | Reshaped + | —
+[`surf_quake_css`](native/surf_quake_css.json) | Reshaped + | —
+[`surf_replicant_css`](native/surf_replicant_css.json) | Reshaped + | Reshaped
+[`surf_royal`](native/surf_royal.json) | Box + | Box
+[`surf_royal_fix`](native/surf_royal_fix.json) | Box + | Box
+[`surf_santorini3`](native/surf_santorini3.json) | Reshaped + | Reshaped
+[`surf_santorini3_css`](native/surf_santorini3_css.json) | Reshaped + | Reshaped
+[`surf_sidelines`](native/surf_sidelines.json) | Box + | Box
+[`surf_sinister2_css`](native/surf_sinister2_css.json) | — | Box
+[`surf_sinister_evil`](native/surf_sinister_evil.json) | Box + | Box
+[`surf_sinsane`](native/surf_sinsane.json) | — | Reshaped
+[`surf_sinsane_ksf`](native/surf_sinsane_ksf.json) | — | Reshaped
+[`surf_solace`](native/surf_solace.json) | Reshaped + | Reshaped
+[`surf_solace_css`](native/surf_solace_css.json) | Reshaped + | Reshaped
+[`surf_stonework4`](native/surf_stonework4.json) | Reshaped + | Reshaped
+[`surf_stonework4_css`](native/surf_stonework4_css.json) | Reshaped + | Reshaped
+[`surf_thesteve`](native/surf_thesteve.json) | Reshaped + | Reshaped
+[`surf_thesteve_css`](native/surf_thesteve_css.json) | Reshaped + | Reshaped
+[`surf_tormentor`](native/surf_tormentor.json) | Reshaped + | —
+[`surf_tormentor_css`](native/surf_tormentor_css.json) | Reshaped + | —
+[`surf_treespam`](native/surf_treespam.json) | Reshaped + | Reshaped
+[`surf_valpect`](native/surf_valpect.json) | Reshaped + | Reshaped
+[`surf_weirdcore`](native/surf_weirdcore.json) | Box + | Box
+[`surf_whynot`](native/surf_whynot.json) | Reshaped + | Reshaped
+[`surf_whynot_css`](native/surf_whynot_css.json) | Reshaped + | Reshaped
+[`surf_zen`](native/surf_zen.json) | Box + | Box
+[`surf_zen_css`](native/surf_zen_css.json) | Box + | Box
 
 #### Surf · Tier 7 (56)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`surf_antagonist`](native/surf_antagonist.json) | [Reshaped +](z/surf_antagonist.json) | [Reshaped](bhoptimer/z/surf_antagonist.json)
-[`surf_antagonist_css`](native/surf_antagonist_css.json) | [Reshaped +](z/surf_antagonist_css.json) | [Reshaped](bhoptimer/z/surf_antagonist_css.json)
-[`surf_blackheart`](native/surf_blackheart.json) | [Reshaped +](z/surf_blackheart.json) | [Reshaped](bhoptimer/z/surf_blackheart.json)
-[`surf_blackheart_css`](native/surf_blackheart_css.json) | [Reshaped +](z/surf_blackheart_css.json) | [Reshaped](bhoptimer/z/surf_blackheart_css.json)
-[`surf_devil`](native/surf_devil.json) | [Reshaped +](z/surf_devil.json) | [Reshaped](bhoptimer/z/surf_devil.json)
-[`surf_devil_css`](native/surf_devil_css.json) | [Reshaped +](z/surf_devil_css.json) | [Reshaped](bhoptimer/z/surf_devil_css.json)
-[`surf_disaster`](native/surf_disaster.json) | [Box +](z/surf_disaster.json) | [Box](bhoptimer/z/surf_disaster.json)
-[`surf_dune_css`](native/surf_dune_css.json) | [Reshaped +](z/surf_dune_css.json) | —
-[`surf_earthmover`](native/surf_earthmover.json) | — | [Reshaped](bhoptimer/z/surf_earthmover.json)
-[`surf_edge`](native/surf_edge.json) | [Reshaped +](z/surf_edge.json) | [Reshaped](bhoptimer/z/surf_edge.json)
-[`surf_exonic_css`](native/surf_exonic_css.json) | — | [Reshaped](bhoptimer/z/surf_exonic_css.json)
-[`surf_gigapede`](native/surf_gigapede.json) | [Reshaped +](z/surf_gigapede.json) | [Reshaped](bhoptimer/z/surf_gigapede.json)
-[`surf_gigapede_css`](native/surf_gigapede_css.json) | [Reshaped +](z/surf_gigapede_css.json) | [Reshaped](bhoptimer/z/surf_gigapede_css.json)
-[`surf_goliath`](native/surf_goliath.json) | [Reshaped +](z/surf_goliath.json) | [Reshaped](bhoptimer/z/surf_goliath.json)
-[`surf_goliath_css`](native/surf_goliath_css.json) | [Reshaped +](z/surf_goliath_css.json) | [Reshaped](bhoptimer/z/surf_goliath_css.json)
-[`surf_hades2`](native/surf_hades2.json) | [Box +](z/surf_hades2.json) | [Box](bhoptimer/z/surf_hades2.json)
-[`surf_hades2_css`](native/surf_hades2_css.json) | [Box +](z/surf_hades2_css.json) | [Box](bhoptimer/z/surf_hades2_css.json)
-[`surf_hardline`](native/surf_hardline.json) | [Reshaped +](z/surf_hardline.json) | [Reshaped](bhoptimer/z/surf_hardline.json)
-[`surf_helljumper`](native/surf_helljumper.json) | [Reshaped +](z/surf_helljumper.json) | [Reshaped](bhoptimer/z/surf_helljumper.json)
-[`surf_kultur`](native/surf_kultur.json) | [Reshaped +](z/surf_kultur.json) | [Reshaped](bhoptimer/z/surf_kultur.json)
-[`surf_nsz_fix`](native/surf_nsz_fix.json) | [Reshaped +](z/surf_nsz_fix.json) | [Reshaped](bhoptimer/z/surf_nsz_fix.json)
-[`surf_offskill`](native/surf_offskill.json) | — | [Box](bhoptimer/z/surf_offskill.json)
-[`surf_offskill_css`](native/surf_offskill_css.json) | — | [Box](bhoptimer/z/surf_offskill_css.json)
-[`surf_olivia`](native/surf_olivia.json) | [Box +](z/surf_olivia.json) | [Box](bhoptimer/z/surf_olivia.json)
-[`surf_original`](native/surf_original.json) | [Box +](z/surf_original.json) | [Box](bhoptimer/z/surf_original.json)
-[`surf_pls`](native/surf_pls.json) | [Reshaped +](z/surf_pls.json) | —
-[`surf_pls_css`](native/surf_pls_css.json) | [Reshaped +](z/surf_pls_css.json) | —
-[`surf_prosurf_css`](native/surf_prosurf_css.json) | [Reshaped +](z/surf_prosurf_css.json) | [Reshaped](bhoptimer/z/surf_prosurf_css.json)
-[`surf_replicant`](native/surf_replicant.json) | [Reshaped +](z/surf_replicant.json) | [Reshaped](bhoptimer/z/surf_replicant.json)
+[`surf_antagonist`](native/surf_antagonist.json) | Reshaped + | Reshaped
+[`surf_antagonist_css`](native/surf_antagonist_css.json) | Reshaped + | Reshaped
+[`surf_blackheart`](native/surf_blackheart.json) | Reshaped + | Reshaped
+[`surf_blackheart_css`](native/surf_blackheart_css.json) | Reshaped + | Reshaped
+[`surf_devil`](native/surf_devil.json) | Reshaped + | Reshaped
+[`surf_devil_css`](native/surf_devil_css.json) | Reshaped + | Reshaped
+[`surf_disaster`](native/surf_disaster.json) | Box + | Box
+[`surf_dune_css`](native/surf_dune_css.json) | Reshaped + | —
+[`surf_earthmover`](native/surf_earthmover.json) | — | Reshaped
+[`surf_edge`](native/surf_edge.json) | Reshaped + | Reshaped
+[`surf_exonic_css`](native/surf_exonic_css.json) | — | Reshaped
+[`surf_gigapede`](native/surf_gigapede.json) | Reshaped + | Reshaped
+[`surf_gigapede_css`](native/surf_gigapede_css.json) | Reshaped + | Reshaped
+[`surf_goliath`](native/surf_goliath.json) | Reshaped + | Reshaped
+[`surf_goliath_css`](native/surf_goliath_css.json) | Reshaped + | Reshaped
+[`surf_hades2`](native/surf_hades2.json) | Box + | Box
+[`surf_hades2_css`](native/surf_hades2_css.json) | Box + | Box
+[`surf_hardline`](native/surf_hardline.json) | Reshaped + | Reshaped
+[`surf_helljumper`](native/surf_helljumper.json) | Reshaped + | Reshaped
+[`surf_kultur`](native/surf_kultur.json) | Reshaped + | Reshaped
+[`surf_nsz_fix`](native/surf_nsz_fix.json) | Reshaped + | Reshaped
+[`surf_offskill`](native/surf_offskill.json) | — | Box
+[`surf_offskill_css`](native/surf_offskill_css.json) | — | Box
+[`surf_olivia`](native/surf_olivia.json) | Box + | Box
+[`surf_original`](native/surf_original.json) | Box + | Box
+[`surf_pls`](native/surf_pls.json) | Reshaped + | —
+[`surf_pls_css`](native/surf_pls_css.json) | Reshaped + | —
+[`surf_prosurf_css`](native/surf_prosurf_css.json) | Reshaped + | Reshaped
+[`surf_replicant`](native/surf_replicant.json) | Reshaped + | Reshaped
 [`surf_ruse_css`](native/surf_ruse_css.json) | — | —
-[`surf_shade`](native/surf_shade.json) | [Reshaped +](z/surf_shade.json) | [Reshaped](bhoptimer/z/surf_shade.json)
-[`surf_shade_css`](native/surf_shade_css.json) | [Reshaped +](z/surf_shade_css.json) | [Reshaped](bhoptimer/z/surf_shade_css.json)
-[`surf_shibboleth`](native/surf_shibboleth.json) | [Reshaped +](z/surf_shibboleth.json) | —
-[`surf_shibboleth_css`](native/surf_shibboleth_css.json) | [Reshaped +](z/surf_shibboleth_css.json) | —
-[`surf_shodan`](native/surf_shodan.json) | [Reshaped +](z/surf_shodan.json) | —
-[`surf_shodan_css`](native/surf_shodan_css.json) | [Reshaped +](z/surf_shodan_css.json) | —
-[`surf_sidistic`](native/surf_sidistic.json) | [Reshaped +](z/surf_sidistic.json) | [Box](bhoptimer/z/surf_sidistic.json)
-[`surf_silent`](native/surf_silent.json) | [Reshaped +](z/surf_silent.json) | [Reshaped](bhoptimer/z/surf_silent.json)
-[`surf_silent_css`](native/surf_silent_css.json) | [Reshaped +](z/surf_silent_css.json) | [Reshaped](bhoptimer/z/surf_silent_css.json)
-[`surf_sinister2`](native/surf_sinister2.json) | — | [Box](bhoptimer/z/surf_sinister2.json)
-[`surf_spectra`](native/surf_spectra.json) | [Reshaped +](z/surf_spectra.json) | [Box](bhoptimer/z/surf_spectra.json)
-[`surf_spectra_css`](native/surf_spectra_css.json) | [Reshaped +](z/surf_spectra_css.json) | [Box](bhoptimer/z/surf_spectra_css.json)
-[`surf_starvald`](native/surf_starvald.json) | [Reshaped +](z/surf_starvald.json) | [Reshaped](bhoptimer/z/surf_starvald.json)
-[`surf_techslop`](native/surf_techslop.json) | — | [Reshaped](bhoptimer/z/surf_techslop.json)
-[`surf_techslop_css`](native/surf_techslop_css.json) | — | [Reshaped](bhoptimer/z/surf_techslop_css.json)
-[`surf_topology`](native/surf_topology.json) | [Reshaped +](z/surf_topology.json) | [Box](bhoptimer/z/surf_topology.json)
-[`surf_twist`](native/surf_twist.json) | — | [Reshaped](bhoptimer/z/surf_twist.json)
-[`surf_twist_css`](native/surf_twist_css.json) | — | [Reshaped](bhoptimer/z/surf_twist_css.json)
-[`surf_vacant`](native/surf_vacant.json) | [Reshaped +](z/surf_vacant.json) | [Reshaped](bhoptimer/z/surf_vacant.json)
-[`surf_vacant_css`](native/surf_vacant_css.json) | [Reshaped +](z/surf_vacant_css.json) | [Reshaped](bhoptimer/z/surf_vacant_css.json)
-[`surf_vast`](native/surf_vast.json) | [Reshaped +](z/surf_vast.json) | [Reshaped](bhoptimer/z/surf_vast.json)
-[`surf_vast_css`](native/surf_vast_css.json) | [Reshaped +](z/surf_vast_css.json) | [Reshaped](bhoptimer/z/surf_vast_css.json)
-[`surf_whynot2`](native/surf_whynot2.json) | [Box +](z/surf_whynot2.json) | [Box](bhoptimer/z/surf_whynot2.json)
-[`surf_whynot2_css`](native/surf_whynot2_css.json) | [Reshaped +](z/surf_whynot2_css.json) | [Reshaped](bhoptimer/z/surf_whynot2_css.json)
-[`surf_zen2`](native/surf_zen2.json) | [Reshaped +](z/surf_zen2.json) | [Reshaped](bhoptimer/z/surf_zen2.json)
-[`surf_zen2_css`](native/surf_zen2_css.json) | [Reshaped +](z/surf_zen2_css.json) | [Reshaped](bhoptimer/z/surf_zen2_css.json)
+[`surf_shade`](native/surf_shade.json) | Reshaped + | Reshaped
+[`surf_shade_css`](native/surf_shade_css.json) | Reshaped + | Reshaped
+[`surf_shibboleth`](native/surf_shibboleth.json) | Reshaped + | —
+[`surf_shibboleth_css`](native/surf_shibboleth_css.json) | Reshaped + | —
+[`surf_shodan`](native/surf_shodan.json) | Reshaped + | —
+[`surf_shodan_css`](native/surf_shodan_css.json) | Reshaped + | —
+[`surf_sidistic`](native/surf_sidistic.json) | Reshaped + | Box
+[`surf_silent`](native/surf_silent.json) | Reshaped + | Reshaped
+[`surf_silent_css`](native/surf_silent_css.json) | Reshaped + | Reshaped
+[`surf_sinister2`](native/surf_sinister2.json) | — | Box
+[`surf_spectra`](native/surf_spectra.json) | Reshaped + | Box
+[`surf_spectra_css`](native/surf_spectra_css.json) | Reshaped + | Box
+[`surf_starvald`](native/surf_starvald.json) | Reshaped + | Reshaped
+[`surf_techslop`](native/surf_techslop.json) | — | Reshaped
+[`surf_techslop_css`](native/surf_techslop_css.json) | — | Reshaped
+[`surf_topology`](native/surf_topology.json) | Reshaped + | Box
+[`surf_twist`](native/surf_twist.json) | — | Reshaped
+[`surf_twist_css`](native/surf_twist_css.json) | — | Reshaped
+[`surf_vacant`](native/surf_vacant.json) | Reshaped + | Reshaped
+[`surf_vacant_css`](native/surf_vacant_css.json) | Reshaped + | Reshaped
+[`surf_vast`](native/surf_vast.json) | Reshaped + | Reshaped
+[`surf_vast_css`](native/surf_vast_css.json) | Reshaped + | Reshaped
+[`surf_whynot2`](native/surf_whynot2.json) | Box + | Box
+[`surf_whynot2_css`](native/surf_whynot2_css.json) | Reshaped + | Reshaped
+[`surf_zen2`](native/surf_zen2.json) | Reshaped + | Reshaped
+[`surf_zen2_css`](native/surf_zen2_css.json) | Reshaped + | Reshaped
 
 #### Surf · Tier 8 (19)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`surf_antagonist2`](native/surf_antagonist2.json) | [Reshaped +](z/surf_antagonist2.json) | [Reshaped](bhoptimer/z/surf_antagonist2.json)
+[`surf_antagonist2`](native/surf_antagonist2.json) | Reshaped + | Reshaped
 [`surf_anubis`](native/surf_anubis.json) | — | —
 [`surf_anubis_ksf`](native/surf_anubis_ksf.json) | — | —
-[`surf_corruption`](native/surf_corruption.json) | [Reshaped +](z/surf_corruption.json) | [Reshaped](bhoptimer/z/surf_corruption.json)
-[`surf_corruption_css`](native/surf_corruption_css.json) | [Reshaped +](z/surf_corruption_css.json) | [Reshaped](bhoptimer/z/surf_corruption_css.json)
-[`surf_deity_ksf`](native/surf_deity_ksf.json) | [Reshaped +](z/surf_deity_ksf.json) | [Reshaped](bhoptimer/z/surf_deity_ksf.json)
-[`surf_doomsday_css`](native/surf_doomsday_css.json) | [Box +](z/surf_doomsday_css.json) | [Box](bhoptimer/z/surf_doomsday_css.json)
-[`surf_dune`](native/surf_dune.json) | [Reshaped +](z/surf_dune.json) | —
-[`surf_exonic`](native/surf_exonic.json) | — | [Reshaped](bhoptimer/z/surf_exonic.json)
-[`surf_hunty`](native/surf_hunty.json) | [Box +](z/surf_hunty.json) | [Box](bhoptimer/z/surf_hunty.json)
-[`surf_joutsenlaulu`](native/surf_joutsenlaulu.json) | [Reshaped +](z/surf_joutsenlaulu.json) | [Reshaped](bhoptimer/z/surf_joutsenlaulu.json)
-[`surf_not_so_funhouse`](native/surf_not_so_funhouse.json) | [Box +](z/surf_not_so_funhouse.json) | [Box](bhoptimer/z/surf_not_so_funhouse.json)
-[`surf_null`](native/surf_null.json) | [Reshaped +](z/surf_null.json) | [Reshaped](bhoptimer/z/surf_null.json)
-[`surf_prosurf`](native/surf_prosurf.json) | [Reshaped +](z/surf_prosurf.json) | [Reshaped](bhoptimer/z/surf_prosurf.json)
+[`surf_corruption`](native/surf_corruption.json) | Reshaped + | Reshaped
+[`surf_corruption_css`](native/surf_corruption_css.json) | Reshaped + | Reshaped
+[`surf_deity_ksf`](native/surf_deity_ksf.json) | Reshaped + | Reshaped
+[`surf_doomsday_css`](native/surf_doomsday_css.json) | Box + | Box
+[`surf_dune`](native/surf_dune.json) | Reshaped + | —
+[`surf_exonic`](native/surf_exonic.json) | — | Reshaped
+[`surf_hunty`](native/surf_hunty.json) | Box + | Box
+[`surf_joutsenlaulu`](native/surf_joutsenlaulu.json) | Reshaped + | Reshaped
+[`surf_not_so_funhouse`](native/surf_not_so_funhouse.json) | Box + | Box
+[`surf_null`](native/surf_null.json) | Reshaped + | Reshaped
+[`surf_prosurf`](native/surf_prosurf.json) | Reshaped + | Reshaped
 [`surf_ruse`](native/surf_ruse.json) | — | —
-[`surf_sinsane2`](native/surf_sinsane2.json) | [Reshaped +](z/surf_sinsane2.json) | [Reshaped](bhoptimer/z/surf_sinsane2.json)
-[`surf_sirena`](native/surf_sirena.json) | [Reshaped +](z/surf_sirena.json) | [Reshaped](bhoptimer/z/surf_sirena.json)
-[`surf_tensor2`](native/surf_tensor2.json) | [Reshaped +](z/surf_tensor2.json) | [Reshaped](bhoptimer/z/surf_tensor2.json)
-[`surf_tensor2_css`](native/surf_tensor2_css.json) | [Reshaped +](z/surf_tensor2_css.json) | [Reshaped](bhoptimer/z/surf_tensor2_css.json)
+[`surf_sinsane2`](native/surf_sinsane2.json) | Reshaped + | Reshaped
+[`surf_sirena`](native/surf_sirena.json) | Reshaped + | Reshaped
+[`surf_tensor2`](native/surf_tensor2.json) | Reshaped + | Reshaped
+[`surf_tensor2_css`](native/surf_tensor2_css.json) | Reshaped + | Reshaped
 
 #### Surf · Tier 9 (1)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`surf_doomsday`](native/surf_doomsday.json) | [Box +](z/surf_doomsday.json) | [Box](bhoptimer/z/surf_doomsday.json)
+[`surf_doomsday`](native/surf_doomsday.json) | Box + | Box
 
 #### Surf · Unrated (65)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`ph_slide_ramp`](native/ph_slide_ramp.json) | [Box +](z/ph_slide_ramp.json) | [Box](bhoptimer/z/ph_slide_ramp.json)
-[`slide_kzbr_hasty2`](native/slide_kzbr_hasty2.json) | [Box +](z/slide_kzbr_hasty2.json) | [Box](bhoptimer/z/slide_kzbr_hasty2.json)
-[`surf_1969`](native/surf_1969.json) | [Reshaped +](z/surf_1969.json) | [Box](bhoptimer/z/surf_1969.json)
-[`surf_2525`](native/surf_2525.json) | [Reshaped +](z/surf_2525.json) | [Box](bhoptimer/z/surf_2525.json)
-[`surf_420`](native/surf_420.json) | [Box +](z/surf_420.json) | [Box](bhoptimer/z/surf_420.json)
-[`surf_and_subscribe`](native/surf_and_subscribe.json) | [Box +](z/surf_and_subscribe.json) | [Box](bhoptimer/z/surf_and_subscribe.json)
-[`surf_antichamber`](native/surf_antichamber.json) | [Reshaped +](z/surf_antichamber.json) | [Reshaped](bhoptimer/z/surf_antichamber.json)
-[`surf_at_the_limit`](native/surf_at_the_limit.json) | [Reshaped +](z/surf_at_the_limit.json) | [Reshaped](bhoptimer/z/surf_at_the_limit.json)
-[`surf_axiom2`](native/surf_axiom2.json) | [Reshaped +](z/surf_axiom2.json) | [Reshaped](bhoptimer/z/surf_axiom2.json)
-[`surf_ballzilla`](native/surf_ballzilla.json) | [Reshaped +](z/surf_ballzilla.json) | [Reshaped](bhoptimer/z/surf_ballzilla.json)
-[`surf_binx`](native/surf_binx.json) | [Box +](z/surf_binx.json) | [Box](bhoptimer/z/surf_binx.json)
-[`surf_blastpit`](native/surf_blastpit.json) | — | [Box](bhoptimer/z/surf_blastpit.json)
-[`surf_bluewall`](native/surf_bluewall.json) | [Box +](z/surf_bluewall.json) | [Box](bhoptimer/z/surf_bluewall.json)
-[`surf_board_this`](native/surf_board_this.json) | [Reshaped +](z/surf_board_this.json) | —
-[`surf_bonus`](native/surf_bonus.json) | [Reshaped +](z/surf_bonus.json) | [Reshaped](bhoptimer/z/surf_bonus.json)
+[`ph_slide_ramp`](native/ph_slide_ramp.json) | Box + | Box
+[`slide_kzbr_hasty2`](native/slide_kzbr_hasty2.json) | Box + | Box
+[`surf_1969`](native/surf_1969.json) | Reshaped + | Box
+[`surf_2525`](native/surf_2525.json) | Reshaped + | Box
+[`surf_420`](native/surf_420.json) | Box + | Box
+[`surf_and_subscribe`](native/surf_and_subscribe.json) | Box + | Box
+[`surf_antichamber`](native/surf_antichamber.json) | Reshaped + | Reshaped
+[`surf_at_the_limit`](native/surf_at_the_limit.json) | Reshaped + | Reshaped
+[`surf_axiom2`](native/surf_axiom2.json) | Reshaped + | Reshaped
+[`surf_ballzilla`](native/surf_ballzilla.json) | Reshaped + | Reshaped
+[`surf_binx`](native/surf_binx.json) | Box + | Box
+[`surf_blastpit`](native/surf_blastpit.json) | — | Box
+[`surf_bluewall`](native/surf_bluewall.json) | Box + | Box
+[`surf_board_this`](native/surf_board_this.json) | Reshaped + | —
+[`surf_bonus`](native/surf_bonus.json) | Reshaped + | Reshaped
 [`surf_classics3`](native/surf_classics3.json) | — | —
-[`surf_colours`](native/surf_colours.json) | [Box +](z/surf_colours.json) | [Box](bhoptimer/z/surf_colours.json)
-[`surf_escape`](native/surf_escape.json) | [Box +](z/surf_escape.json) | [Box](bhoptimer/z/surf_escape.json)
-[`surf_glamour`](native/surf_glamour.json) | [Reshaped +](z/surf_glamour.json) | [Box](bhoptimer/z/surf_glamour.json)
-[`surf_glass5`](native/surf_glass5.json) | — | [Box](bhoptimer/z/surf_glass5.json)
-[`surf_goat`](native/surf_goat.json) | [Box +](z/surf_goat.json) | [Box](bhoptimer/z/surf_goat.json)
-[`surf_greenbrick`](native/surf_greenbrick.json) | [Box +](z/surf_greenbrick.json) | [Box](bhoptimer/z/surf_greenbrick.json)
-[`surf_horizon`](native/surf_horizon.json) | [Reshaped +](z/surf_horizon.json) | [Reshaped](bhoptimer/z/surf_horizon.json)
-[`surf_huecomundo`](native/surf_huecomundo.json) | [Box +](z/surf_huecomundo.json) | [Box](bhoptimer/z/surf_huecomundo.json)
-[`surf_intbonus`](native/surf_intbonus.json) | [Box +](z/surf_intbonus.json) | [Box](bhoptimer/z/surf_intbonus.json)
-[`surf_ispy`](native/surf_ispy.json) | [Reshaped +](z/surf_ispy.json) | [Reshaped](bhoptimer/z/surf_ispy.json)
-[`surf_jail`](native/surf_jail.json) | [Reshaped +](z/surf_jail.json) | [Box](bhoptimer/z/surf_jail.json)
-[`surf_jusched`](native/surf_jusched.json) | [Reshaped +](z/surf_jusched.json) | [Reshaped](bhoptimer/z/surf_jusched.json)
-[`surf_kitsune_mom`](native/surf_kitsune_mom.json) | — | [Reshaped](bhoptimer/z/surf_kitsune_mom.json)
-[`surf_kz_protraining_smooth`](native/surf_kz_protraining_smooth.json) | — | [Box](bhoptimer/z/surf_kz_protraining_smooth.json)
-[`surf_leet_xl_beta7z_swg`](native/surf_leet_xl_beta7z_swg.json) | [Box +](z/surf_leet_xl_beta7z_swg.json) | [Box](bhoptimer/z/surf_leet_xl_beta7z_swg.json)
-[`surf_lightrust`](native/surf_lightrust.json) | [Reshaped +](z/surf_lightrust.json) | [Reshaped](bhoptimer/z/surf_lightrust.json)
-[`surf_liopleurodon2`](native/surf_liopleurodon2.json) | [Box +](z/surf_liopleurodon2.json) | [Box](bhoptimer/z/surf_liopleurodon2.json)
-[`surf_lo_tek`](native/surf_lo_tek.json) | — | [Box](bhoptimer/z/surf_lo_tek.json)
-[`surf_luminaris`](native/surf_luminaris.json) | [Reshaped +](z/surf_luminaris.json) | [Reshaped](bhoptimer/z/surf_luminaris.json)
-[`surf_mackful`](native/surf_mackful.json) | [Reshaped +](z/surf_mackful.json) | [Reshaped](bhoptimer/z/surf_mackful.json)
-[`surf_nibiru_2`](native/surf_nibiru_2.json) | [Reshaped +](z/surf_nibiru_2.json) | [Reshaped](bhoptimer/z/surf_nibiru_2.json)
-[`surf_not_so_neb`](native/surf_not_so_neb.json) | [Box +](z/surf_not_so_neb.json) | [Box](bhoptimer/z/surf_not_so_neb.json)
-[`surf_not_so_unitflex`](native/surf_not_so_unitflex.json) | [Reshaped +](z/surf_not_so_unitflex.json) | [Reshaped](bhoptimer/z/surf_not_so_unitflex.json)
-[`surf_not_so_zen`](native/surf_not_so_zen.json) | [Reshaped +](z/surf_not_so_zen.json) | [Reshaped](bhoptimer/z/surf_not_so_zen.json)
-[`surf_pique`](native/surf_pique.json) | — | [Reshaped](bhoptimer/z/surf_pique.json)
-[`surf_pyzire_fix`](native/surf_pyzire_fix.json) | [Reshaped +](z/surf_pyzire_fix.json) | [Box](bhoptimer/z/surf_pyzire_fix.json)
-[`surf_rainbow`](native/surf_rainbow.json) | [Reshaped +](z/surf_rainbow.json) | [Reshaped](bhoptimer/z/surf_rainbow.json)
-[`surf_roomservice`](native/surf_roomservice.json) | [Reshaped +](z/surf_roomservice.json) | [Reshaped](bhoptimer/z/surf_roomservice.json)
-[`surf_roomservice_2`](native/surf_roomservice_2.json) | [Box +](z/surf_roomservice_2.json) | [Box](bhoptimer/z/surf_roomservice_2.json)
-[`surf_seeding`](native/surf_seeding.json) | [Box +](z/surf_seeding.json) | [Box](bhoptimer/z/surf_seeding.json)
-[`surf_sewertunnel`](native/surf_sewertunnel.json) | [Reshaped +](z/surf_sewertunnel.json) | [Reshaped](bhoptimer/z/surf_sewertunnel.json)
-[`surf_sheepy`](native/surf_sheepy.json) | [Reshaped +](z/surf_sheepy.json) | [Reshaped](bhoptimer/z/surf_sheepy.json)
-[`surf_shrug1`](native/surf_shrug1.json) | [Box +](z/surf_shrug1.json) | [Box](bhoptimer/z/surf_shrug1.json)
-[`surf_simple_v1`](native/surf_simple_v1.json) | [Box +](z/surf_simple_v1.json) | [Box](bhoptimer/z/surf_simple_v1.json)
-[`surf_simple_v3`](native/surf_simple_v3.json) | [Box +](z/surf_simple_v3.json) | [Box](bhoptimer/z/surf_simple_v3.json)
-[`surf_simple_v5`](native/surf_simple_v5.json) | [Box +](z/surf_simple_v5.json) | [Box](bhoptimer/z/surf_simple_v5.json)
-[`surf_singletons`](native/surf_singletons.json) | [Reshaped +](z/surf_singletons.json) | [Reshaped](bhoptimer/z/surf_singletons.json)
-[`surf_skatelife`](native/surf_skatelife.json) | — | [Box](bhoptimer/z/surf_skatelife.json)
-[`surf_strafethis`](native/surf_strafethis.json) | [Box +](z/surf_strafethis.json) | [Box](bhoptimer/z/surf_strafethis.json)
-[`surf_sync_h`](native/surf_sync_h.json) | [Reshaped +](z/surf_sync_h.json) | [Reshaped](bhoptimer/z/surf_sync_h.json)
-[`surf_sync_njv`](native/surf_sync_njv.json) | [Box +](z/surf_sync_njv.json) | [Box](bhoptimer/z/surf_sync_njv.json)
-[`surf_tibet`](native/surf_tibet.json) | — | [Reshaped](bhoptimer/z/surf_tibet.json)
-[`surf_tripportals`](native/surf_tripportals.json) | — | [Reshaped](bhoptimer/z/surf_tripportals.json)
-[`surf_tropic2`](native/surf_tropic2.json) | — | [Reshaped](bhoptimer/z/surf_tropic2.json)
-[`surf_underground`](native/surf_underground.json) | [Box +](z/surf_underground.json) | [Box](bhoptimer/z/surf_underground.json)
-[`surf_vertigo`](native/surf_vertigo.json) | [Box +](z/surf_vertigo.json) | [Box](bhoptimer/z/surf_vertigo.json)
-[`surf_wahey`](native/surf_wahey.json) | [Reshaped +](z/surf_wahey.json) | [Box](bhoptimer/z/surf_wahey.json)
-[`surf_water-run`](native/surf_water-run.json) | [Reshaped +](z/surf_water-run.json) | [Reshaped](bhoptimer/z/surf_water-run.json)
-[`surf_watertemple_alpha`](native/surf_watertemple_alpha.json) | [Reshaped +](z/surf_watertemple_alpha.json) | [Reshaped](bhoptimer/z/surf_watertemple_alpha.json)
+[`surf_colours`](native/surf_colours.json) | Box + | Box
+[`surf_escape`](native/surf_escape.json) | Box + | Box
+[`surf_glamour`](native/surf_glamour.json) | Reshaped + | Box
+[`surf_glass5`](native/surf_glass5.json) | — | Box
+[`surf_goat`](native/surf_goat.json) | Box + | Box
+[`surf_greenbrick`](native/surf_greenbrick.json) | Box + | Box
+[`surf_horizon`](native/surf_horizon.json) | Reshaped + | Reshaped
+[`surf_huecomundo`](native/surf_huecomundo.json) | Box + | Box
+[`surf_intbonus`](native/surf_intbonus.json) | Box + | Box
+[`surf_ispy`](native/surf_ispy.json) | Reshaped + | Reshaped
+[`surf_jail`](native/surf_jail.json) | Reshaped + | Box
+[`surf_jusched`](native/surf_jusched.json) | Reshaped + | Reshaped
+[`surf_kitsune_mom`](native/surf_kitsune_mom.json) | — | Reshaped
+[`surf_kz_protraining_smooth`](native/surf_kz_protraining_smooth.json) | — | Box
+[`surf_leet_xl_beta7z_swg`](native/surf_leet_xl_beta7z_swg.json) | Box + | Box
+[`surf_lightrust`](native/surf_lightrust.json) | Reshaped + | Reshaped
+[`surf_liopleurodon2`](native/surf_liopleurodon2.json) | Box + | Box
+[`surf_lo_tek`](native/surf_lo_tek.json) | — | Box
+[`surf_luminaris`](native/surf_luminaris.json) | Reshaped + | Reshaped
+[`surf_mackful`](native/surf_mackful.json) | Reshaped + | Reshaped
+[`surf_nibiru_2`](native/surf_nibiru_2.json) | Reshaped + | Reshaped
+[`surf_not_so_neb`](native/surf_not_so_neb.json) | Box + | Box
+[`surf_not_so_unitflex`](native/surf_not_so_unitflex.json) | Reshaped + | Reshaped
+[`surf_not_so_zen`](native/surf_not_so_zen.json) | Reshaped + | Reshaped
+[`surf_pique`](native/surf_pique.json) | — | Reshaped
+[`surf_pyzire_fix`](native/surf_pyzire_fix.json) | Reshaped + | Box
+[`surf_rainbow`](native/surf_rainbow.json) | Reshaped + | Reshaped
+[`surf_roomservice`](native/surf_roomservice.json) | Reshaped + | Reshaped
+[`surf_roomservice_2`](native/surf_roomservice_2.json) | Box + | Box
+[`surf_seeding`](native/surf_seeding.json) | Box + | Box
+[`surf_sewertunnel`](native/surf_sewertunnel.json) | Reshaped + | Reshaped
+[`surf_sheepy`](native/surf_sheepy.json) | Reshaped + | Reshaped
+[`surf_shrug1`](native/surf_shrug1.json) | Box + | Box
+[`surf_simple_v1`](native/surf_simple_v1.json) | Box + | Box
+[`surf_simple_v3`](native/surf_simple_v3.json) | Box + | Box
+[`surf_simple_v5`](native/surf_simple_v5.json) | Box + | Box
+[`surf_singletons`](native/surf_singletons.json) | Reshaped + | Reshaped
+[`surf_skatelife`](native/surf_skatelife.json) | — | Box
+[`surf_strafethis`](native/surf_strafethis.json) | Box + | Box
+[`surf_sync_h`](native/surf_sync_h.json) | Reshaped + | Reshaped
+[`surf_sync_njv`](native/surf_sync_njv.json) | Box + | Box
+[`surf_tibet`](native/surf_tibet.json) | — | Reshaped
+[`surf_tripportals`](native/surf_tripportals.json) | — | Reshaped
+[`surf_tropic2`](native/surf_tropic2.json) | — | Reshaped
+[`surf_underground`](native/surf_underground.json) | Box + | Box
+[`surf_vertigo`](native/surf_vertigo.json) | Box + | Box
+[`surf_wahey`](native/surf_wahey.json) | Reshaped + | Box
+[`surf_water-run`](native/surf_water-run.json) | Reshaped + | Reshaped
+[`surf_watertemple_alpha`](native/surf_watertemple_alpha.json) | Reshaped + | Reshaped
 
 ### Bhop (573)
+
+[Download table: Bhop JSON by timer](BHOP.md)
 
 
 #### Bhop · Tier 1 (96)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`ahop_follow_freeman`](native/ahop_follow_freeman.json) | — | [Reshaped](bhoptimer/z/ahop_follow_freeman.json)
-[`bhop_1n5an3`](native/bhop_1n5an3.json) | [Box](z/bhop_1n5an3.json) | [Box](bhoptimer/z/bhop_1n5an3.json)
-[`bhop_2006isback`](native/bhop_2006isback.json) | [Box](z/bhop_2006isback.json) | [Box](bhoptimer/z/bhop_2006isback.json)
-[`bhop_2hrs`](native/bhop_2hrs.json) | [Box](z/bhop_2hrs.json) | [Box](bhoptimer/z/bhop_2hrs.json)
-[`bhop_98sync`](native/bhop_98sync.json) | [Box](z/bhop_98sync.json) | [Box](bhoptimer/z/bhop_98sync.json)
-[`bhop_adrino`](native/bhop_adrino.json) | [Box](z/bhop_adrino.json) | [Box](bhoptimer/z/bhop_adrino.json)
-[`bhop_adventure`](native/bhop_adventure.json) | [Reshaped](z/bhop_adventure.json) | [Reshaped](bhoptimer/z/bhop_adventure.json)
-[`bhop_alt_jestas`](native/bhop_alt_jestas.json) | [Reshaped](z/bhop_alt_jestas.json) | [Reshaped](bhoptimer/z/bhop_alt_jestas.json)
-[`bhop_alt_kuutio`](native/bhop_alt_kuutio.json) | [Box](z/bhop_alt_kuutio.json) | [Box](bhoptimer/z/bhop_alt_kuutio.json)
-[`bhop_alt_olohuone`](native/bhop_alt_olohuone.json) | [Box](z/bhop_alt_olohuone.json) | [Box](bhoptimer/z/bhop_alt_olohuone.json)
-[`bhop_alt_paskin`](native/bhop_alt_paskin.json) | [Box](z/bhop_alt_paskin.json) | [Box](bhoptimer/z/bhop_alt_paskin.json)
-[`bhop_alt_saimaa`](native/bhop_alt_saimaa.json) | [Reshaped](z/bhop_alt_saimaa.json) | [Reshaped](bhoptimer/z/bhop_alt_saimaa.json)
-[`bhop_alt_salmari`](native/bhop_alt_salmari.json) | [Box](z/bhop_alt_salmari.json) | [Box](bhoptimer/z/bhop_alt_salmari.json)
-[`bhop_alt_tammikuu`](native/bhop_alt_tammikuu.json) | [Reshaped](z/bhop_alt_tammikuu.json) | [Reshaped](bhoptimer/z/bhop_alt_tammikuu.json)
-[`bhop_alt_terassi`](native/bhop_alt_terassi.json) | [Box](z/bhop_alt_terassi.json) | [Box](bhoptimer/z/bhop_alt_terassi.json)
-[`bhop_alt_vaahtera`](native/bhop_alt_vaahtera.json) | [Box](z/bhop_alt_vaahtera.json) | [Box](bhoptimer/z/bhop_alt_vaahtera.json)
-[`bhop_alwaystranslucent`](native/bhop_alwaystranslucent.json) | [Box](z/bhop_alwaystranslucent.json) | [Box](bhoptimer/z/bhop_alwaystranslucent.json)
-[`bhop_ambience`](native/bhop_ambience.json) | [Box](z/bhop_ambience.json) | [Box](bhoptimer/z/bhop_ambience.json)
-[`bhop_autumnal`](native/bhop_autumnal.json) | [Box](z/bhop_autumnal.json) | [Box](bhoptimer/z/bhop_autumnal.json)
-[`bhop_back_and_forth`](native/bhop_back_and_forth.json) | [Reshaped](z/bhop_back_and_forth.json) | [Reshaped](bhoptimer/z/bhop_back_and_forth.json)
-[`bhop_behomeby10`](native/bhop_behomeby10.json) | [Box](z/bhop_behomeby10.json) | [Box](bhoptimer/z/bhop_behomeby10.json)
-[`bhop_blossom`](native/bhop_blossom.json) | [Box](z/bhop_blossom.json) | [Box](bhoptimer/z/bhop_blossom.json)
-[`bhop_bobop`](native/bhop_bobop.json) | [Reshaped](z/bhop_bobop.json) | [Reshaped](bhoptimer/z/bhop_bobop.json)
-[`bhop_bri_ish`](native/bhop_bri_ish.json) | [Box](z/bhop_bri_ish.json) | [Box](bhoptimer/z/bhop_bri_ish.json)
-[`bhop_bunnyrace`](native/bhop_bunnyrace.json) | [Box](z/bhop_bunnyrace.json) | [Box](bhoptimer/z/bhop_bunnyrace.json)
-[`bhop_canals`](native/bhop_canals.json) | [Box](z/bhop_canals.json) | [Box](bhoptimer/z/bhop_canals.json)
-[`bhop_chaser`](native/bhop_chaser.json) | [Box](z/bhop_chaser.json) | [Box](bhoptimer/z/bhop_chaser.json)
-[`bhop_cks_concrete_strafe`](native/bhop_cks_concrete_strafe.json) | [Box](z/bhop_cks_concrete_strafe.json) | [Box](bhoptimer/z/bhop_cks_concrete_strafe.json)
-[`bhop_cks_dev2`](native/bhop_cks_dev2.json) | [Reshaped](z/bhop_cks_dev2.json) | [Reshaped](bhoptimer/z/bhop_cks_dev2.json)
-[`bhop_cks_easy`](native/bhop_cks_easy.json) | [Box](z/bhop_cks_easy.json) | [Box](bhoptimer/z/bhop_cks_easy.json)
-[`bhop_cks_easy3`](native/bhop_cks_easy3.json) | [Box](z/bhop_cks_easy3.json) | [Box](bhoptimer/z/bhop_cks_easy3.json)
-[`bhop_cks_easy4`](native/bhop_cks_easy4.json) | [Reshaped](z/bhop_cks_easy4.json) | [Box](bhoptimer/z/bhop_cks_easy4.json)
-[`bhop_cks_maze`](native/bhop_cks_maze.json) | [Box](z/bhop_cks_maze.json) | [Box](bhoptimer/z/bhop_cks_maze.json)
-[`bhop_cks_summer`](native/bhop_cks_summer.json) | [Box](z/bhop_cks_summer.json) | [Box](bhoptimer/z/bhop_cks_summer.json)
-[`bhop_cks_winter`](native/bhop_cks_winter.json) | [Box](z/bhop_cks_winter.json) | [Box](bhoptimer/z/bhop_cks_winter.json)
-[`bhop_cobblestone`](native/bhop_cobblestone.json) | [Reshaped](z/bhop_cobblestone.json) | [Reshaped](bhoptimer/z/bhop_cobblestone.json)
-[`bhop_concrete_strafe2`](native/bhop_concrete_strafe2.json) | [Box](z/bhop_concrete_strafe2.json) | [Box](bhoptimer/z/bhop_concrete_strafe2.json)
-[`bhop_cooksassistant`](native/bhop_cooksassistant.json) | [Reshaped](z/bhop_cooksassistant.json) | [Reshaped](bhoptimer/z/bhop_cooksassistant.json)
-[`bhop_cotton_candy`](native/bhop_cotton_candy.json) | [Box](z/bhop_cotton_candy.json) | [Box](bhoptimer/z/bhop_cotton_candy.json)
-[`bhop_cubefield`](native/bhop_cubefield.json) | [Box](z/bhop_cubefield.json) | [Box](bhoptimer/z/bhop_cubefield.json)
-[`bhop_dom`](native/bhop_dom.json) | [Box](z/bhop_dom.json) | [Box](bhoptimer/z/bhop_dom.json)
-[`bhop_duality`](native/bhop_duality.json) | [Reshaped](z/bhop_duality.json) | [Reshaped](bhoptimer/z/bhop_duality.json)
-[`bhop_eazy`](native/bhop_eazy.json) | [Box](z/bhop_eazy.json) | [Box](bhoptimer/z/bhop_eazy.json)
-[`bhop_egyptian_pickle`](native/bhop_egyptian_pickle.json) | [Box](z/bhop_egyptian_pickle.json) | [Box](bhoptimer/z/bhop_egyptian_pickle.json)
-[`bhop_emevaelx3`](native/bhop_emevaelx3.json) | [Box](z/bhop_emevaelx3.json) | [Box](bhoptimer/z/bhop_emevaelx3.json)
-[`bhop_ephemeral_speedrun`](native/bhop_ephemeral_speedrun.json) | [Box](z/bhop_ephemeral_speedrun.json) | [Box](bhoptimer/z/bhop_ephemeral_speedrun.json)
-[`bhop_everfast`](native/bhop_everfast.json) | — | [Box](bhoptimer/z/bhop_everfast.json)
+[`ahop_follow_freeman`](native/ahop_follow_freeman.json) | — | Reshaped
+[`bhop_1n5an3`](native/bhop_1n5an3.json) | Box | Box
+[`bhop_2006isback`](native/bhop_2006isback.json) | Box | Box
+[`bhop_2hrs`](native/bhop_2hrs.json) | Box | Box
+[`bhop_98sync`](native/bhop_98sync.json) | Box | Box
+[`bhop_adrino`](native/bhop_adrino.json) | Box | Box
+[`bhop_adventure`](native/bhop_adventure.json) | Reshaped | Reshaped
+[`bhop_alt_jestas`](native/bhop_alt_jestas.json) | Reshaped | Reshaped
+[`bhop_alt_kuutio`](native/bhop_alt_kuutio.json) | Box | Box
+[`bhop_alt_olohuone`](native/bhop_alt_olohuone.json) | Box | Box
+[`bhop_alt_paskin`](native/bhop_alt_paskin.json) | Box | Box
+[`bhop_alt_saimaa`](native/bhop_alt_saimaa.json) | Reshaped | Reshaped
+[`bhop_alt_salmari`](native/bhop_alt_salmari.json) | Box | Box
+[`bhop_alt_tammikuu`](native/bhop_alt_tammikuu.json) | Reshaped | Reshaped
+[`bhop_alt_terassi`](native/bhop_alt_terassi.json) | Box | Box
+[`bhop_alt_vaahtera`](native/bhop_alt_vaahtera.json) | Box | Box
+[`bhop_alwaystranslucent`](native/bhop_alwaystranslucent.json) | Box | Box
+[`bhop_ambience`](native/bhop_ambience.json) | Box | Box
+[`bhop_autumnal`](native/bhop_autumnal.json) | Box | Box
+[`bhop_back_and_forth`](native/bhop_back_and_forth.json) | Reshaped | Reshaped
+[`bhop_behomeby10`](native/bhop_behomeby10.json) | Box | Box
+[`bhop_blossom`](native/bhop_blossom.json) | Box | Box
+[`bhop_bobop`](native/bhop_bobop.json) | Reshaped | Reshaped
+[`bhop_bri_ish`](native/bhop_bri_ish.json) | Box | Box
+[`bhop_bunnyrace`](native/bhop_bunnyrace.json) | Box | Box
+[`bhop_canals`](native/bhop_canals.json) | Box | Box
+[`bhop_chaser`](native/bhop_chaser.json) | Box | Box
+[`bhop_cks_concrete_strafe`](native/bhop_cks_concrete_strafe.json) | Box | Box
+[`bhop_cks_dev2`](native/bhop_cks_dev2.json) | Reshaped | Reshaped
+[`bhop_cks_easy`](native/bhop_cks_easy.json) | Box | Box
+[`bhop_cks_easy3`](native/bhop_cks_easy3.json) | Box | Box
+[`bhop_cks_easy4`](native/bhop_cks_easy4.json) | Reshaped | Box
+[`bhop_cks_maze`](native/bhop_cks_maze.json) | Box | Box
+[`bhop_cks_summer`](native/bhop_cks_summer.json) | Box | Box
+[`bhop_cks_winter`](native/bhop_cks_winter.json) | Box | Box
+[`bhop_cobblestone`](native/bhop_cobblestone.json) | Reshaped | Reshaped
+[`bhop_concrete_strafe2`](native/bhop_concrete_strafe2.json) | Box | Box
+[`bhop_cooksassistant`](native/bhop_cooksassistant.json) | Reshaped | Reshaped
+[`bhop_cotton_candy`](native/bhop_cotton_candy.json) | Box | Box
+[`bhop_cubefield`](native/bhop_cubefield.json) | Box | Box
+[`bhop_dom`](native/bhop_dom.json) | Box | Box
+[`bhop_duality`](native/bhop_duality.json) | Reshaped | Reshaped
+[`bhop_eazy`](native/bhop_eazy.json) | Box | Box
+[`bhop_egyptian_pickle`](native/bhop_egyptian_pickle.json) | Box | Box
+[`bhop_emevaelx3`](native/bhop_emevaelx3.json) | Box | Box
+[`bhop_ephemeral_speedrun`](native/bhop_ephemeral_speedrun.json) | Box | Box
+[`bhop_everfast`](native/bhop_everfast.json) | — | Box
 [`bhop_frankerz_999xl_extreme`](native/bhop_frankerz_999xl_extreme.json) | — | —
-[`bhop_fuckdream`](native/bhop_fuckdream.json) | [Box](z/bhop_fuckdream.json) | [Box](bhoptimer/z/bhop_fuckdream.json)
-[`bhop_g3`](native/bhop_g3.json) | [Box](z/bhop_g3.json) | [Box](bhoptimer/z/bhop_g3.json)
-[`bhop_go_boom`](native/bhop_go_boom.json) | [Reshaped](z/bhop_go_boom.json) | [Reshaped](bhoptimer/z/bhop_go_boom.json)
-[`bhop_goldsrc2`](native/bhop_goldsrc2.json) | [Box](z/bhop_goldsrc2.json) | [Box](bhoptimer/z/bhop_goldsrc2.json)
-[`bhop_grigio`](native/bhop_grigio.json) | [Reshaped](z/bhop_grigio.json) | [Reshaped](bhoptimer/z/bhop_grigio.json)
-[`bhop_hexag0n_cool`](native/bhop_hexag0n_cool.json) | [Reshaped](z/bhop_hexag0n_cool.json) | [Reshaped](bhoptimer/z/bhop_hexag0n_cool.json)
-[`bhop_horseshit_1`](native/bhop_horseshit_1.json) | [Box](z/bhop_horseshit_1.json) | [Box](bhoptimer/z/bhop_horseshit_1.json)
-[`bhop_icetrap`](native/bhop_icetrap.json) | [Reshaped](z/bhop_icetrap.json) | [Reshaped](bhoptimer/z/bhop_icetrap.json)
-[`bhop_intimate`](native/bhop_intimate.json) | [Reshaped](z/bhop_intimate.json) | [Reshaped](bhoptimer/z/bhop_intimate.json)
-[`bhop_japan`](native/bhop_japan.json) | [Reshaped](z/bhop_japan.json) | [Reshaped](bhoptimer/z/bhop_japan.json)
-[`bhop_kiitovittu`](native/bhop_kiitovittu.json) | [Reshaped](z/bhop_kiitovittu.json) | [Reshaped](bhoptimer/z/bhop_kiitovittu.json)
-[`bhop_kitum`](native/bhop_kitum.json) | [Box](z/bhop_kitum.json) | [Box](bhoptimer/z/bhop_kitum.json)
-[`bhop_kiwi`](native/bhop_kiwi.json) | [Box](z/bhop_kiwi.json) | [Box](bhoptimer/z/bhop_kiwi.json)
-[`bhop_kore`](native/bhop_kore.json) | [Reshaped](z/bhop_kore.json) | [Reshaped](bhoptimer/z/bhop_kore.json)
-[`bhop_landmark`](native/bhop_landmark.json) | [Box](z/bhop_landmark.json) | [Box](bhoptimer/z/bhop_landmark.json)
-[`bhop_metric`](native/bhop_metric.json) | [Reshaped](z/bhop_metric.json) | [Reshaped](bhoptimer/z/bhop_metric.json)
-[`bhop_nevertranslucent`](native/bhop_nevertranslucent.json) | [Box](z/bhop_nevertranslucent.json) | [Box](bhoptimer/z/bhop_nevertranslucent.json)
-[`bhop_noninscripsit`](native/bhop_noninscripsit.json) | [Reshaped](z/bhop_noninscripsit.json) | [Reshaped](bhoptimer/z/bhop_noninscripsit.json)
-[`bhop_nukkumaanmenoaika`](native/bhop_nukkumaanmenoaika.json) | [Box](z/bhop_nukkumaanmenoaika.json) | [Box](bhoptimer/z/bhop_nukkumaanmenoaika.json)
-[`bhop_nxt5_teal_strafes`](native/bhop_nxt5_teal_strafes.json) | [Box](z/bhop_nxt5_teal_strafes.json) | [Box](bhoptimer/z/bhop_nxt5_teal_strafes.json)
-[`bhop_omnitopia`](native/bhop_omnitopia.json) | [Reshaped](z/bhop_omnitopia.json) | [Reshaped](bhoptimer/z/bhop_omnitopia.json)
-[`bhop_orgrimmar`](native/bhop_orgrimmar.json) | [Box](z/bhop_orgrimmar.json) | [Box](bhoptimer/z/bhop_orgrimmar.json)
-[`bhop_overline`](native/bhop_overline.json) | [Box](z/bhop_overline.json) | [Box](bhoptimer/z/bhop_overline.json)
-[`bhop_quiet`](native/bhop_quiet.json) | [Box](z/bhop_quiet.json) | [Box](bhoptimer/z/bhop_quiet.json)
-[`bhop_sense8`](native/bhop_sense8.json) | [Box](z/bhop_sense8.json) | [Box](bhoptimer/z/bhop_sense8.json)
-[`bhop_serv`](native/bhop_serv.json) | [Box](z/bhop_serv.json) | [Box](bhoptimer/z/bhop_serv.json)
-[`bhop_somp_island`](native/bhop_somp_island.json) | [Reshaped](z/bhop_somp_island.json) | [Reshaped](bhoptimer/z/bhop_somp_island.json)
-[`bhop_somp_mountain`](native/bhop_somp_mountain.json) | [Box](z/bhop_somp_mountain.json) | [Box](bhoptimer/z/bhop_somp_mountain.json)
-[`bhop_somp_strife`](native/bhop_somp_strife.json) | [Box](z/bhop_somp_strife.json) | [Box](bhoptimer/z/bhop_somp_strife.json)
-[`bhop_spaceship`](native/bhop_spaceship.json) | [Reshaped](z/bhop_spaceship.json) | [Reshaped](bhoptimer/z/bhop_spaceship.json)
-[`bhop_speedrun_sewer`](native/bhop_speedrun_sewer.json) | [Box](z/bhop_speedrun_sewer.json) | [Box](bhoptimer/z/bhop_speedrun_sewer.json)
-[`bhop_sr_sc_nutri`](native/bhop_sr_sc_nutri.json) | [Box](z/bhop_sr_sc_nutri.json) | [Box](bhoptimer/z/bhop_sr_sc_nutri.json)
-[`bhop_stref_amazon`](native/bhop_stref_amazon.json) | [Box](z/bhop_stref_amazon.json) | [Box](bhoptimer/z/bhop_stref_amazon.json)
-[`bhop_stref_cairo`](native/bhop_stref_cairo.json) | [Reshaped](z/bhop_stref_cairo.json) | [Reshaped](bhoptimer/z/bhop_stref_cairo.json)
-[`bhop_stref_shanghai`](native/bhop_stref_shanghai.json) | [Box](z/bhop_stref_shanghai.json) | [Box](bhoptimer/z/bhop_stref_shanghai.json)
-[`bhop_suicide`](native/bhop_suicide.json) | [Reshaped](z/bhop_suicide.json) | [Reshaped](bhoptimer/z/bhop_suicide.json)
-[`bhop_torrens_igneus`](native/bhop_torrens_igneus.json) | [Box](z/bhop_torrens_igneus.json) | [Box](bhoptimer/z/bhop_torrens_igneus.json)
-[`bhop_tran`](native/bhop_tran.json) | [Box](z/bhop_tran.json) | [Box](bhoptimer/z/bhop_tran.json)
-[`bhop_tranquil_garden2`](native/bhop_tranquil_garden2.json) | [Box](z/bhop_tranquil_garden2.json) | [Box](bhoptimer/z/bhop_tranquil_garden2.json)
-[`bhop_vardelos`](native/bhop_vardelos.json) | [Box](z/bhop_vardelos.json) | [Box](bhoptimer/z/bhop_vardelos.json)
-[`bhop_wooden_temple`](native/bhop_wooden_temple.json) | [Reshaped](z/bhop_wooden_temple.json) | [Reshaped](bhoptimer/z/bhop_wooden_temple.json)
-[`bhop_woodenxd`](native/bhop_woodenxd.json) | [Reshaped](z/bhop_woodenxd.json) | [Reshaped](bhoptimer/z/bhop_woodenxd.json)
-[`bhop_xof`](native/bhop_xof.json) | [Box](z/bhop_xof.json) | [Box](bhoptimer/z/bhop_xof.json)
-[`bhop_zegypt`](native/bhop_zegypt.json) | [Box](z/bhop_zegypt.json) | [Box](bhoptimer/z/bhop_zegypt.json)
-[`bhop_zentic`](native/bhop_zentic.json) | [Box](z/bhop_zentic.json) | [Box](bhoptimer/z/bhop_zentic.json)
-[`bhop_zunron`](native/bhop_zunron.json) | [Box](z/bhop_zunron.json) | [Box](bhoptimer/z/bhop_zunron.json)
-[`bhop_zygos`](native/bhop_zygos.json) | [Reshaped](z/bhop_zygos.json) | [Reshaped](bhoptimer/z/bhop_zygos.json)
-[`bhop_zypie`](native/bhop_zypie.json) | [Box](z/bhop_zypie.json) | [Box](bhoptimer/z/bhop_zypie.json)
+[`bhop_fuckdream`](native/bhop_fuckdream.json) | Box | Box
+[`bhop_g3`](native/bhop_g3.json) | Box | Box
+[`bhop_go_boom`](native/bhop_go_boom.json) | Reshaped | Reshaped
+[`bhop_goldsrc2`](native/bhop_goldsrc2.json) | Box | Box
+[`bhop_grigio`](native/bhop_grigio.json) | Reshaped | Reshaped
+[`bhop_hexag0n_cool`](native/bhop_hexag0n_cool.json) | Reshaped | Reshaped
+[`bhop_horseshit_1`](native/bhop_horseshit_1.json) | Box | Box
+[`bhop_icetrap`](native/bhop_icetrap.json) | Reshaped | Reshaped
+[`bhop_intimate`](native/bhop_intimate.json) | Reshaped | Reshaped
+[`bhop_japan`](native/bhop_japan.json) | Reshaped | Reshaped
+[`bhop_kiitovittu`](native/bhop_kiitovittu.json) | Reshaped | Reshaped
+[`bhop_kitum`](native/bhop_kitum.json) | Box | Box
+[`bhop_kiwi`](native/bhop_kiwi.json) | Box | Box
+[`bhop_kore`](native/bhop_kore.json) | Reshaped | Reshaped
+[`bhop_landmark`](native/bhop_landmark.json) | Box | Box
+[`bhop_metric`](native/bhop_metric.json) | Reshaped | Reshaped
+[`bhop_nevertranslucent`](native/bhop_nevertranslucent.json) | Box | Box
+[`bhop_noninscripsit`](native/bhop_noninscripsit.json) | Reshaped | Reshaped
+[`bhop_nukkumaanmenoaika`](native/bhop_nukkumaanmenoaika.json) | Box | Box
+[`bhop_nxt5_teal_strafes`](native/bhop_nxt5_teal_strafes.json) | Box | Box
+[`bhop_omnitopia`](native/bhop_omnitopia.json) | Reshaped | Reshaped
+[`bhop_orgrimmar`](native/bhop_orgrimmar.json) | Box | Box
+[`bhop_overline`](native/bhop_overline.json) | Box | Box
+[`bhop_quiet`](native/bhop_quiet.json) | Box | Box
+[`bhop_sense8`](native/bhop_sense8.json) | Box | Box
+[`bhop_serv`](native/bhop_serv.json) | Box | Box
+[`bhop_somp_island`](native/bhop_somp_island.json) | Reshaped | Reshaped
+[`bhop_somp_mountain`](native/bhop_somp_mountain.json) | Box | Box
+[`bhop_somp_strife`](native/bhop_somp_strife.json) | Box | Box
+[`bhop_spaceship`](native/bhop_spaceship.json) | Reshaped | Reshaped
+[`bhop_speedrun_sewer`](native/bhop_speedrun_sewer.json) | Box | Box
+[`bhop_sr_sc_nutri`](native/bhop_sr_sc_nutri.json) | Box | Box
+[`bhop_stref_amazon`](native/bhop_stref_amazon.json) | Box | Box
+[`bhop_stref_cairo`](native/bhop_stref_cairo.json) | Reshaped | Reshaped
+[`bhop_stref_shanghai`](native/bhop_stref_shanghai.json) | Box | Box
+[`bhop_suicide`](native/bhop_suicide.json) | Reshaped | Reshaped
+[`bhop_torrens_igneus`](native/bhop_torrens_igneus.json) | Box | Box
+[`bhop_tran`](native/bhop_tran.json) | Box | Box
+[`bhop_tranquil_garden2`](native/bhop_tranquil_garden2.json) | Box | Box
+[`bhop_vardelos`](native/bhop_vardelos.json) | Box | Box
+[`bhop_wooden_temple`](native/bhop_wooden_temple.json) | Reshaped | Reshaped
+[`bhop_woodenxd`](native/bhop_woodenxd.json) | Reshaped | Reshaped
+[`bhop_xof`](native/bhop_xof.json) | Box | Box
+[`bhop_zegypt`](native/bhop_zegypt.json) | Box | Box
+[`bhop_zentic`](native/bhop_zentic.json) | Box | Box
+[`bhop_zunron`](native/bhop_zunron.json) | Box | Box
+[`bhop_zygos`](native/bhop_zygos.json) | Reshaped | Reshaped
+[`bhop_zypie`](native/bhop_zypie.json) | Box | Box
 
 #### Bhop · Tier 2 (112)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`bhop_abarcy_bhwc`](native/bhop_abarcy_bhwc.json) | [Reshaped](z/bhop_abarcy_bhwc.json) | [Reshaped](bhoptimer/z/bhop_abarcy_bhwc.json)
-[`bhop_abstract_winter`](native/bhop_abstract_winter.json) | [Box](z/bhop_abstract_winter.json) | [Box](bhoptimer/z/bhop_abstract_winter.json)
-[`bhop_accelerate`](native/bhop_accelerate.json) | [Box](z/bhop_accelerate.json) | [Box](bhoptimer/z/bhop_accelerate.json)
-[`bhop_addict`](native/bhop_addict.json) | — | [Reshaped](bhoptimer/z/bhop_addict.json)
-[`bhop_affliction`](native/bhop_affliction.json) | [Box](z/bhop_affliction.json) | [Box](bhoptimer/z/bhop_affliction.json)
-[`bhop_ahi`](native/bhop_ahi.json) | — | [Reshaped](bhoptimer/z/bhop_ahi.json)
-[`bhop_aks`](native/bhop_aks.json) | [Box](z/bhop_aks.json) | [Box](bhoptimer/z/bhop_aks.json)
-[`bhop_alien_ruins`](native/bhop_alien_ruins.json) | [Box](z/bhop_alien_ruins.json) | [Box](bhoptimer/z/bhop_alien_ruins.json)
-[`bhop_alt_joutsen`](native/bhop_alt_joutsen.json) | [Box](z/bhop_alt_joutsen.json) | [Box](bhoptimer/z/bhop_alt_joutsen.json)
-[`bhop_alt_kirves`](native/bhop_alt_kirves.json) | [Box](z/bhop_alt_kirves.json) | [Box](bhoptimer/z/bhop_alt_kirves.json)
-[`bhop_alt_univaje`](native/bhop_alt_univaje.json) | [Box](z/bhop_alt_univaje.json) | [Box](bhoptimer/z/bhop_alt_univaje.json)
-[`bhop_ametisti`](native/bhop_ametisti.json) | [Box](z/bhop_ametisti.json) | [Box](bhoptimer/z/bhop_ametisti.json)
-[`bhop_appaisaniceman`](native/bhop_appaisaniceman.json) | [Box](z/bhop_appaisaniceman.json) | [Box](bhoptimer/z/bhop_appaisaniceman.json)
-[`bhop_appaisaniceman2`](native/bhop_appaisaniceman2.json) | [Box](z/bhop_appaisaniceman2.json) | [Box](bhoptimer/z/bhop_appaisaniceman2.json)
-[`bhop_appaisaniceman3`](native/bhop_appaisaniceman3.json) | [Box](z/bhop_appaisaniceman3.json) | [Box](bhoptimer/z/bhop_appaisaniceman3.json)
-[`bhop_asko`](native/bhop_asko.json) | [Reshaped](z/bhop_asko.json) | [Reshaped](bhoptimer/z/bhop_asko.json)
-[`bhop_behomeby11`](native/bhop_behomeby11.json) | [Box](z/bhop_behomeby11.json) | [Box](bhoptimer/z/bhop_behomeby11.json)
-[`bhop_believe`](native/bhop_believe.json) | [Box](z/bhop_believe.json) | [Box](bhoptimer/z/bhop_believe.json)
-[`bhop_blackglow`](native/bhop_blackglow.json) | [Reshaped](z/bhop_blackglow.json) | [Reshaped](bhoptimer/z/bhop_blackglow.json)
-[`bhop_blackrockshooter`](native/bhop_blackrockshooter.json) | [Reshaped](z/bhop_blackrockshooter.json) | [Reshaped](bhoptimer/z/bhop_blackrockshooter.json)
-[`bhop_blue_shade`](native/bhop_blue_shade.json) | [Box](z/bhop_blue_shade.json) | [Box](bhoptimer/z/bhop_blue_shade.json)
-[`bhop_bluebox`](native/bhop_bluebox.json) | [Box](z/bhop_bluebox.json) | [Box](bhoptimer/z/bhop_bluebox.json)
-[`bhop_blueglow`](native/bhop_blueglow.json) | [Reshaped](z/bhop_blueglow.json) | [Reshaped](bhoptimer/z/bhop_blueglow.json)
-[`bhop_bubblegum`](native/bhop_bubblegum.json) | [Box](z/bhop_bubblegum.json) | [Box](bhoptimer/z/bhop_bubblegum.json)
-[`bhop_cheesemania`](native/bhop_cheesemania.json) | [Box](z/bhop_cheesemania.json) | [Box](bhoptimer/z/bhop_cheesemania.json)
-[`bhop_cherry`](native/bhop_cherry.json) | [Box](z/bhop_cherry.json) | [Box](bhoptimer/z/bhop_cherry.json)
-[`bhop_cks_dev`](native/bhop_cks_dev.json) | [Box](z/bhop_cks_dev.json) | [Box](bhoptimer/z/bhop_cks_dev.json)
-[`bhop_cks_dev3`](native/bhop_cks_dev3.json) | [Box](z/bhop_cks_dev3.json) | [Box](bhoptimer/z/bhop_cks_dev3.json)
-[`bhop_cks_graa`](native/bhop_cks_graa.json) | [Box](z/bhop_cks_graa.json) | [Box](bhoptimer/z/bhop_cks_graa.json)
-[`bhop_cks_skruf`](native/bhop_cks_skruf.json) | [Box](z/bhop_cks_skruf.json) | [Box](bhoptimer/z/bhop_cks_skruf.json)
-[`bhop_cloudburst`](native/bhop_cloudburst.json) | [Reshaped](z/bhop_cloudburst.json) | [Reshaped](bhoptimer/z/bhop_cloudburst.json)
-[`bhop_clrs`](native/bhop_clrs.json) | [Box](z/bhop_clrs.json) | [Box](bhoptimer/z/bhop_clrs.json)
-[`bhop_colorshit`](native/bhop_colorshit.json) | [Reshaped](z/bhop_colorshit.json) | [Reshaped](bhoptimer/z/bhop_colorshit.json)
-[`bhop_crash_egypt`](native/bhop_crash_egypt.json) | [Box](z/bhop_crash_egypt.json) | [Box](bhoptimer/z/bhop_crash_egypt.json)
-[`bhop_cyon`](native/bhop_cyon.json) | [Box](z/bhop_cyon.json) | [Box](bhoptimer/z/bhop_cyon.json)
-[`bhop_danmark`](native/bhop_danmark.json) | [Reshaped](z/bhop_danmark.json) | [Reshaped](bhoptimer/z/bhop_danmark.json)
-[`bhop_desolation2`](native/bhop_desolation2.json) | [Box](z/bhop_desolation2.json) | [Box](bhoptimer/z/bhop_desolation2.json)
-[`bhop_dimensional`](native/bhop_dimensional.json) | [Reshaped](z/bhop_dimensional.json) | [Reshaped](bhoptimer/z/bhop_dimensional.json)
-[`bhop_easy_questionmark`](native/bhop_easy_questionmark.json) | [Box](z/bhop_easy_questionmark.json) | [Box](bhoptimer/z/bhop_easy_questionmark.json)
-[`bhop_egyptian_balls`](native/bhop_egyptian_balls.json) | [Box](z/bhop_egyptian_balls.json) | [Box](bhoptimer/z/bhop_egyptian_balls.json)
-[`bhop_egyptian_ruins`](native/bhop_egyptian_ruins.json) | [Box](z/bhop_egyptian_ruins.json) | [Box](bhoptimer/z/bhop_egyptian_ruins.json)
-[`bhop_enoe_hard`](native/bhop_enoe_hard.json) | [Box](z/bhop_enoe_hard.json) | [Box](bhoptimer/z/bhop_enoe_hard.json)
-[`bhop_eternity`](native/bhop_eternity.json) | [Reshaped](z/bhop_eternity.json) | [Reshaped](bhoptimer/z/bhop_eternity.json)
-[`bhop_flatzone`](native/bhop_flatzone.json) | [Box](z/bhop_flatzone.json) | [Box](bhoptimer/z/bhop_flatzone.json)
-[`bhop_forevertranslucent`](native/bhop_forevertranslucent.json) | [Box](z/bhop_forevertranslucent.json) | [Box](bhoptimer/z/bhop_forevertranslucent.json)
-[`bhop_glacial`](native/bhop_glacial.json) | [Box](z/bhop_glacial.json) | [Box](bhoptimer/z/bhop_glacial.json)
-[`bhop_greenbox`](native/bhop_greenbox.json) | — | [Reshaped](bhoptimer/z/bhop_greenbox.json)
-[`bhop_greenglow`](native/bhop_greenglow.json) | [Box](z/bhop_greenglow.json) | [Box](bhoptimer/z/bhop_greenglow.json)
-[`bhop_greybox`](native/bhop_greybox.json) | [Box](z/bhop_greybox.json) | [Box](bhoptimer/z/bhop_greybox.json)
-[`bhop_grid2`](native/bhop_grid2.json) | [Box](z/bhop_grid2.json) | [Box](bhoptimer/z/bhop_grid2.json)
-[`bhop_hextra`](native/bhop_hextra.json) | [Box](z/bhop_hextra.json) | [Box](bhoptimer/z/bhop_hextra.json)
-[`bhop_hima`](native/bhop_hima.json) | [Reshaped](z/bhop_hima.json) | [Reshaped](bhoptimer/z/bhop_hima.json)
-[`bhop_icebase`](native/bhop_icebase.json) | [Reshaped](z/bhop_icebase.json) | [Reshaped](bhoptimer/z/bhop_icebase.json)
-[`bhop_iconic`](native/bhop_iconic.json) | [Reshaped](z/bhop_iconic.json) | [Box](bhoptimer/z/bhop_iconic.json)
-[`bhop_icosa`](native/bhop_icosa.json) | [Box](z/bhop_icosa.json) | [Box](bhoptimer/z/bhop_icosa.json)
-[`bhop_idfk`](native/bhop_idfk.json) | [Box](z/bhop_idfk.json) | [Box](bhoptimer/z/bhop_idfk.json)
-[`bhop_ihanvitunpaskamappi`](native/bhop_ihanvitunpaskamappi.json) | [Reshaped](z/bhop_ihanvitunpaskamappi.json) | [Reshaped](bhoptimer/z/bhop_ihanvitunpaskamappi.json)
-[`bhop_indev2`](native/bhop_indev2.json) | [Box](z/bhop_indev2.json) | [Box](bhoptimer/z/bhop_indev2.json)
-[`bhop_jago`](native/bhop_jago.json) | [Box](z/bhop_jago.json) | [Box](bhoptimer/z/bhop_jago.json)
-[`bhop_kalimba`](native/bhop_kalimba.json) | [Box](z/bhop_kalimba.json) | [Box](bhoptimer/z/bhop_kalimba.json)
-[`bhop_kotodama`](native/bhop_kotodama.json) | [Box](z/bhop_kotodama.json) | [Box](bhoptimer/z/bhop_kotodama.json)
-[`bhop_kvo`](native/bhop_kvo.json) | [Box](z/bhop_kvo.json) | [Box](bhoptimer/z/bhop_kvo.json)
-[`bhop_kz_concrete_jungle`](native/bhop_kz_concrete_jungle.json) | [Box](z/bhop_kz_concrete_jungle.json) | [Box](bhoptimer/z/bhop_kz_concrete_jungle.json)
-[`bhop_landmark2`](native/bhop_landmark2.json) | [Reshaped](z/bhop_landmark2.json) | [Reshaped](bhoptimer/z/bhop_landmark2.json)
-[`bhop_legoflix`](native/bhop_legoflix.json) | [Reshaped](z/bhop_legoflix.json) | [Reshaped](bhoptimer/z/bhop_legoflix.json)
-[`bhop_lumin`](native/bhop_lumin.json) | [Box](z/bhop_lumin.json) | [Box](bhoptimer/z/bhop_lumin.json)
-[`bhop_lunti`](native/bhop_lunti.json) | [Box](z/bhop_lunti.json) | [Box](bhoptimer/z/bhop_lunti.json)
-[`bhop_metra`](native/bhop_metra.json) | [Reshaped](z/bhop_metra.json) | [Box](bhoptimer/z/bhop_metra.json)
-[`bhop_monotonous`](native/bhop_monotonous.json) | [Reshaped](z/bhop_monotonous.json) | [Reshaped](bhoptimer/z/bhop_monotonous.json)
-[`bhop_monumentalism`](native/bhop_monumentalism.json) | [Box](z/bhop_monumentalism.json) | [Box](bhoptimer/z/bhop_monumentalism.json)
-[`bhop_muchfast`](native/bhop_muchfast.json) | [Box](z/bhop_muchfast.json) | [Box](bhoptimer/z/bhop_muchfast.json)
-[`bhop_novus`](native/bhop_novus.json) | [Reshaped](z/bhop_novus.json) | [Box](bhoptimer/z/bhop_novus.json)
-[`bhop_nubia`](native/bhop_nubia.json) | [Box](z/bhop_nubia.json) | [Box](bhoptimer/z/bhop_nubia.json)
-[`bhop_nxt5_obscura`](native/bhop_nxt5_obscura.json) | [Box](z/bhop_nxt5_obscura.json) | [Box](bhoptimer/z/bhop_nxt5_obscura.json)
-[`bhop_obscura2`](native/bhop_obscura2.json) | [Box](z/bhop_obscura2.json) | [Box](bhoptimer/z/bhop_obscura2.json)
-[`bhop_parallel`](native/bhop_parallel.json) | [Box](z/bhop_parallel.json) | [Box](bhoptimer/z/bhop_parallel.json)
-[`bhop_peachrace`](native/bhop_peachrace.json) | [Reshaped](z/bhop_peachrace.json) | [Reshaped](bhoptimer/z/bhop_peachrace.json)
-[`bhop_perspective`](native/bhop_perspective.json) | [Reshaped](z/bhop_perspective.json) | [Reshaped](bhoptimer/z/bhop_perspective.json)
-[`bhop_pinkglow`](native/bhop_pinkglow.json) | [Box](z/bhop_pinkglow.json) | [Box](bhoptimer/z/bhop_pinkglow.json)
-[`bhop_pit`](native/bhop_pit.json) | [Reshaped](z/bhop_pit.json) | [Reshaped](bhoptimer/z/bhop_pit.json)
-[`bhop_q3`](native/bhop_q3.json) | [Box](z/bhop_q3.json) | [Box](bhoptimer/z/bhop_q3.json)
-[`bhop_quack`](native/bhop_quack.json) | [Reshaped](z/bhop_quack.json) | [Reshaped](bhoptimer/z/bhop_quack.json)
-[`bhop_recharge`](native/bhop_recharge.json) | — | [Box](bhoptimer/z/bhop_recharge.json)
-[`bhop_redbox`](native/bhop_redbox.json) | [Box](z/bhop_redbox.json) | [Box](bhoptimer/z/bhop_redbox.json)
-[`bhop_ripdream`](native/bhop_ripdream.json) | [Reshaped](z/bhop_ripdream.json) | [Reshaped](bhoptimer/z/bhop_ripdream.json)
-[`bhop_rippcpie`](native/bhop_rippcpie.json) | [Reshaped](z/bhop_rippcpie.json) | [Box](bhoptimer/z/bhop_rippcpie.json)
-[`bhop_rose`](native/bhop_rose.json) | [Box](z/bhop_rose.json) | [Box](bhoptimer/z/bhop_rose.json)
-[`bhop_ruska`](native/bhop_ruska.json) | [Reshaped](z/bhop_ruska.json) | [Reshaped](bhoptimer/z/bhop_ruska.json)
-[`bhop_sandflow`](native/bhop_sandflow.json) | [Reshaped](z/bhop_sandflow.json) | [Reshaped](bhoptimer/z/bhop_sandflow.json)
-[`bhop_sandtrap`](native/bhop_sandtrap.json) | — | [Reshaped](bhoptimer/z/bhop_sandtrap.json)
-[`bhop_sandtrap2`](native/bhop_sandtrap2.json) | — | [Box](bhoptimer/z/bhop_sandtrap2.json)
-[`bhop_sativa`](native/bhop_sativa.json) | [Box](z/bhop_sativa.json) | [Box](bhoptimer/z/bhop_sativa.json)
-[`bhop_sauvakavely`](native/bhop_sauvakavely.json) | [Reshaped](z/bhop_sauvakavely.json) | [Reshaped](bhoptimer/z/bhop_sauvakavely.json)
-[`bhop_slack`](native/bhop_slack.json) | [Box](z/bhop_slack.json) | [Box](bhoptimer/z/bhop_slack.json)
-[`bhop_space`](native/bhop_space.json) | — | [Reshaped](bhoptimer/z/bhop_space.json)
-[`bhop_strafing_in_minecraft`](native/bhop_strafing_in_minecraft.json) | [Box](z/bhop_strafing_in_minecraft.json) | [Box](bhoptimer/z/bhop_strafing_in_minecraft.json)
-[`bhop_strafing_in_sane`](native/bhop_strafing_in_sane.json) | [Reshaped](z/bhop_strafing_in_sane.json) | [Reshaped](bhoptimer/z/bhop_strafing_in_sane.json)
-[`bhop_supernova`](native/bhop_supernova.json) | [Reshaped](z/bhop_supernova.json) | [Reshaped](bhoptimer/z/bhop_supernova.json)
-[`bhop_taharqa`](native/bhop_taharqa.json) | [Box](z/bhop_taharqa.json) | [Box](bhoptimer/z/bhop_taharqa.json)
-[`bhop_tranquil_garden`](native/bhop_tranquil_garden.json) | [Box](z/bhop_tranquil_garden.json) | [Box](bhoptimer/z/bhop_tranquil_garden.json)
-[`bhop_tripportals`](native/bhop_tripportals.json) | [Reshaped](z/bhop_tripportals.json) | [Box](bhoptimer/z/bhop_tripportals.json)
-[`bhop_upupandaway`](native/bhop_upupandaway.json) | [Box](z/bhop_upupandaway.json) | [Box](bhoptimer/z/bhop_upupandaway.json)
-[`bhop_verbena`](native/bhop_verbena.json) | — | [Box](bhoptimer/z/bhop_verbena.json)
-[`bhop_voxel`](native/bhop_voxel.json) | [Reshaped](z/bhop_voxel.json) | [Reshaped](bhoptimer/z/bhop_voxel.json)
-[`bhop_vulcan`](native/bhop_vulcan.json) | [Box](z/bhop_vulcan.json) | [Box](bhoptimer/z/bhop_vulcan.json)
-[`bhop_waterworks`](native/bhop_waterworks.json) | [Box](z/bhop_waterworks.json) | [Box](bhoptimer/z/bhop_waterworks.json)
-[`bhop_whitebox`](native/bhop_whitebox.json) | [Reshaped](z/bhop_whitebox.json) | [Reshaped](bhoptimer/z/bhop_whitebox.json)
-[`bhop_whiteglow`](native/bhop_whiteglow.json) | [Reshaped](z/bhop_whiteglow.json) | [Reshaped](bhoptimer/z/bhop_whiteglow.json)
-[`bhop_x`](native/bhop_x.json) | [Box](z/bhop_x.json) | [Box](bhoptimer/z/bhop_x.json)
-[`bhop_y`](native/bhop_y.json) | [Reshaped](z/bhop_y.json) | [Reshaped](bhoptimer/z/bhop_y.json)
-[`bhop_z`](native/bhop_z.json) | [Reshaped](z/bhop_z.json) | [Reshaped](bhoptimer/z/bhop_z.json)
-[`bhop_zyper`](native/bhop_zyper.json) | [Box](z/bhop_zyper.json) | [Box](bhoptimer/z/bhop_zyper.json)
+[`bhop_abarcy_bhwc`](native/bhop_abarcy_bhwc.json) | Reshaped | Reshaped
+[`bhop_abstract_winter`](native/bhop_abstract_winter.json) | Box | Box
+[`bhop_accelerate`](native/bhop_accelerate.json) | Box | Box
+[`bhop_addict`](native/bhop_addict.json) | — | Reshaped
+[`bhop_affliction`](native/bhop_affliction.json) | Box | Box
+[`bhop_ahi`](native/bhop_ahi.json) | — | Reshaped
+[`bhop_aks`](native/bhop_aks.json) | Box | Box
+[`bhop_alien_ruins`](native/bhop_alien_ruins.json) | Box | Box
+[`bhop_alt_joutsen`](native/bhop_alt_joutsen.json) | Box | Box
+[`bhop_alt_kirves`](native/bhop_alt_kirves.json) | Box | Box
+[`bhop_alt_univaje`](native/bhop_alt_univaje.json) | Box | Box
+[`bhop_ametisti`](native/bhop_ametisti.json) | Box | Box
+[`bhop_appaisaniceman`](native/bhop_appaisaniceman.json) | Box | Box
+[`bhop_appaisaniceman2`](native/bhop_appaisaniceman2.json) | Box | Box
+[`bhop_appaisaniceman3`](native/bhop_appaisaniceman3.json) | Box | Box
+[`bhop_asko`](native/bhop_asko.json) | Reshaped | Reshaped
+[`bhop_behomeby11`](native/bhop_behomeby11.json) | Box | Box
+[`bhop_believe`](native/bhop_believe.json) | Box | Box
+[`bhop_blackglow`](native/bhop_blackglow.json) | Reshaped | Reshaped
+[`bhop_blackrockshooter`](native/bhop_blackrockshooter.json) | Reshaped | Reshaped
+[`bhop_blue_shade`](native/bhop_blue_shade.json) | Box | Box
+[`bhop_bluebox`](native/bhop_bluebox.json) | Box | Box
+[`bhop_blueglow`](native/bhop_blueglow.json) | Reshaped | Reshaped
+[`bhop_bubblegum`](native/bhop_bubblegum.json) | Box | Box
+[`bhop_cheesemania`](native/bhop_cheesemania.json) | Box | Box
+[`bhop_cherry`](native/bhop_cherry.json) | Box | Box
+[`bhop_cks_dev`](native/bhop_cks_dev.json) | Box | Box
+[`bhop_cks_dev3`](native/bhop_cks_dev3.json) | Box | Box
+[`bhop_cks_graa`](native/bhop_cks_graa.json) | Box | Box
+[`bhop_cks_skruf`](native/bhop_cks_skruf.json) | Box | Box
+[`bhop_cloudburst`](native/bhop_cloudburst.json) | Reshaped | Reshaped
+[`bhop_clrs`](native/bhop_clrs.json) | Box | Box
+[`bhop_colorshit`](native/bhop_colorshit.json) | Reshaped | Reshaped
+[`bhop_crash_egypt`](native/bhop_crash_egypt.json) | Box | Box
+[`bhop_cyon`](native/bhop_cyon.json) | Box | Box
+[`bhop_danmark`](native/bhop_danmark.json) | Reshaped | Reshaped
+[`bhop_desolation2`](native/bhop_desolation2.json) | Box | Box
+[`bhop_dimensional`](native/bhop_dimensional.json) | Reshaped | Reshaped
+[`bhop_easy_questionmark`](native/bhop_easy_questionmark.json) | Box | Box
+[`bhop_egyptian_balls`](native/bhop_egyptian_balls.json) | Box | Box
+[`bhop_egyptian_ruins`](native/bhop_egyptian_ruins.json) | Box | Box
+[`bhop_enoe_hard`](native/bhop_enoe_hard.json) | Box | Box
+[`bhop_eternity`](native/bhop_eternity.json) | Reshaped | Reshaped
+[`bhop_flatzone`](native/bhop_flatzone.json) | Box | Box
+[`bhop_forevertranslucent`](native/bhop_forevertranslucent.json) | Box | Box
+[`bhop_glacial`](native/bhop_glacial.json) | Box | Box
+[`bhop_greenbox`](native/bhop_greenbox.json) | — | Reshaped
+[`bhop_greenglow`](native/bhop_greenglow.json) | Box | Box
+[`bhop_greybox`](native/bhop_greybox.json) | Box | Box
+[`bhop_grid2`](native/bhop_grid2.json) | Box | Box
+[`bhop_hextra`](native/bhop_hextra.json) | Box | Box
+[`bhop_hima`](native/bhop_hima.json) | Reshaped | Reshaped
+[`bhop_icebase`](native/bhop_icebase.json) | Reshaped | Reshaped
+[`bhop_iconic`](native/bhop_iconic.json) | Reshaped | Box
+[`bhop_icosa`](native/bhop_icosa.json) | Box | Box
+[`bhop_idfk`](native/bhop_idfk.json) | Box | Box
+[`bhop_ihanvitunpaskamappi`](native/bhop_ihanvitunpaskamappi.json) | Reshaped | Reshaped
+[`bhop_indev2`](native/bhop_indev2.json) | Box | Box
+[`bhop_jago`](native/bhop_jago.json) | Box | Box
+[`bhop_kalimba`](native/bhop_kalimba.json) | Box | Box
+[`bhop_kotodama`](native/bhop_kotodama.json) | Box | Box
+[`bhop_kvo`](native/bhop_kvo.json) | Box | Box
+[`bhop_kz_concrete_jungle`](native/bhop_kz_concrete_jungle.json) | Box | Box
+[`bhop_landmark2`](native/bhop_landmark2.json) | Reshaped | Reshaped
+[`bhop_legoflix`](native/bhop_legoflix.json) | Reshaped | Reshaped
+[`bhop_lumin`](native/bhop_lumin.json) | Box | Box
+[`bhop_lunti`](native/bhop_lunti.json) | Box | Box
+[`bhop_metra`](native/bhop_metra.json) | Reshaped | Box
+[`bhop_monotonous`](native/bhop_monotonous.json) | Reshaped | Reshaped
+[`bhop_monumentalism`](native/bhop_monumentalism.json) | Box | Box
+[`bhop_muchfast`](native/bhop_muchfast.json) | Box | Box
+[`bhop_novus`](native/bhop_novus.json) | Reshaped | Box
+[`bhop_nubia`](native/bhop_nubia.json) | Box | Box
+[`bhop_nxt5_obscura`](native/bhop_nxt5_obscura.json) | Box | Box
+[`bhop_obscura2`](native/bhop_obscura2.json) | Box | Box
+[`bhop_parallel`](native/bhop_parallel.json) | Box | Box
+[`bhop_peachrace`](native/bhop_peachrace.json) | Reshaped | Reshaped
+[`bhop_perspective`](native/bhop_perspective.json) | Reshaped | Reshaped
+[`bhop_pinkglow`](native/bhop_pinkglow.json) | Box | Box
+[`bhop_pit`](native/bhop_pit.json) | Reshaped | Reshaped
+[`bhop_q3`](native/bhop_q3.json) | Box | Box
+[`bhop_quack`](native/bhop_quack.json) | Reshaped | Reshaped
+[`bhop_recharge`](native/bhop_recharge.json) | — | Box
+[`bhop_redbox`](native/bhop_redbox.json) | Box | Box
+[`bhop_ripdream`](native/bhop_ripdream.json) | Reshaped | Reshaped
+[`bhop_rippcpie`](native/bhop_rippcpie.json) | Reshaped | Box
+[`bhop_rose`](native/bhop_rose.json) | Box | Box
+[`bhop_ruska`](native/bhop_ruska.json) | Reshaped | Reshaped
+[`bhop_sandflow`](native/bhop_sandflow.json) | Reshaped | Reshaped
+[`bhop_sandtrap`](native/bhop_sandtrap.json) | — | Reshaped
+[`bhop_sandtrap2`](native/bhop_sandtrap2.json) | — | Box
+[`bhop_sativa`](native/bhop_sativa.json) | Box | Box
+[`bhop_sauvakavely`](native/bhop_sauvakavely.json) | Reshaped | Reshaped
+[`bhop_slack`](native/bhop_slack.json) | Box | Box
+[`bhop_space`](native/bhop_space.json) | — | Reshaped
+[`bhop_strafing_in_minecraft`](native/bhop_strafing_in_minecraft.json) | Box | Box
+[`bhop_strafing_in_sane`](native/bhop_strafing_in_sane.json) | Reshaped | Reshaped
+[`bhop_supernova`](native/bhop_supernova.json) | Reshaped | Reshaped
+[`bhop_taharqa`](native/bhop_taharqa.json) | Box | Box
+[`bhop_tranquil_garden`](native/bhop_tranquil_garden.json) | Box | Box
+[`bhop_tripportals`](native/bhop_tripportals.json) | Reshaped | Box
+[`bhop_upupandaway`](native/bhop_upupandaway.json) | Box | Box
+[`bhop_verbena`](native/bhop_verbena.json) | — | Box
+[`bhop_voxel`](native/bhop_voxel.json) | Reshaped | Reshaped
+[`bhop_vulcan`](native/bhop_vulcan.json) | Box | Box
+[`bhop_waterworks`](native/bhop_waterworks.json) | Box | Box
+[`bhop_whitebox`](native/bhop_whitebox.json) | Reshaped | Reshaped
+[`bhop_whiteglow`](native/bhop_whiteglow.json) | Reshaped | Reshaped
+[`bhop_x`](native/bhop_x.json) | Box | Box
+[`bhop_y`](native/bhop_y.json) | Reshaped | Reshaped
+[`bhop_z`](native/bhop_z.json) | Reshaped | Reshaped
+[`bhop_zyper`](native/bhop_zyper.json) | Box | Box
 
 #### Bhop · Tier 3 (79)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`bhop_24`](native/bhop_24.json) | [Box](z/bhop_24.json) | [Box](bhoptimer/z/bhop_24.json)
-[`bhop_25`](native/bhop_25.json) | [Reshaped](z/bhop_25.json) | [Reshaped](bhoptimer/z/bhop_25.json)
-[`bhop_4appa`](native/bhop_4appa.json) | [Box](z/bhop_4appa.json) | [Box](bhoptimer/z/bhop_4appa.json)
-[`bhop_4colors`](native/bhop_4colors.json) | [Box](z/bhop_4colors.json) | [Box](bhoptimer/z/bhop_4colors.json)
-[`bhop_4juked`](native/bhop_4juked.json) | [Box](z/bhop_4juked.json) | [Box](bhoptimer/z/bhop_4juked.json)
-[`bhop_alien_sewers`](native/bhop_alien_sewers.json) | [Box](z/bhop_alien_sewers.json) | [Box](bhoptimer/z/bhop_alien_sewers.json)
-[`bhop_altissia`](native/bhop_altissia.json) | [Box](z/bhop_altissia.json) | [Box](bhoptimer/z/bhop_altissia.json)
-[`bhop_amaranthglow`](native/bhop_amaranthglow.json) | [Reshaped](z/bhop_amaranthglow.json) | [Reshaped](bhoptimer/z/bhop_amaranthglow.json)
-[`bhop_appaisaniceman4`](native/bhop_appaisaniceman4.json) | [Box](z/bhop_appaisaniceman4.json) | [Box](bhoptimer/z/bhop_appaisaniceman4.json)
-[`bhop_appaisaniceman_extended`](native/bhop_appaisaniceman_extended.json) | [Box](z/bhop_appaisaniceman_extended.json) | [Box](bhoptimer/z/bhop_appaisaniceman_extended.json)
-[`bhop_arcane`](native/bhop_arcane.json) | [Box](z/bhop_arcane.json) | [Box](bhoptimer/z/bhop_arcane.json)
-[`bhop_aurum2`](native/bhop_aurum2.json) | [Reshaped](z/bhop_aurum2.json) | [Reshaped](bhoptimer/z/bhop_aurum2.json)
-[`bhop_backrooms`](native/bhop_backrooms.json) | [Box](z/bhop_backrooms.json) | [Box](bhoptimer/z/bhop_backrooms.json)
-[`bhop_benchpressed`](native/bhop_benchpressed.json) | [Reshaped](z/bhop_benchpressed.json) | [Reshaped](bhoptimer/z/bhop_benchpressed.json)
-[`bhop_blossom2`](native/bhop_blossom2.json) | [Box](z/bhop_blossom2.json) | [Box](bhoptimer/z/bhop_blossom2.json)
-[`bhop_clrs2`](native/bhop_clrs2.json) | [Box](z/bhop_clrs2.json) | [Box](bhoptimer/z/bhop_clrs2.json)
-[`bhop_conquest`](native/bhop_conquest.json) | [Box](z/bhop_conquest.json) | [Box](bhoptimer/z/bhop_conquest.json)
-[`bhop_contamination`](native/bhop_contamination.json) | [Reshaped](z/bhop_contamination.json) | [Reshaped](bhoptimer/z/bhop_contamination.json)
-[`bhop_culture`](native/bhop_culture.json) | [Reshaped](z/bhop_culture.json) | [Reshaped](bhoptimer/z/bhop_culture.json)
-[`bhop_cyanglow`](native/bhop_cyanglow.json) | [Box](z/bhop_cyanglow.json) | [Box](bhoptimer/z/bhop_cyanglow.json)
-[`bhop_dirtsider_bhwc`](native/bhop_dirtsider_bhwc.json) | [Box](z/bhop_dirtsider_bhwc.json) | [Box](bhoptimer/z/bhop_dirtsider_bhwc.json)
-[`bhop_disarray`](native/bhop_disarray.json) | [Box](z/bhop_disarray.json) | [Box](bhoptimer/z/bhop_disarray.json)
-[`bhop_dunes`](native/bhop_dunes.json) | [Reshaped](z/bhop_dunes.json) | [Reshaped](bhoptimer/z/bhop_dunes.json)
-[`bhop_epiphany`](native/bhop_epiphany.json) | [Box](z/bhop_epiphany.json) | [Box](bhoptimer/z/bhop_epiphany.json)
-[`bhop_flatzone2`](native/bhop_flatzone2.json) | [Reshaped](z/bhop_flatzone2.json) | [Reshaped](bhoptimer/z/bhop_flatzone2.json)
-[`bhop_floodwaters`](native/bhop_floodwaters.json) | [Reshaped](z/bhop_floodwaters.json) | [Reshaped](bhoptimer/z/bhop_floodwaters.json)
-[`bhop_fly_syzygy`](native/bhop_fly_syzygy.json) | [Box](z/bhop_fly_syzygy.json) | [Box](bhoptimer/z/bhop_fly_syzygy.json)
-[`bhop_fps_max`](native/bhop_fps_max.json) | [Box](z/bhop_fps_max.json) | [Box](bhoptimer/z/bhop_fps_max.json)
-[`bhop_fur`](native/bhop_fur.json) | [Box](z/bhop_fur.json) | [Box](bhoptimer/z/bhop_fur.json)
-[`bhop_furret`](native/bhop_furret.json) | [Box](z/bhop_furret.json) | [Box](bhoptimer/z/bhop_furret.json)
-[`bhop_getgo`](native/bhop_getgo.json) | [Reshaped](z/bhop_getgo.json) | [Reshaped](bhoptimer/z/bhop_getgo.json)
-[`bhop_grid_tf2`](native/bhop_grid_tf2.json) | [Box](z/bhop_grid_tf2.json) | [Box](bhoptimer/z/bhop_grid_tf2.json)
-[`bhop_hades`](native/bhop_hades.json) | [Box](z/bhop_hades.json) | [Box](bhoptimer/z/bhop_hades.json)
-[`bhop_hellish_dream`](native/bhop_hellish_dream.json) | [Box](z/bhop_hellish_dream.json) | [Box](bhoptimer/z/bhop_hellish_dream.json)
-[`bhop_imaginarium`](native/bhop_imaginarium.json) | [Box](z/bhop_imaginarium.json) | [Box](bhoptimer/z/bhop_imaginarium.json)
-[`bhop_innovation`](native/bhop_innovation.json) | — | [Box](bhoptimer/z/bhop_innovation.json)
-[`bhop_lade2`](native/bhop_lade2.json) | [Box](z/bhop_lade2.json) | [Box](bhoptimer/z/bhop_lade2.json)
-[`bhop_legoverse`](native/bhop_legoverse.json) | [Reshaped](z/bhop_legoverse.json) | [Reshaped](bhoptimer/z/bhop_legoverse.json)
-[`bhop_manytwinkconcubines`](native/bhop_manytwinkconcubines.json) | [Reshaped](z/bhop_manytwinkconcubines.json) | [Reshaped](bhoptimer/z/bhop_manytwinkconcubines.json)
-[`bhop_mine`](native/bhop_mine.json) | [Reshaped](z/bhop_mine.json) | [Reshaped](bhoptimer/z/bhop_mine.json)
-[`bhop_monority`](native/bhop_monority.json) | [Box](z/bhop_monority.json) | [Box](bhoptimer/z/bhop_monority.json)
-[`bhop_monumentalism3`](native/bhop_monumentalism3.json) | [Box](z/bhop_monumentalism3.json) | [Box](bhoptimer/z/bhop_monumentalism3.json)
-[`bhop_museum`](native/bhop_museum.json) | — | [Box](bhoptimer/z/bhop_museum.json)
-[`bhop_museum2`](native/bhop_museum2.json) | [Box](z/bhop_museum2.json) | [Box](bhoptimer/z/bhop_museum2.json)
-[`bhop_nakolesike`](native/bhop_nakolesike.json) | [Box](z/bhop_nakolesike.json) | [Box](bhoptimer/z/bhop_nakolesike.json)
-[`bhop_nature`](native/bhop_nature.json) | [Reshaped](z/bhop_nature.json) | [Reshaped](bhoptimer/z/bhop_nature.json)
-[`bhop_oldhoppers2`](native/bhop_oldhoppers2.json) | [Reshaped](z/bhop_oldhoppers2.json) | [Reshaped](bhoptimer/z/bhop_oldhoppers2.json)
-[`bhop_oldschool`](native/bhop_oldschool.json) | [Box](z/bhop_oldschool.json) | [Box](bhoptimer/z/bhop_oldschool.json)
-[`bhop_pandora`](native/bhop_pandora.json) | [Reshaped](z/bhop_pandora.json) | [Reshaped](bhoptimer/z/bhop_pandora.json)
-[`bhop_pop`](native/bhop_pop.json) | [Box](z/bhop_pop.json) | [Box](bhoptimer/z/bhop_pop.json)
-[`bhop_pure`](native/bhop_pure.json) | [Box](z/bhop_pure.json) | [Box](bhoptimer/z/bhop_pure.json)
-[`bhop_purplebox`](native/bhop_purplebox.json) | [Box](z/bhop_purplebox.json) | [Box](bhoptimer/z/bhop_purplebox.json)
-[`bhop_purpleglow`](native/bhop_purpleglow.json) | [Reshaped](z/bhop_purpleglow.json) | [Reshaped](bhoptimer/z/bhop_purpleglow.json)
-[`bhop_pyle`](native/bhop_pyle.json) | — | [Box](bhoptimer/z/bhop_pyle.json)
-[`bhop_pym`](native/bhop_pym.json) | [Box](z/bhop_pym.json) | [Box](bhoptimer/z/bhop_pym.json)
-[`bhop_quiet2`](native/bhop_quiet2.json) | [Box](z/bhop_quiet2.json) | [Box](bhoptimer/z/bhop_quiet2.json)
-[`bhop_rainbowroad`](native/bhop_rainbowroad.json) | [Box](z/bhop_rainbowroad.json) | [Box](bhoptimer/z/bhop_rainbowroad.json)
-[`bhop_redglow`](native/bhop_redglow.json) | [Box](z/bhop_redglow.json) | [Box](bhoptimer/z/bhop_redglow.json)
-[`bhop_relentless`](native/bhop_relentless.json) | [Box](z/bhop_relentless.json) | [Box](bhoptimer/z/bhop_relentless.json)
-[`bhop_relinquished`](native/bhop_relinquished.json) | [Reshaped](z/bhop_relinquished.json) | [Reshaped](bhoptimer/z/bhop_relinquished.json)
-[`bhop_restricted`](native/bhop_restricted.json) | [Reshaped](z/bhop_restricted.json) | [Reshaped](bhoptimer/z/bhop_restricted.json)
-[`bhop_rgbglow_sr`](native/bhop_rgbglow_sr.json) | [Reshaped](z/bhop_rgbglow_sr.json) | [Reshaped](bhoptimer/z/bhop_rgbglow_sr.json)
-[`bhop_ruins`](native/bhop_ruins.json) | [Reshaped](z/bhop_ruins.json) | [Reshaped](bhoptimer/z/bhop_ruins.json)
-[`bhop_sandtrap3`](native/bhop_sandtrap3.json) | — | [Reshaped](bhoptimer/z/bhop_sandtrap3.json)
-[`bhop_skylite`](native/bhop_skylite.json) | [Box](z/bhop_skylite.json) | [Box](bhoptimer/z/bhop_skylite.json)
-[`bhop_speedcontrol`](native/bhop_speedcontrol.json) | [Box](z/bhop_speedcontrol.json) | [Box](bhoptimer/z/bhop_speedcontrol.json)
-[`bhop_speedrun_minecraft`](native/bhop_speedrun_minecraft.json) | [Box](z/bhop_speedrun_minecraft.json) | [Box](bhoptimer/z/bhop_speedrun_minecraft.json)
-[`bhop_terrapin`](native/bhop_terrapin.json) | [Box](z/bhop_terrapin.json) | [Box](bhoptimer/z/bhop_terrapin.json)
-[`bhop_teti`](native/bhop_teti.json) | [Reshaped](z/bhop_teti.json) | [Reshaped](bhoptimer/z/bhop_teti.json)
-[`bhop_treehouse`](native/bhop_treehouse.json) | [Box](z/bhop_treehouse.json) | [Box](bhoptimer/z/bhop_treehouse.json)
-[`bhop_treehouse2`](native/bhop_treehouse2.json) | [Reshaped](z/bhop_treehouse2.json) | [Reshaped](bhoptimer/z/bhop_treehouse2.json)
-[`bhop_treehouse3`](native/bhop_treehouse3.json) | [Reshaped](z/bhop_treehouse3.json) | [Reshaped](bhoptimer/z/bhop_treehouse3.json)
-[`bhop_turhapaska`](native/bhop_turhapaska.json) | [Box](z/bhop_turhapaska.json) | [Box](bhoptimer/z/bhop_turhapaska.json)
-[`bhop_umbra`](native/bhop_umbra.json) | [Reshaped](z/bhop_umbra.json) | [Reshaped](bhoptimer/z/bhop_umbra.json)
-[`bhop_unreal_space`](native/bhop_unreal_space.json) | [Box](z/bhop_unreal_space.json) | [Box](bhoptimer/z/bhop_unreal_space.json)
-[`bhop_voyage`](native/bhop_voyage.json) | [Box](z/bhop_voyage.json) | [Box](bhoptimer/z/bhop_voyage.json)
-[`bhop_warmzsteon`](native/bhop_warmzsteon.json) | [Box](z/bhop_warmzsteon.json) | [Box](bhoptimer/z/bhop_warmzsteon.json)
-[`bhop_xyz_v2`](native/bhop_xyz_v2.json) | [Box](z/bhop_xyz_v2.json) | [Box](bhoptimer/z/bhop_xyz_v2.json)
-[`bhop_zeus`](native/bhop_zeus.json) | — | [Box](bhoptimer/z/bhop_zeus.json)
+[`bhop_24`](native/bhop_24.json) | Box | Box
+[`bhop_25`](native/bhop_25.json) | Reshaped | Reshaped
+[`bhop_4appa`](native/bhop_4appa.json) | Box | Box
+[`bhop_4colors`](native/bhop_4colors.json) | Box | Box
+[`bhop_4juked`](native/bhop_4juked.json) | Box | Box
+[`bhop_alien_sewers`](native/bhop_alien_sewers.json) | Box | Box
+[`bhop_altissia`](native/bhop_altissia.json) | Box | Box
+[`bhop_amaranthglow`](native/bhop_amaranthglow.json) | Reshaped | Reshaped
+[`bhop_appaisaniceman4`](native/bhop_appaisaniceman4.json) | Box | Box
+[`bhop_appaisaniceman_extended`](native/bhop_appaisaniceman_extended.json) | Box | Box
+[`bhop_arcane`](native/bhop_arcane.json) | Box | Box
+[`bhop_aurum2`](native/bhop_aurum2.json) | Reshaped | Reshaped
+[`bhop_backrooms`](native/bhop_backrooms.json) | Box | Box
+[`bhop_benchpressed`](native/bhop_benchpressed.json) | Reshaped | Reshaped
+[`bhop_blossom2`](native/bhop_blossom2.json) | Box | Box
+[`bhop_clrs2`](native/bhop_clrs2.json) | Box | Box
+[`bhop_conquest`](native/bhop_conquest.json) | Box | Box
+[`bhop_contamination`](native/bhop_contamination.json) | Reshaped | Reshaped
+[`bhop_culture`](native/bhop_culture.json) | Reshaped | Reshaped
+[`bhop_cyanglow`](native/bhop_cyanglow.json) | Box | Box
+[`bhop_dirtsider_bhwc`](native/bhop_dirtsider_bhwc.json) | Box | Box
+[`bhop_disarray`](native/bhop_disarray.json) | Box | Box
+[`bhop_dunes`](native/bhop_dunes.json) | Reshaped | Reshaped
+[`bhop_epiphany`](native/bhop_epiphany.json) | Box | Box
+[`bhop_flatzone2`](native/bhop_flatzone2.json) | Reshaped | Reshaped
+[`bhop_floodwaters`](native/bhop_floodwaters.json) | Reshaped | Reshaped
+[`bhop_fly_syzygy`](native/bhop_fly_syzygy.json) | Box | Box
+[`bhop_fps_max`](native/bhop_fps_max.json) | Box | Box
+[`bhop_fur`](native/bhop_fur.json) | Box | Box
+[`bhop_furret`](native/bhop_furret.json) | Box | Box
+[`bhop_getgo`](native/bhop_getgo.json) | Reshaped | Reshaped
+[`bhop_grid_tf2`](native/bhop_grid_tf2.json) | Box | Box
+[`bhop_hades`](native/bhop_hades.json) | Box | Box
+[`bhop_hellish_dream`](native/bhop_hellish_dream.json) | Box | Box
+[`bhop_imaginarium`](native/bhop_imaginarium.json) | Box | Box
+[`bhop_innovation`](native/bhop_innovation.json) | — | Box
+[`bhop_lade2`](native/bhop_lade2.json) | Box | Box
+[`bhop_legoverse`](native/bhop_legoverse.json) | Reshaped | Reshaped
+[`bhop_manytwinkconcubines`](native/bhop_manytwinkconcubines.json) | Reshaped | Reshaped
+[`bhop_mine`](native/bhop_mine.json) | Reshaped | Reshaped
+[`bhop_monority`](native/bhop_monority.json) | Box | Box
+[`bhop_monumentalism3`](native/bhop_monumentalism3.json) | Box | Box
+[`bhop_museum`](native/bhop_museum.json) | — | Box
+[`bhop_museum2`](native/bhop_museum2.json) | Box | Box
+[`bhop_nakolesike`](native/bhop_nakolesike.json) | Box | Box
+[`bhop_nature`](native/bhop_nature.json) | Reshaped | Reshaped
+[`bhop_oldhoppers2`](native/bhop_oldhoppers2.json) | Reshaped | Reshaped
+[`bhop_oldschool`](native/bhop_oldschool.json) | Box | Box
+[`bhop_pandora`](native/bhop_pandora.json) | Reshaped | Reshaped
+[`bhop_pop`](native/bhop_pop.json) | Box | Box
+[`bhop_pure`](native/bhop_pure.json) | Box | Box
+[`bhop_purplebox`](native/bhop_purplebox.json) | Box | Box
+[`bhop_purpleglow`](native/bhop_purpleglow.json) | Reshaped | Reshaped
+[`bhop_pyle`](native/bhop_pyle.json) | — | Box
+[`bhop_pym`](native/bhop_pym.json) | Box | Box
+[`bhop_quiet2`](native/bhop_quiet2.json) | Box | Box
+[`bhop_rainbowroad`](native/bhop_rainbowroad.json) | Box | Box
+[`bhop_redglow`](native/bhop_redglow.json) | Box | Box
+[`bhop_relentless`](native/bhop_relentless.json) | Box | Box
+[`bhop_relinquished`](native/bhop_relinquished.json) | Reshaped | Reshaped
+[`bhop_restricted`](native/bhop_restricted.json) | Reshaped | Reshaped
+[`bhop_rgbglow_sr`](native/bhop_rgbglow_sr.json) | Reshaped | Reshaped
+[`bhop_ruins`](native/bhop_ruins.json) | Reshaped | Reshaped
+[`bhop_sandtrap3`](native/bhop_sandtrap3.json) | — | Reshaped
+[`bhop_skylite`](native/bhop_skylite.json) | Box | Box
+[`bhop_speedcontrol`](native/bhop_speedcontrol.json) | Box | Box
+[`bhop_speedrun_minecraft`](native/bhop_speedrun_minecraft.json) | Box | Box
+[`bhop_terrapin`](native/bhop_terrapin.json) | Box | Box
+[`bhop_teti`](native/bhop_teti.json) | Reshaped | Reshaped
+[`bhop_treehouse`](native/bhop_treehouse.json) | Box | Box
+[`bhop_treehouse2`](native/bhop_treehouse2.json) | Reshaped | Reshaped
+[`bhop_treehouse3`](native/bhop_treehouse3.json) | Reshaped | Reshaped
+[`bhop_turhapaska`](native/bhop_turhapaska.json) | Box | Box
+[`bhop_umbra`](native/bhop_umbra.json) | Reshaped | Reshaped
+[`bhop_unreal_space`](native/bhop_unreal_space.json) | Box | Box
+[`bhop_voyage`](native/bhop_voyage.json) | Box | Box
+[`bhop_warmzsteon`](native/bhop_warmzsteon.json) | Box | Box
+[`bhop_xyz_v2`](native/bhop_xyz_v2.json) | Box | Box
+[`bhop_zeus`](native/bhop_zeus.json) | — | Box
 
 #### Bhop · Tier 4 (39)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`bhop_4pilfkcab`](native/bhop_4pilfkcab.json) | [Box](z/bhop_4pilfkcab.json) | [Box](bhoptimer/z/bhop_4pilfkcab.json)
-[`bhop_angst`](native/bhop_angst.json) | [Reshaped](z/bhop_angst.json) | [Reshaped](bhoptimer/z/bhop_angst.json)
-[`bhop_arcturus`](native/bhop_arcturus.json) | [Reshaped](z/bhop_arcturus.json) | [Reshaped](bhoptimer/z/bhop_arcturus.json)
-[`bhop_badges_mini`](native/bhop_badges_mini.json) | [Box](z/bhop_badges_mini.json) | [Box](bhoptimer/z/bhop_badges_mini.json)
-[`bhop_blacktop`](native/bhop_blacktop.json) | [Reshaped](z/bhop_blacktop.json) | [Reshaped](bhoptimer/z/bhop_blacktop.json)
-[`bhop_caramelldansen`](native/bhop_caramelldansen.json) | [Box](z/bhop_caramelldansen.json) | [Box](bhoptimer/z/bhop_caramelldansen.json)
-[`bhop_dcm2`](native/bhop_dcm2.json) | [Reshaped](z/bhop_dcm2.json) | [Reshaped](bhoptimer/z/bhop_dcm2.json)
-[`bhop_dimensions`](native/bhop_dimensions.json) | [Reshaped](z/bhop_dimensions.json) | [Reshaped](bhoptimer/z/bhop_dimensions.json)
-[`bhop_dungeon`](native/bhop_dungeon.json) | [Reshaped](z/bhop_dungeon.json) | [Reshaped](bhoptimer/z/bhop_dungeon.json)
-[`bhop_enlightened`](native/bhop_enlightened.json) | — | [Reshaped](bhoptimer/z/bhop_enlightened.json)
-[`bhop_epiphany2`](native/bhop_epiphany2.json) | [Box](z/bhop_epiphany2.json) | [Box](bhoptimer/z/bhop_epiphany2.json)
-[`bhop_fly_lovers`](native/bhop_fly_lovers.json) | [Box](z/bhop_fly_lovers.json) | [Box](bhoptimer/z/bhop_fly_lovers.json)
-[`bhop_fly_ninja`](native/bhop_fly_ninja.json) | [Box](z/bhop_fly_ninja.json) | [Box](bhoptimer/z/bhop_fly_ninja.json)
-[`bhop_forget`](native/bhop_forget.json) | [Box](z/bhop_forget.json) | [Box](bhoptimer/z/bhop_forget.json)
-[`bhop_friendsjump`](native/bhop_friendsjump.json) | [Reshaped](z/bhop_friendsjump.json) | [Reshaped](bhoptimer/z/bhop_friendsjump.json)
-[`bhop_fsog_v2`](native/bhop_fsog_v2.json) | [Reshaped](z/bhop_fsog_v2.json) | [Box](bhoptimer/z/bhop_fsog_v2.json)
-[`bhop_future_city`](native/bhop_future_city.json) | [Reshaped](z/bhop_future_city.json) | [Reshaped](bhoptimer/z/bhop_future_city.json)
-[`bhop_hyable`](native/bhop_hyable.json) | [Box](z/bhop_hyable.json) | [Box](bhoptimer/z/bhop_hyable.json)
-[`bhop_intra`](native/bhop_intra.json) | [Box](z/bhop_intra.json) | [Box](bhoptimer/z/bhop_intra.json)
-[`bhop_jegg2`](native/bhop_jegg2.json) | [Box](z/bhop_jegg2.json) | [Box](bhoptimer/z/bhop_jegg2.json)
-[`bhop_lost_world_v2`](native/bhop_lost_world_v2.json) | [Reshaped](z/bhop_lost_world_v2.json) | [Reshaped](bhoptimer/z/bhop_lost_world_v2.json)
-[`bhop_monumentalism2`](native/bhop_monumentalism2.json) | [Reshaped](z/bhop_monumentalism2.json) | [Reshaped](bhoptimer/z/bhop_monumentalism2.json)
-[`bhop_null`](native/bhop_null.json) | [Reshaped](z/bhop_null.json) | [Reshaped](bhoptimer/z/bhop_null.json)
-[`bhop_offstyles`](native/bhop_offstyles.json) | [Box](z/bhop_offstyles.json) | [Box](bhoptimer/z/bhop_offstyles.json)
-[`bhop_overthinker`](native/bhop_overthinker.json) | [Reshaped](z/bhop_overthinker.json) | [Reshaped](bhoptimer/z/bhop_overthinker.json)
-[`bhop_pharma`](native/bhop_pharma.json) | [Reshaped](z/bhop_pharma.json) | [Reshaped](bhoptimer/z/bhop_pharma.json)
-[`bhop_polyworld`](native/bhop_polyworld.json) | [Box](z/bhop_polyworld.json) | [Box](bhoptimer/z/bhop_polyworld.json)
-[`bhop_retrowave`](native/bhop_retrowave.json) | [Reshaped](z/bhop_retrowave.json) | [Box](bhoptimer/z/bhop_retrowave.json)
-[`bhop_rockthevote3`](native/bhop_rockthevote3.json) | [Reshaped](z/bhop_rockthevote3.json) | [Reshaped](bhoptimer/z/bhop_rockthevote3.json)
-[`bhop_rockthevote4`](native/bhop_rockthevote4.json) | [Box](z/bhop_rockthevote4.json) | [Box](bhoptimer/z/bhop_rockthevote4.json)
-[`bhop_shutdown`](native/bhop_shutdown.json) | [Box](z/bhop_shutdown.json) | [Box](bhoptimer/z/bhop_shutdown.json)
-[`bhop_sonder`](native/bhop_sonder.json) | [Reshaped](z/bhop_sonder.json) | [Reshaped](bhoptimer/z/bhop_sonder.json)
-[`bhop_superdooperhard`](native/bhop_superdooperhard.json) | [Box](z/bhop_superdooperhard.json) | [Box](bhoptimer/z/bhop_superdooperhard.json)
-[`bhop_tealbox`](native/bhop_tealbox.json) | [Box](z/bhop_tealbox.json) | [Box](bhoptimer/z/bhop_tealbox.json)
-[`bhop_tranquility`](native/bhop_tranquility.json) | [Reshaped](z/bhop_tranquility.json) | [Reshaped](bhoptimer/z/bhop_tranquility.json)
-[`bhop_treehouse4`](native/bhop_treehouse4.json) | [Box](z/bhop_treehouse4.json) | [Box](bhoptimer/z/bhop_treehouse4.json)
-[`bhop_unreality`](native/bhop_unreality.json) | [Reshaped](z/bhop_unreality.json) | [Reshaped](bhoptimer/z/bhop_unreality.json)
-[`bhop_verisimilitude`](native/bhop_verisimilitude.json) | — | [Reshaped](bhoptimer/z/bhop_verisimilitude.json)
-[`bhop_yesyes`](native/bhop_yesyes.json) | [Box](z/bhop_yesyes.json) | [Box](bhoptimer/z/bhop_yesyes.json)
+[`bhop_4pilfkcab`](native/bhop_4pilfkcab.json) | Box | Box
+[`bhop_angst`](native/bhop_angst.json) | Reshaped | Reshaped
+[`bhop_arcturus`](native/bhop_arcturus.json) | Reshaped | Reshaped
+[`bhop_badges_mini`](native/bhop_badges_mini.json) | Box | Box
+[`bhop_blacktop`](native/bhop_blacktop.json) | Reshaped | Reshaped
+[`bhop_caramelldansen`](native/bhop_caramelldansen.json) | Box | Box
+[`bhop_dcm2`](native/bhop_dcm2.json) | Reshaped | Reshaped
+[`bhop_dimensions`](native/bhop_dimensions.json) | Reshaped | Reshaped
+[`bhop_dungeon`](native/bhop_dungeon.json) | Reshaped | Reshaped
+[`bhop_enlightened`](native/bhop_enlightened.json) | — | Reshaped
+[`bhop_epiphany2`](native/bhop_epiphany2.json) | Box | Box
+[`bhop_fly_lovers`](native/bhop_fly_lovers.json) | Box | Box
+[`bhop_fly_ninja`](native/bhop_fly_ninja.json) | Box | Box
+[`bhop_forget`](native/bhop_forget.json) | Box | Box
+[`bhop_friendsjump`](native/bhop_friendsjump.json) | Reshaped | Reshaped
+[`bhop_fsog_v2`](native/bhop_fsog_v2.json) | Reshaped | Box
+[`bhop_future_city`](native/bhop_future_city.json) | Reshaped | Reshaped
+[`bhop_hyable`](native/bhop_hyable.json) | Box | Box
+[`bhop_intra`](native/bhop_intra.json) | Box | Box
+[`bhop_jegg2`](native/bhop_jegg2.json) | Box | Box
+[`bhop_lost_world_v2`](native/bhop_lost_world_v2.json) | Reshaped | Reshaped
+[`bhop_monumentalism2`](native/bhop_monumentalism2.json) | Reshaped | Reshaped
+[`bhop_null`](native/bhop_null.json) | Reshaped | Reshaped
+[`bhop_offstyles`](native/bhop_offstyles.json) | Box | Box
+[`bhop_overthinker`](native/bhop_overthinker.json) | Reshaped | Reshaped
+[`bhop_pharma`](native/bhop_pharma.json) | Reshaped | Reshaped
+[`bhop_polyworld`](native/bhop_polyworld.json) | Box | Box
+[`bhop_retrowave`](native/bhop_retrowave.json) | Reshaped | Box
+[`bhop_rockthevote3`](native/bhop_rockthevote3.json) | Reshaped | Reshaped
+[`bhop_rockthevote4`](native/bhop_rockthevote4.json) | Box | Box
+[`bhop_shutdown`](native/bhop_shutdown.json) | Box | Box
+[`bhop_sonder`](native/bhop_sonder.json) | Reshaped | Reshaped
+[`bhop_superdooperhard`](native/bhop_superdooperhard.json) | Box | Box
+[`bhop_tealbox`](native/bhop_tealbox.json) | Box | Box
+[`bhop_tranquility`](native/bhop_tranquility.json) | Reshaped | Reshaped
+[`bhop_treehouse4`](native/bhop_treehouse4.json) | Box | Box
+[`bhop_unreality`](native/bhop_unreality.json) | Reshaped | Reshaped
+[`bhop_verisimilitude`](native/bhop_verisimilitude.json) | — | Reshaped
+[`bhop_yesyes`](native/bhop_yesyes.json) | Box | Box
 
 #### Bhop · Tier 5 (27)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`bhop_atmosphere`](native/bhop_atmosphere.json) | [Reshaped](z/bhop_atmosphere.json) | [Reshaped](bhoptimer/z/bhop_atmosphere.json)
-[`bhop_badges`](native/bhop_badges.json) | [Reshaped](z/bhop_badges.json) | [Reshaped](bhoptimer/z/bhop_badges.json)
-[`bhop_clover`](native/bhop_clover.json) | — | [Reshaped](bhoptimer/z/bhop_clover.json)
-[`bhop_cutekittenz`](native/bhop_cutekittenz.json) | [Box](z/bhop_cutekittenz.json) | [Box](bhoptimer/z/bhop_cutekittenz.json)
-[`bhop_dragon`](native/bhop_dragon.json) | [Box](z/bhop_dragon.json) | [Box](bhoptimer/z/bhop_dragon.json)
-[`bhop_dull`](native/bhop_dull.json) | [Reshaped](z/bhop_dull.json) | [Reshaped](bhoptimer/z/bhop_dull.json)
-[`bhop_eman_on`](native/bhop_eman_on.json) | [Reshaped](z/bhop_eman_on.json) | [Box](bhoptimer/z/bhop_eman_on.json)
-[`bhop_exceptional`](native/bhop_exceptional.json) | [Reshaped](z/bhop_exceptional.json) | [Reshaped](bhoptimer/z/bhop_exceptional.json)
-[`bhop_fury_2`](native/bhop_fury_2.json) | [Box](z/bhop_fury_2.json) | [Box](bhoptimer/z/bhop_fury_2.json)
-[`bhop_gopro`](native/bhop_gopro.json) | [Reshaped](z/bhop_gopro.json) | [Reshaped](bhoptimer/z/bhop_gopro.json)
-[`bhop_p06`](native/bhop_p06.json) | [Reshaped](z/bhop_p06.json) | [Reshaped](bhoptimer/z/bhop_p06.json)
-[`bhop_ragequit`](native/bhop_ragequit.json) | [Reshaped](z/bhop_ragequit.json) | [Reshaped](bhoptimer/z/bhop_ragequit.json)
-[`bhop_rockthevote`](native/bhop_rockthevote.json) | [Box](z/bhop_rockthevote.json) | [Box](bhoptimer/z/bhop_rockthevote.json)
-[`bhop_rockthevote2`](native/bhop_rockthevote2.json) | [Reshaped](z/bhop_rockthevote2.json) | [Reshaped](bhoptimer/z/bhop_rockthevote2.json)
-[`bhop_rockthevote_final`](native/bhop_rockthevote_final.json) | [Reshaped](z/bhop_rockthevote_final.json) | [Reshaped](bhoptimer/z/bhop_rockthevote_final.json)
-[`bhop_rotebal2`](native/bhop_rotebal2.json) | [Reshaped](z/bhop_rotebal2.json) | [Reshaped](bhoptimer/z/bhop_rotebal2.json)
-[`bhop_rpg`](native/bhop_rpg.json) | [Box](z/bhop_rpg.json) | [Box](bhoptimer/z/bhop_rpg.json)
-[`bhop_sina`](native/bhop_sina.json) | [Reshaped](z/bhop_sina.json) | [Reshaped](bhoptimer/z/bhop_sina.json)
-[`bhop_smoked_dev`](native/bhop_smoked_dev.json) | [Reshaped](z/bhop_smoked_dev.json) | [Reshaped](bhoptimer/z/bhop_smoked_dev.json)
-[`bhop_smokedfinal`](native/bhop_smokedfinal.json) | [Reshaped](z/bhop_smokedfinal.json) | [Reshaped](bhoptimer/z/bhop_smokedfinal.json)
-[`bhop_sqee`](native/bhop_sqee.json) | [Box](z/bhop_sqee.json) | [Box](bhoptimer/z/bhop_sqee.json)
-[`bhop_strafe`](native/bhop_strafe.json) | [Box](z/bhop_strafe.json) | [Box](bhoptimer/z/bhop_strafe.json)
-[`bhop_surf_apex`](native/bhop_surf_apex.json) | [Reshaped](z/bhop_surf_apex.json) | [Reshaped](bhoptimer/z/bhop_surf_apex.json)
-[`bhop_the_distance`](native/bhop_the_distance.json) | [Reshaped](z/bhop_the_distance.json) | [Reshaped](bhoptimer/z/bhop_the_distance.json)
-[`bhop_together`](native/bhop_together.json) | [Box](z/bhop_together.json) | [Box](bhoptimer/z/bhop_together.json)
-[`bhop_trampislow`](native/bhop_trampislow.json) | [Box](z/bhop_trampislow.json) | [Box](bhoptimer/z/bhop_trampislow.json)
-[`bhop_unreality2`](native/bhop_unreality2.json) | [Box](z/bhop_unreality2.json) | [Box](bhoptimer/z/bhop_unreality2.json)
+[`bhop_atmosphere`](native/bhop_atmosphere.json) | Reshaped | Reshaped
+[`bhop_badges`](native/bhop_badges.json) | Reshaped | Reshaped
+[`bhop_clover`](native/bhop_clover.json) | — | Reshaped
+[`bhop_cutekittenz`](native/bhop_cutekittenz.json) | Box | Box
+[`bhop_dragon`](native/bhop_dragon.json) | Box | Box
+[`bhop_dull`](native/bhop_dull.json) | Reshaped | Reshaped
+[`bhop_eman_on`](native/bhop_eman_on.json) | Reshaped | Box
+[`bhop_exceptional`](native/bhop_exceptional.json) | Reshaped | Reshaped
+[`bhop_fury_2`](native/bhop_fury_2.json) | Box | Box
+[`bhop_gopro`](native/bhop_gopro.json) | Reshaped | Reshaped
+[`bhop_p06`](native/bhop_p06.json) | Reshaped | Reshaped
+[`bhop_ragequit`](native/bhop_ragequit.json) | Reshaped | Reshaped
+[`bhop_rockthevote`](native/bhop_rockthevote.json) | Box | Box
+[`bhop_rockthevote2`](native/bhop_rockthevote2.json) | Reshaped | Reshaped
+[`bhop_rockthevote_final`](native/bhop_rockthevote_final.json) | Reshaped | Reshaped
+[`bhop_rotebal2`](native/bhop_rotebal2.json) | Reshaped | Reshaped
+[`bhop_rpg`](native/bhop_rpg.json) | Box | Box
+[`bhop_sina`](native/bhop_sina.json) | Reshaped | Reshaped
+[`bhop_smoked_dev`](native/bhop_smoked_dev.json) | Reshaped | Reshaped
+[`bhop_smokedfinal`](native/bhop_smokedfinal.json) | Reshaped | Reshaped
+[`bhop_sqee`](native/bhop_sqee.json) | Box | Box
+[`bhop_strafe`](native/bhop_strafe.json) | Box | Box
+[`bhop_surf_apex`](native/bhop_surf_apex.json) | Reshaped | Reshaped
+[`bhop_the_distance`](native/bhop_the_distance.json) | Reshaped | Reshaped
+[`bhop_together`](native/bhop_together.json) | Box | Box
+[`bhop_trampislow`](native/bhop_trampislow.json) | Box | Box
+[`bhop_unreality2`](native/bhop_unreality2.json) | Box | Box
 
 #### Bhop · Tier 6 (13)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`bhop_5rooms`](native/bhop_5rooms.json) | [Box](z/bhop_5rooms.json) | [Box](bhoptimer/z/bhop_5rooms.json)
-[`bhop_alvo`](native/bhop_alvo.json) | [Reshaped](z/bhop_alvo.json) | [Reshaped](bhoptimer/z/bhop_alvo.json)
-[`bhop_alvo2`](native/bhop_alvo2.json) | [Reshaped](z/bhop_alvo2.json) | [Reshaped](bhoptimer/z/bhop_alvo2.json)
-[`bhop_crutle2`](native/bhop_crutle2.json) | [Box](z/bhop_crutle2.json) | [Box](bhoptimer/z/bhop_crutle2.json)
-[`bhop_decimus`](native/bhop_decimus.json) | [Reshaped](z/bhop_decimus.json) | [Box](bhoptimer/z/bhop_decimus.json)
-[`bhop_enlightened2`](native/bhop_enlightened2.json) | [Reshaped](z/bhop_enlightened2.json) | [Reshaped](bhoptimer/z/bhop_enlightened2.json)
-[`bhop_gigaheish`](native/bhop_gigaheish.json) | [Box](z/bhop_gigaheish.json) | [Box](bhoptimer/z/bhop_gigaheish.json)
-[`bhop_hyperion`](native/bhop_hyperion.json) | — | [Box](bhoptimer/z/bhop_hyperion.json)
-[`bhop_inmomentum`](native/bhop_inmomentum.json) | [Box](z/bhop_inmomentum.json) | [Box](bhoptimer/z/bhop_inmomentum.json)
-[`bhop_miansai`](native/bhop_miansai.json) | [Reshaped](z/bhop_miansai.json) | [Reshaped](bhoptimer/z/bhop_miansai.json)
-[`bhop_synthetic`](native/bhop_synthetic.json) | [Box](z/bhop_synthetic.json) | [Box](bhoptimer/z/bhop_synthetic.json)
-[`bhop_the_journey_lyned`](native/bhop_the_journey_lyned.json) | [Box](z/bhop_the_journey_lyned.json) | [Box](bhoptimer/z/bhop_the_journey_lyned.json)
-[`bhop_union`](native/bhop_union.json) | [Box](z/bhop_union.json) | [Box](bhoptimer/z/bhop_union.json)
+[`bhop_5rooms`](native/bhop_5rooms.json) | Box | Box
+[`bhop_alvo`](native/bhop_alvo.json) | Reshaped | Reshaped
+[`bhop_alvo2`](native/bhop_alvo2.json) | Reshaped | Reshaped
+[`bhop_crutle2`](native/bhop_crutle2.json) | Box | Box
+[`bhop_decimus`](native/bhop_decimus.json) | Reshaped | Box
+[`bhop_enlightened2`](native/bhop_enlightened2.json) | Reshaped | Reshaped
+[`bhop_gigaheish`](native/bhop_gigaheish.json) | Box | Box
+[`bhop_hyperion`](native/bhop_hyperion.json) | — | Box
+[`bhop_inmomentum`](native/bhop_inmomentum.json) | Box | Box
+[`bhop_miansai`](native/bhop_miansai.json) | Reshaped | Reshaped
+[`bhop_synthetic`](native/bhop_synthetic.json) | Box | Box
+[`bhop_the_journey_lyned`](native/bhop_the_journey_lyned.json) | Box | Box
+[`bhop_union`](native/bhop_union.json) | Box | Box
 
 #### Bhop · Tier 7 (8)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`bhop_3muddz`](native/bhop_3muddz.json) | [Box](z/bhop_3muddz.json) | [Box](bhoptimer/z/bhop_3muddz.json)
+[`bhop_3muddz`](native/bhop_3muddz.json) | Box | Box
 [`bhop_cetz`](native/bhop_cetz.json) | — | —
-[`bhop_crutle`](native/bhop_crutle.json) | [Reshaped](z/bhop_crutle.json) | [Reshaped](bhoptimer/z/bhop_crutle.json)
-[`bhop_fly_pizdec`](native/bhop_fly_pizdec.json) | [Reshaped](z/bhop_fly_pizdec.json) | [Reshaped](bhoptimer/z/bhop_fly_pizdec.json)
-[`bhop_futile`](native/bhop_futile.json) | — | [Box](bhoptimer/z/bhop_futile.json)
-[`bhop_meaningless`](native/bhop_meaningless.json) | [Box](z/bhop_meaningless.json) | [Box](bhoptimer/z/bhop_meaningless.json)
-[`bhop_puta`](native/bhop_puta.json) | [Box](z/bhop_puta.json) | [Box](bhoptimer/z/bhop_puta.json)
-[`bhop_xupit`](native/bhop_xupit.json) | [Reshaped](z/bhop_xupit.json) | [Reshaped](bhoptimer/z/bhop_xupit.json)
+[`bhop_crutle`](native/bhop_crutle.json) | Reshaped | Reshaped
+[`bhop_fly_pizdec`](native/bhop_fly_pizdec.json) | Reshaped | Reshaped
+[`bhop_futile`](native/bhop_futile.json) | — | Box
+[`bhop_meaningless`](native/bhop_meaningless.json) | Box | Box
+[`bhop_puta`](native/bhop_puta.json) | Box | Box
+[`bhop_xupit`](native/bhop_xupit.json) | Reshaped | Reshaped
 
 #### Bhop · Tier 8 (5)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
 [`bhop_cetz_hard`](native/bhop_cetz_hard.json) | — | —
-[`bhop_kirous`](native/bhop_kirous.json) | [Reshaped](z/bhop_kirous.json) | [Box](bhoptimer/z/bhop_kirous.json)
-[`bhop_pj_sibal`](native/bhop_pj_sibal.json) | [Box](z/bhop_pj_sibal.json) | [Box](bhoptimer/z/bhop_pj_sibal.json)
-[`bhop_plars_hell`](native/bhop_plars_hell.json) | [Reshaped](z/bhop_plars_hell.json) | [Reshaped](bhoptimer/z/bhop_plars_hell.json)
-[`bhop_priexaliblyat`](native/bhop_priexaliblyat.json) | [Box](z/bhop_priexaliblyat.json) | [Box](bhoptimer/z/bhop_priexaliblyat.json)
+[`bhop_kirous`](native/bhop_kirous.json) | Reshaped | Box
+[`bhop_pj_sibal`](native/bhop_pj_sibal.json) | Box | Box
+[`bhop_plars_hell`](native/bhop_plars_hell.json) | Reshaped | Reshaped
+[`bhop_priexaliblyat`](native/bhop_priexaliblyat.json) | Box | Box
 
 #### Bhop · Tier 9 (4)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`bhop_4loshadka`](native/bhop_4loshadka.json) | [Box](z/bhop_4loshadka.json) | [Box](bhoptimer/z/bhop_4loshadka.json)
-[`bhop_4muddz`](native/bhop_4muddz.json) | [Box](z/bhop_4muddz.json) | [Box](bhoptimer/z/bhop_4muddz.json)
-[`bhop_dyrka`](native/bhop_dyrka.json) | [Reshaped](z/bhop_dyrka.json) | [Reshaped](bhoptimer/z/bhop_dyrka.json)
-[`bhop_triumph`](native/bhop_triumph.json) | [Reshaped](z/bhop_triumph.json) | [Reshaped](bhoptimer/z/bhop_triumph.json)
+[`bhop_4loshadka`](native/bhop_4loshadka.json) | Box | Box
+[`bhop_4muddz`](native/bhop_4muddz.json) | Box | Box
+[`bhop_dyrka`](native/bhop_dyrka.json) | Reshaped | Reshaped
+[`bhop_triumph`](native/bhop_triumph.json) | Reshaped | Reshaped
 
 #### Bhop · Tier 10 (2)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`bhop_4matan`](native/bhop_4matan.json) | — | [Box](bhoptimer/z/bhop_4matan.json)
-[`bhop_4tele`](native/bhop_4tele.json) | [Reshaped](z/bhop_4tele.json) | [Reshaped](bhoptimer/z/bhop_4tele.json)
+[`bhop_4matan`](native/bhop_4matan.json) | — | Box
+[`bhop_4tele`](native/bhop_4tele.json) | Reshaped | Reshaped
 
 #### Bhop · Unrated (188)
 
 Map · Native JSON | Shavit-Surf-Timer | bhoptimer
 ---|---|---
-[`ab_baume`](native/ab_baume.json) | [Reshaped](z/ab_baume.json) | [Reshaped](bhoptimer/z/ab_baume.json)
-[`ahop_coast`](native/ahop_coast.json) | [Reshaped](z/ahop_coast.json) | [Reshaped](bhoptimer/z/ahop_coast.json)
-[`ahop_rainbow`](native/ahop_rainbow.json) | [Reshaped](z/ahop_rainbow.json) | [Reshaped](bhoptimer/z/ahop_rainbow.json)
-[`bhop_101xp`](native/bhop_101xp.json) | [Reshaped](z/bhop_101xp.json) | [Reshaped](bhoptimer/z/bhop_101xp.json)
-[`bhop_1derland`](native/bhop_1derland.json) | [Box](z/bhop_1derland.json) | [Box](bhoptimer/z/bhop_1derland.json)
-[`bhop_2020_aux`](native/bhop_2020_aux.json) | [Box](z/bhop_2020_aux.json) | [Box](bhoptimer/z/bhop_2020_aux.json)
-[`bhop_2flocci2furious`](native/bhop_2flocci2furious.json) | [Reshaped](z/bhop_2flocci2furious.json) | [Reshaped](bhoptimer/z/bhop_2flocci2furious.json)
-[`bhop_2shiny2shuckle`](native/bhop_2shiny2shuckle.json) | [Box](z/bhop_2shiny2shuckle.json) | [Box](bhoptimer/z/bhop_2shiny2shuckle.json)
-[`bhop_3d`](native/bhop_3d.json) | [Box](z/bhop_3d.json) | [Box](bhoptimer/z/bhop_3d.json)
-[`bhop_aberrant`](native/bhop_aberrant.json) | [Box](z/bhop_aberrant.json) | [Box](bhoptimer/z/bhop_aberrant.json)
-[`bhop_abivii`](native/bhop_abivii.json) | [Box](z/bhop_abivii.json) | [Box](bhoptimer/z/bhop_abivii.json)
-[`bhop_alt_spacement`](native/bhop_alt_spacement.json) | [Box](z/bhop_alt_spacement.json) | [Box](bhoptimer/z/bhop_alt_spacement.json)
-[`bhop_ametisti2`](native/bhop_ametisti2.json) | [Box](z/bhop_ametisti2.json) | [Box](bhoptimer/z/bhop_ametisti2.json)
-[`bhop_anasasis`](native/bhop_anasasis.json) | [Reshaped](z/bhop_anasasis.json) | [Reshaped](bhoptimer/z/bhop_anasasis.json)
-[`bhop_ancientcanals`](native/bhop_ancientcanals.json) | [Reshaped](z/bhop_ancientcanals.json) | [Reshaped](bhoptimer/z/bhop_ancientcanals.json)
-[`bhop_anomalous`](native/bhop_anomalous.json) | [Reshaped](z/bhop_anomalous.json) | [Reshaped](bhoptimer/z/bhop_anomalous.json)
-[`bhop_aperture_kinetic_lab`](native/bhop_aperture_kinetic_lab.json) | — | [Reshaped](bhoptimer/z/bhop_aperture_kinetic_lab.json)
-[`bhop_api_speculum`](native/bhop_api_speculum.json) | [Reshaped](z/bhop_api_speculum.json) | [Reshaped](bhoptimer/z/bhop_api_speculum.json)
-[`bhop_arcane_v1`](native/bhop_arcane_v1.json) | [Box](z/bhop_arcane_v1.json) | [Box](bhoptimer/z/bhop_arcane_v1.json)
-[`bhop_astra`](native/bhop_astra.json) | [Box](z/bhop_astra.json) | [Box](bhoptimer/z/bhop_astra.json)
-[`bhop_aux`](native/bhop_aux.json) | [Box](z/bhop_aux.json) | [Box](bhoptimer/z/bhop_aux.json)
-[`bhop_aux_mini`](native/bhop_aux_mini.json) | [Box](z/bhop_aux_mini.json) | [Box](bhoptimer/z/bhop_aux_mini.json)
-[`bhop_avantura`](native/bhop_avantura.json) | [Reshaped](z/bhop_avantura.json) | [Reshaped](bhoptimer/z/bhop_avantura.json)
-[`bhop_badges2`](native/bhop_badges2.json) | [Reshaped](z/bhop_badges2.json) | [Reshaped](bhoptimer/z/bhop_badges2.json)
-[`bhop_badwater`](native/bhop_badwater.json) | — | [Reshaped](bhoptimer/z/bhop_badwater.json)
-[`bhop_bowling`](native/bhop_bowling.json) | — | [Box](bhoptimer/z/bhop_bowling.json)
-[`bhop_ceaseless`](native/bhop_ceaseless.json) | [Reshaped](z/bhop_ceaseless.json) | [Box](bhoptimer/z/bhop_ceaseless.json)
-[`bhop_challenjour`](native/bhop_challenjour.json) | [Reshaped](z/bhop_challenjour.json) | [Reshaped](bhoptimer/z/bhop_challenjour.json)
-[`bhop_challenjour_fix`](native/bhop_challenjour_fix.json) | [Reshaped](z/bhop_challenjour_fix.json) | [Reshaped](bhoptimer/z/bhop_challenjour_fix.json)
-[`bhop_cityscape`](native/bhop_cityscape.json) | [Reshaped](z/bhop_cityscape.json) | [Reshaped](bhoptimer/z/bhop_cityscape.json)
-[`bhop_cobkz_dust`](native/bhop_cobkz_dust.json) | [Box](z/bhop_cobkz_dust.json) | [Box](bhoptimer/z/bhop_cobkz_dust.json)
-[`bhop_corrida`](native/bhop_corrida.json) | [Box](z/bhop_corrida.json) | [Box](bhoptimer/z/bhop_corrida.json)
-[`bhop_corrida2`](native/bhop_corrida2.json) | [Box](z/bhop_corrida2.json) | [Box](bhoptimer/z/bhop_corrida2.json)
-[`bhop_crutle3`](native/bhop_crutle3.json) | [Box](z/bhop_crutle3.json) | [Box](bhoptimer/z/bhop_crutle3.json)
-[`bhop_crutle4`](native/bhop_crutle4.json) | [Box](z/bhop_crutle4.json) | [Box](bhoptimer/z/bhop_crutle4.json)
-[`bhop_crutle5`](native/bhop_crutle5.json) | — | [Box](bhoptimer/z/bhop_crutle5.json)
-[`bhop_curse`](native/bhop_curse.json) | [Reshaped](z/bhop_curse.json) | [Box](bhoptimer/z/bhop_curse.json)
-[`bhop_darkage`](native/bhop_darkage.json) | [Box](z/bhop_darkage.json) | [Box](bhoptimer/z/bhop_darkage.json)
-[`bhop_depot`](native/bhop_depot.json) | [Reshaped](z/bhop_depot.json) | [Reshaped](bhoptimer/z/bhop_depot.json)
-[`bhop_desert_smoke`](native/bhop_desert_smoke.json) | [Reshaped](z/bhop_desert_smoke.json) | [Reshaped](bhoptimer/z/bhop_desert_smoke.json)
-[`bhop_distraction`](native/bhop_distraction.json) | [Box](z/bhop_distraction.json) | [Box](bhoptimer/z/bhop_distraction.json)
-[`bhop_dream_gauntlet`](native/bhop_dream_gauntlet.json) | [Reshaped](z/bhop_dream_gauntlet.json) | [Box](bhoptimer/z/bhop_dream_gauntlet.json)
-[`bhop_duskfall`](native/bhop_duskfall.json) | [Box](z/bhop_duskfall.json) | [Box](bhoptimer/z/bhop_duskfall.json)
-[`bhop_dustbowl`](native/bhop_dustbowl.json) | — | [Box](bhoptimer/z/bhop_dustbowl.json)
-[`bhop_eazy_v2`](native/bhop_eazy_v2.json) | [Reshaped](z/bhop_eazy_v2.json) | [Reshaped](bhoptimer/z/bhop_eazy_v2.json)
-[`bhop_egypt_evening`](native/bhop_egypt_evening.json) | [Box](z/bhop_egypt_evening.json) | [Box](bhoptimer/z/bhop_egypt_evening.json)
-[`bhop_elamaa`](native/bhop_elamaa.json) | [Box](z/bhop_elamaa.json) | [Box](bhoptimer/z/bhop_elamaa.json)
-[`bhop_endo`](native/bhop_endo.json) | [Box](z/bhop_endo.json) | [Box](bhoptimer/z/bhop_endo.json)
-[`bhop_epoch`](native/bhop_epoch.json) | [Box](z/bhop_epoch.json) | [Box](bhoptimer/z/bhop_epoch.json)
-[`bhop_exodus`](native/bhop_exodus.json) | [Reshaped](z/bhop_exodus.json) | [Reshaped](bhoptimer/z/bhop_exodus.json)
-[`bhop_exodus_fix`](native/bhop_exodus_fix.json) | [Reshaped](z/bhop_exodus_fix.json) | [Reshaped](bhoptimer/z/bhop_exodus_fix.json)
-[`bhop_exordium`](native/bhop_exordium.json) | [Reshaped](z/bhop_exordium.json) | [Reshaped](bhoptimer/z/bhop_exordium.json)
-[`bhop_factory`](native/bhop_factory.json) | [Reshaped](z/bhop_factory.json) | [Reshaped](bhoptimer/z/bhop_factory.json)
-[`bhop_fast_and_sad`](native/bhop_fast_and_sad.json) | [Box](z/bhop_fast_and_sad.json) | [Box](bhoptimer/z/bhop_fast_and_sad.json)
-[`bhop_fisyx`](native/bhop_fisyx.json) | [Box](z/bhop_fisyx.json) | [Box](bhoptimer/z/bhop_fisyx.json)
-[`bhop_freakin`](native/bhop_freakin.json) | [Box](z/bhop_freakin.json) | [Box](bhoptimer/z/bhop_freakin.json)
-[`bhop_frigpx`](native/bhop_frigpx.json) | [Box](z/bhop_frigpx.json) | [Box](bhoptimer/z/bhop_frigpx.json)
-[`bhop_futile_fix`](native/bhop_futile_fix.json) | — | [Box](bhoptimer/z/bhop_futile_fix.json)
-[`bhop_haddock`](native/bhop_HaddocK.json) | [Box](z/bhop_haddock.json) | [Box](bhoptimer/z/bhop_haddock.json)
-[`bhop_halloween16`](native/bhop_halloween16.json) | [Box](z/bhop_halloween16.json) | [Box](bhoptimer/z/bhop_halloween16.json)
-[`bhop_harmony`](native/bhop_harmony.json) | [Reshaped](z/bhop_harmony.json) | [Reshaped](bhoptimer/z/bhop_harmony.json)
-[`bhop_hologram`](native/bhop_hologram.json) | [Box](z/bhop_hologram.json) | [Box](bhoptimer/z/bhop_hologram.json)
-[`bhop_idoneus`](native/bhop_idoneus.json) | [Box](z/bhop_idoneus.json) | [Box](bhoptimer/z/bhop_idoneus.json)
-[`bhop_impatience`](native/bhop_impatience.json) | [Box](z/bhop_impatience.json) | [Box](bhoptimer/z/bhop_impatience.json)
-[`bhop_impermanence`](native/bhop_impermanence.json) | [Box](z/bhop_impermanence.json) | [Box](bhoptimer/z/bhop_impermanence.json)
-[`bhop_infog`](native/bhop_infog.json) | [Box](z/bhop_infog.json) | [Box](bhoptimer/z/bhop_infog.json)
-[`bhop_interloper`](native/bhop_interloper.json) | [Box](z/bhop_interloper.json) | [Box](bhoptimer/z/bhop_interloper.json)
-[`bhop_interstellar`](native/bhop_interstellar.json) | [Reshaped](z/bhop_interstellar.json) | [Reshaped](bhoptimer/z/bhop_interstellar.json)
-[`bhop_ivy`](native/bhop_ivy.json) | [Reshaped](z/bhop_ivy.json) | [Reshaped](bhoptimer/z/bhop_ivy.json)
-[`bhop_kairos`](native/bhop_kairos.json) | [Box](z/bhop_kairos.json) | [Box](bhoptimer/z/bhop_kairos.json)
-[`bhop_kez_egypt`](native/bhop_kez_egypt.json) | [Box](z/bhop_kez_egypt.json) | [Box](bhoptimer/z/bhop_kez_egypt.json)
-[`bhop_lego2`](native/bhop_lego2.json) | — | [Reshaped](bhoptimer/z/bhop_lego2.json)
-[`bhop_lego3`](native/bhop_lego3.json) | [Reshaped](z/bhop_lego3.json) | [Reshaped](bhoptimer/z/bhop_lego3.json)
-[`bhop_lethargic`](native/bhop_lethargic.json) | [Box](z/bhop_lethargic.json) | [Box](bhoptimer/z/bhop_lethargic.json)
-[`bhop_lord_m4dara`](native/bhop_lord_m4dara.json) | [Box](z/bhop_lord_m4dara.json) | [Box](bhoptimer/z/bhop_lord_m4dara.json)
-[`bhop_lush`](native/bhop_lush.json) | [Reshaped](z/bhop_lush.json) | [Reshaped](bhoptimer/z/bhop_lush.json)
-[`bhop_luvinox`](native/bhop_luvinox.json) | [Box](z/bhop_luvinox.json) | [Box](bhoptimer/z/bhop_luvinox.json)
-[`bhop_make_your_way_home`](native/bhop_make_your_way_home.json) | [Reshaped](z/bhop_make_your_way_home.json) | [Reshaped](bhoptimer/z/bhop_make_your_way_home.json)
-[`bhop_marathon`](native/bhop_marathon.json) | [Reshaped](z/bhop_marathon.json) | [Reshaped](bhoptimer/z/bhop_marathon.json)
-[`bhop_matches`](native/bhop_matches.json) | [Box](z/bhop_matches.json) | [Box](bhoptimer/z/bhop_matches.json)
-[`bhop_maya`](native/bhop_maya.json) | — | [Reshaped](bhoptimer/z/bhop_maya.json)
-[`bhop_minecraft_spiral`](native/bhop_minecraft_spiral.json) | [Reshaped](z/bhop_minecraft_spiral.json) | [Box](bhoptimer/z/bhop_minecraft_spiral.json)
-[`bhop_mirthis`](native/bhop_mirthis.json) | [Box](z/bhop_mirthis.json) | [Box](bhoptimer/z/bhop_mirthis.json)
-[`bhop_molimentum`](native/bhop_molimentum.json) | [Box](z/bhop_molimentum.json) | [Box](bhoptimer/z/bhop_molimentum.json)
-[`bhop_monster_jam`](native/bhop_monster_jam.json) | — | [Reshaped](bhoptimer/z/bhop_monster_jam.json)
-[`bhop_morninginrome`](native/bhop_morninginrome.json) | [Box](z/bhop_morninginrome.json) | [Box](bhoptimer/z/bhop_morninginrome.json)
-[`bhop_neon_space2`](native/bhop_neon_space2.json) | [Reshaped](z/bhop_neon_space2.json) | [Box](bhoptimer/z/bhop_neon_space2.json)
-[`bhop_nightmare`](native/bhop_nightmare.json) | [Box](z/bhop_nightmare.json) | [Box](bhoptimer/z/bhop_nightmare.json)
-[`bhop_nila`](native/bhop_nila.json) | [Box](z/bhop_nila.json) | [Box](bhoptimer/z/bhop_nila.json)
-[`bhop_nipple`](native/bhop_nipple.json) | [Box](z/bhop_nipple.json) | [Box](bhoptimer/z/bhop_nipple.json)
-[`bhop_nova`](native/bhop_nova.json) | [Reshaped](z/bhop_nova.json) | [Reshaped](bhoptimer/z/bhop_nova.json)
-[`bhop_null_fix`](native/bhop_null_fix.json) | [Reshaped](z/bhop_null_fix.json) | [Reshaped](bhoptimer/z/bhop_null_fix.json)
-[`bhop_odyssey`](native/bhop_odyssey.json) | — | [Reshaped](bhoptimer/z/bhop_odyssey.json)
-[`bhop_p05`](native/bhop_p05.json) | [Reshaped](z/bhop_p05.json) | [Reshaped](bhoptimer/z/bhop_p05.json)
-[`bhop_paradigm`](native/bhop_paradigm.json) | [Box](z/bhop_paradigm.json) | [Box](bhoptimer/z/bhop_paradigm.json)
-[`bhop_paradise`](native/bhop_paradise.json) | [Box](z/bhop_paradise.json) | [Box](bhoptimer/z/bhop_paradise.json)
-[`bhop_paskutini`](native/bhop_paskutini.json) | [Reshaped](z/bhop_paskutini.json) | [Reshaped](bhoptimer/z/bhop_paskutini.json)
-[`bhop_pcshit`](native/bhop_pcshit.json) | [Reshaped](z/bhop_pcshit.json) | [Reshaped](bhoptimer/z/bhop_pcshit.json)
-[`bhop_peribox`](native/bhop_peribox.json) | [Box](z/bhop_peribox.json) | [Box](bhoptimer/z/bhop_peribox.json)
-[`bhop_playboy`](native/bhop_playboy.json) | [Box](z/bhop_playboy.json) | [Box](bhoptimer/z/bhop_playboy.json)
-[`bhop_pphanjju_mentalbreak`](native/bhop_pphanjju_mentalbreak.json) | [Box](z/bhop_pphanjju_mentalbreak.json) | [Box](bhoptimer/z/bhop_pphanjju_mentalbreak.json)
-[`bhop_project64`](native/bhop_project64.json) | [Box](z/bhop_project64.json) | [Box](bhoptimer/z/bhop_project64.json)
-[`bhop_purdytop`](native/bhop_purdytop.json) | [Box](z/bhop_purdytop.json) | [Box](bhoptimer/z/bhop_purdytop.json)
-[`bhop_quit`](native/bhop_quit.json) | [Box](z/bhop_quit.json) | [Box](bhoptimer/z/bhop_quit.json)
-[`bhop_race15`](native/bhop_race15.json) | [Box](z/bhop_race15.json) | [Box](bhoptimer/z/bhop_race15.json)
-[`bhop_race17`](native/bhop_race17.json) | [Box](z/bhop_race17.json) | [Box](bhoptimer/z/bhop_race17.json)
-[`bhop_race18`](native/bhop_race18.json) | [Box](z/bhop_race18.json) | [Box](bhoptimer/z/bhop_race18.json)
-[`bhop_race20`](native/bhop_race20.json) | [Box](z/bhop_race20.json) | [Box](bhoptimer/z/bhop_race20.json)
-[`bhop_rbs`](native/bhop_rbs.json) | [Box](z/bhop_rbs.json) | [Box](bhoptimer/z/bhop_rbs.json)
-[`bhop_rin`](native/bhop_rin.json) | [Box](z/bhop_rin.json) | [Box](bhoptimer/z/bhop_rin.json)
-[`bhop_ruma`](native/bhop_ruma.json) | [Box](z/bhop_ruma.json) | [Box](bhoptimer/z/bhop_ruma.json)
-[`bhop_shitper`](native/bhop_shitper.json) | [Box](z/bhop_shitper.json) | [Box](bhoptimer/z/bhop_shitper.json)
-[`bhop_shust_extension`](native/bhop_shust_extension.json) | [Box](z/bhop_shust_extension.json) | [Box](bhoptimer/z/bhop_shust_extension.json)
-[`bhop_shutdown2`](native/bhop_shutdown2.json) | [Reshaped](z/bhop_shutdown2.json) | [Reshaped](bhoptimer/z/bhop_shutdown2.json)
-[`bhop_skaebne`](native/bhop_skaebne.json) | [Box](z/bhop_skaebne.json) | [Box](bhoptimer/z/bhop_skaebne.json)
-[`bhop_so_lazy`](native/bhop_so_lazy.json) | [Reshaped](z/bhop_so_lazy.json) | [Reshaped](bhoptimer/z/bhop_so_lazy.json)
-[`bhop_stoitnamalchika`](native/bhop_stoitnamalchika.json) | [Reshaped](z/bhop_stoitnamalchika.json) | [Reshaped](bhoptimer/z/bhop_stoitnamalchika.json)
-[`bhop_strafe_comjump2`](native/bhop_strafe_comjump2.json) | [Reshaped](z/bhop_strafe_comjump2.json) | [Reshaped](bhoptimer/z/bhop_strafe_comjump2.json)
-[`bhop_strafearena2`](native/bhop_strafearena2.json) | — | [Box](bhoptimer/z/bhop_strafearena2.json)
-[`bhop_strafestrafestrafe`](native/bhop_strafestrafestrafe.json) | [Box](z/bhop_strafestrafestrafe.json) | [Box](bhoptimer/z/bhop_strafestrafestrafe.json)
-[`bhop_telehop_theory`](native/bhop_telehop_theory.json) | [Box](z/bhop_telehop_theory.json) | [Box](bhoptimer/z/bhop_telehop_theory.json)
-[`bhop_tequila`](native/bhop_tequila.json) | [Reshaped](z/bhop_tequila.json) | [Box](bhoptimer/z/bhop_tequila.json)
-[`bhop_thc_gold`](native/bhop_thc_gold.json) | [Reshaped](z/bhop_thc_gold.json) | [Reshaped](bhoptimer/z/bhop_thc_gold.json)
-[`bhop_the_journey_lyned6`](native/bhop_the_journey_lyned6.json) | [Reshaped](z/bhop_the_journey_lyned6.json) | [Reshaped](bhoptimer/z/bhop_the_journey_lyned6.json)
-[`bhop_toc`](native/bhop_toc.json) | [Box](z/bhop_toc.json) | [Box](bhoptimer/z/bhop_toc.json)
-[`bhop_tomb`](native/bhop_tomb.json) | [Box](z/bhop_tomb.json) | [Box](bhoptimer/z/bhop_tomb.json)
-[`bhop_torture`](native/bhop_torture.json) | [Box](z/bhop_torture.json) | [Box](bhoptimer/z/bhop_torture.json)
-[`bhop_torture_hard`](native/bhop_torture_hard.json) | [Box](z/bhop_torture_hard.json) | [Box](bhoptimer/z/bhop_torture_hard.json)
-[`bhop_toxic`](native/bhop_toxic.json) | [Box](z/bhop_toxic.json) | [Box](bhoptimer/z/bhop_toxic.json)
-[`bhop_treason_speedrun`](native/bhop_treason_speedrun.json) | [Reshaped](z/bhop_treason_speedrun.json) | [Reshaped](bhoptimer/z/bhop_treason_speedrun.json)
-[`bhop_tumi`](native/bhop_tumi.json) | — | [Box](bhoptimer/z/bhop_tumi.json)
-[`bhop_uncanny`](native/bhop_uncanny.json) | [Box](z/bhop_uncanny.json) | [Box](bhoptimer/z/bhop_uncanny.json)
-[`bhop_uncanny_easy`](native/bhop_uncanny_easy.json) | [Reshaped](z/bhop_uncanny_easy.json) | [Reshaped](bhoptimer/z/bhop_uncanny_easy.json)
-[`bhop_underground_crypt`](native/bhop_underground_crypt.json) | [Reshaped](z/bhop_underground_crypt.json) | [Reshaped](bhoptimer/z/bhop_underground_crypt.json)
-[`bhop_upward`](native/bhop_upward.json) | — | [Reshaped](bhoptimer/z/bhop_upward.json)
-[`bhop_vacban`](native/bhop_vacban.json) | [Reshaped](z/bhop_vacban.json) | [Reshaped](bhoptimer/z/bhop_vacban.json)
-[`bhop_vagabond`](native/bhop_vagabond.json) | [Reshaped](z/bhop_vagabond.json) | [Reshaped](bhoptimer/z/bhop_vagabond.json)
-[`bhop_vanquished`](native/bhop_vanquished.json) | [Reshaped](z/bhop_vanquished.json) | [Box](bhoptimer/z/bhop_vanquished.json)
-[`bhop_velstand`](native/bhop_velstand.json) | [Box](z/bhop_velstand.json) | [Box](bhoptimer/z/bhop_velstand.json)
-[`bhop_viridis`](native/bhop_viridis.json) | [Box](z/bhop_viridis.json) | [Box](bhoptimer/z/bhop_viridis.json)
-[`bhop_waterfall_ez`](native/bhop_waterfall_ez.json) | [Reshaped](z/bhop_waterfall_ez.json) | [Reshaped](bhoptimer/z/bhop_waterfall_ez.json)
-[`bhop_wowslay_2`](native/bhop_wowslay_2.json) | [Box](z/bhop_wowslay_2.json) | [Box](bhoptimer/z/bhop_wowslay_2.json)
-[`bhop_wuyan`](native/bhop_wuyan.json) | [Box](z/bhop_wuyan.json) | [Box](bhoptimer/z/bhop_wuyan.json)
-[`bhop_xenon`](native/bhop_xenon.json) | [Box](z/bhop_xenon.json) | [Box](bhoptimer/z/bhop_xenon.json)
-[`bhop_ytt_cruma`](native/bhop_ytt_cruma.json) | [Reshaped](z/bhop_ytt_cruma.json) | [Reshaped](bhoptimer/z/bhop_ytt_cruma.json)
-[`bkz_azblock`](native/bkz_azblock.json) | [Box](z/bkz_azblock.json) | [Box](bhoptimer/z/bkz_azblock.json)
-[`bkz_junglebhop`](native/bkz_junglebhop.json) | [Box](z/bkz_junglebhop.json) | [Box](bhoptimer/z/bkz_junglebhop.json)
-[`deathrun_arctic`](native/deathrun_arctic.json) | — | [Reshaped](bhoptimer/z/deathrun_arctic.json)
-[`deathrun_death`](native/deathrun_death.json) | [Reshaped](z/deathrun_death.json) | [Reshaped](bhoptimer/z/deathrun_death.json)
-[`deathrun_forest`](native/deathrun_forest.json) | — | [Reshaped](bhoptimer/z/deathrun_forest.json)
-[`deathrun_unique`](native/deathrun_unique.json) | [Reshaped](z/deathrun_unique.json) | [Reshaped](bhoptimer/z/deathrun_unique.json)
-[`hl_dev_control`](native/hl_dev_control.json) | [Box](z/hl_dev_control.json) | [Box](bhoptimer/z/hl_dev_control.json)
-[`kz_axn_croft`](native/kz_axn_croft.json) | [Box](z/kz_axn_croft.json) | [Box](bhoptimer/z/kz_axn_croft.json)
-[`kz_bhop_beginner`](native/kz_bhop_beginner.json) | [Reshaped](z/kz_bhop_beginner.json) | [Reshaped](bhoptimer/z/kz_bhop_beginner.json)
-[`kz_bhop_benchmark_preview`](native/kz_bhop_benchmark_preview.json) | [Box](z/kz_bhop_benchmark_preview.json) | [Box](bhoptimer/z/kz_bhop_benchmark_preview.json)
-[`kz_bhop_dementia`](native/kz_bhop_dementia.json) | — | [Reshaped](bhoptimer/z/kz_bhop_dementia.json)
-[`kz_bhop_femto`](native/kz_bhop_femto.json) | [Reshaped](z/kz_bhop_femto.json) | [Reshaped](bhoptimer/z/kz_bhop_femto.json)
-[`kz_bhop_redmanschest`](native/kz_bhop_redmanschest.json) | [Box](z/kz_bhop_redmanschest.json) | [Box](bhoptimer/z/kz_bhop_redmanschest.json)
-[`kz_bhop_yonkoma_preview`](native/kz_bhop_yonkoma_preview.json) | [Box](z/kz_bhop_yonkoma_preview.json) | [Box](bhoptimer/z/kz_bhop_yonkoma_preview.json)
-[`kz_bhop_zigzag`](native/kz_bhop_zigzag.json) | [Reshaped](z/kz_bhop_zigzag.json) | [Reshaped](bhoptimer/z/kz_bhop_zigzag.json)
-[`kz_bkz_goldbhop_v2`](native/kz_bkz_goldbhop_v2.json) | [Box](z/kz_bkz_goldbhop_v2.json) | [Box](bhoptimer/z/kz_bkz_goldbhop_v2.json)
-[`kz_bkz_volcanobhop`](native/kz_bkz_volcanobhop.json) | [Reshaped](z/kz_bkz_volcanobhop.json) | [Reshaped](bhoptimer/z/kz_bkz_volcanobhop.json)
-[`kz_cd_bhop`](native/kz_cd_bhop.json) | [Reshaped](z/kz_cd_bhop.json) | [Reshaped](bhoptimer/z/kz_cd_bhop.json)
-[`kz_cg_venice`](native/kz_cg_venice.json) | [Box](z/kz_cg_venice.json) | [Box](bhoptimer/z/kz_cg_venice.json)
-[`kz_cg_wildwesthop`](native/kz_cg_wildwesthop.json) | [Reshaped](z/kz_cg_wildwesthop.json) | [Reshaped](bhoptimer/z/kz_cg_wildwesthop.json)
-[`kz_cnd_flasherhop`](native/kz_cnd_flasherhop.json) | [Box](z/kz_cnd_flasherhop.json) | [Box](bhoptimer/z/kz_cnd_flasherhop.json)
-[`kz_endo_topspeed`](native/kz_endo_topspeed.json) | [Box](z/kz_endo_topspeed.json) | [Box](bhoptimer/z/kz_endo_topspeed.json)
-[`kz_fu_darkhop`](native/kz_fu_darkhop.json) | [Reshaped](z/kz_fu_darkhop.json) | [Reshaped](bhoptimer/z/kz_fu_darkhop.json)
-[`kz_ivns_royalflush`](native/kz_ivns_royalflush.json) | [Reshaped](z/kz_ivns_royalflush.json) | [Reshaped](bhoptimer/z/kz_ivns_royalflush.json)
-[`kz_kzcn_riverhop`](native/kz_kzcn_riverhop.json) | [Box](z/kz_kzcn_riverhop.json) | [Box](bhoptimer/z/kz_kzcn_riverhop.json)
-[`kz_mam6ahop`](native/kz_mam6ahop.json) | [Reshaped](z/kz_mam6ahop.json) | [Reshaped](bhoptimer/z/kz_mam6ahop.json)
-[`kz_notkz_namek2`](native/kz_notkz_namek2.json) | [Reshaped](z/kz_notkz_namek2.json) | [Reshaped](bhoptimer/z/kz_notkz_namek2.json)
-[`kz_notkz_namek3`](native/kz_notkz_namek3.json) | [Reshaped](z/kz_notkz_namek3.json) | [Reshaped](bhoptimer/z/kz_notkz_namek3.json)
-[`kz_satomi`](native/kz_satomi.json) | [Box](z/kz_satomi.json) | [Box](bhoptimer/z/kz_satomi.json)
-[`kz_speedrun_revived_v1`](native/kz_speedrun_revived_v1.json) | [Box](z/kz_speedrun_revived_v1.json) | [Box](bhoptimer/z/kz_speedrun_revived_v1.json)
-[`kz_speedrun_simplecity`](native/kz_speedrun_simplecity.json) | [Box](z/kz_speedrun_simplecity.json) | [Box](bhoptimer/z/kz_speedrun_simplecity.json)
-[`kz_stk_bhopdown`](native/kz_stk_bhopdown.json) | [Box](z/kz_stk_bhopdown.json) | [Box](bhoptimer/z/kz_stk_bhopdown.json)
-[`kz_unkm_bhop_easy`](native/kz_unkm_bhop_easy.json) | — | [Box](bhoptimer/z/kz_unkm_bhop_easy.json)
-[`kz_unkm_bhop_medium`](native/kz_unkm_bhop_medium.json) | — | [Box](bhoptimer/z/kz_unkm_bhop_medium.json)
-[`kz_unkm_blackjump`](native/kz_unkm_blackjump.json) | [Box](z/kz_unkm_blackjump.json) | [Box](bhoptimer/z/kz_unkm_blackjump.json)
-[`kzls_bhop_temple`](native/kzls_bhop_temple.json) | [Box](z/kzls_bhop_temple.json) | [Box](bhoptimer/z/kzls_bhop_temple.json)
-[`slide_v4rious`](native/slide_v4rious.json) | [Reshaped](z/slide_v4rious.json) | [Reshaped](bhoptimer/z/slide_v4rious.json)
-[`smk_trainstation`](native/smk_trainstation.json) | [Reshaped](z/smk_trainstation.json) | [Reshaped](bhoptimer/z/smk_trainstation.json)
-[`speedrun_artakey`](native/speedrun_artakey.json) | [Box](z/speedrun_artakey.json) | [Box](bhoptimer/z/speedrun_artakey.json)
-[`speedrun_backrooms`](native/speedrun_backrooms.json) | [Box](z/speedrun_backrooms.json) | [Box](bhoptimer/z/speedrun_backrooms.json)
-[`speedrun_trasher2`](native/speedrun_trasher2.json) | [Box](z/speedrun_trasher2.json) | [Box](bhoptimer/z/speedrun_trasher2.json)
-[`uss_tubiega_bhop`](native/uss_tubiega_bhop.json) | [Box](z/uss_tubiega_bhop.json) | [Box](bhoptimer/z/uss_tubiega_bhop.json)
-[`ztricks`](native/ztricks.json) | [Box](z/ztricks.json) | [Box](bhoptimer/z/ztricks.json)
+[`ab_baume`](native/ab_baume.json) | Reshaped | Reshaped
+[`ahop_coast`](native/ahop_coast.json) | Reshaped | Reshaped
+[`ahop_rainbow`](native/ahop_rainbow.json) | Reshaped | Reshaped
+[`bhop_101xp`](native/bhop_101xp.json) | Reshaped | Reshaped
+[`bhop_1derland`](native/bhop_1derland.json) | Box | Box
+[`bhop_2020_aux`](native/bhop_2020_aux.json) | Box | Box
+[`bhop_2flocci2furious`](native/bhop_2flocci2furious.json) | Reshaped | Reshaped
+[`bhop_2shiny2shuckle`](native/bhop_2shiny2shuckle.json) | Box | Box
+[`bhop_3d`](native/bhop_3d.json) | Box | Box
+[`bhop_aberrant`](native/bhop_aberrant.json) | Box | Box
+[`bhop_abivii`](native/bhop_abivii.json) | Box | Box
+[`bhop_alt_spacement`](native/bhop_alt_spacement.json) | Box | Box
+[`bhop_ametisti2`](native/bhop_ametisti2.json) | Box | Box
+[`bhop_anasasis`](native/bhop_anasasis.json) | Reshaped | Reshaped
+[`bhop_ancientcanals`](native/bhop_ancientcanals.json) | Reshaped | Reshaped
+[`bhop_anomalous`](native/bhop_anomalous.json) | Reshaped | Reshaped
+[`bhop_aperture_kinetic_lab`](native/bhop_aperture_kinetic_lab.json) | — | Reshaped
+[`bhop_api_speculum`](native/bhop_api_speculum.json) | Reshaped | Reshaped
+[`bhop_arcane_v1`](native/bhop_arcane_v1.json) | Box | Box
+[`bhop_astra`](native/bhop_astra.json) | Box | Box
+[`bhop_aux`](native/bhop_aux.json) | Box | Box
+[`bhop_aux_mini`](native/bhop_aux_mini.json) | Box | Box
+[`bhop_avantura`](native/bhop_avantura.json) | Reshaped | Reshaped
+[`bhop_badges2`](native/bhop_badges2.json) | Reshaped | Reshaped
+[`bhop_badwater`](native/bhop_badwater.json) | — | Reshaped
+[`bhop_bowling`](native/bhop_bowling.json) | — | Box
+[`bhop_ceaseless`](native/bhop_ceaseless.json) | Reshaped | Box
+[`bhop_challenjour`](native/bhop_challenjour.json) | Reshaped | Reshaped
+[`bhop_challenjour_fix`](native/bhop_challenjour_fix.json) | Reshaped | Reshaped
+[`bhop_cityscape`](native/bhop_cityscape.json) | Reshaped | Reshaped
+[`bhop_cobkz_dust`](native/bhop_cobkz_dust.json) | Box | Box
+[`bhop_corrida`](native/bhop_corrida.json) | Box | Box
+[`bhop_corrida2`](native/bhop_corrida2.json) | Box | Box
+[`bhop_crutle3`](native/bhop_crutle3.json) | Box | Box
+[`bhop_crutle4`](native/bhop_crutle4.json) | Box | Box
+[`bhop_crutle5`](native/bhop_crutle5.json) | — | Box
+[`bhop_curse`](native/bhop_curse.json) | Reshaped | Box
+[`bhop_darkage`](native/bhop_darkage.json) | Box | Box
+[`bhop_depot`](native/bhop_depot.json) | Reshaped | Reshaped
+[`bhop_desert_smoke`](native/bhop_desert_smoke.json) | Reshaped | Reshaped
+[`bhop_distraction`](native/bhop_distraction.json) | Box | Box
+[`bhop_dream_gauntlet`](native/bhop_dream_gauntlet.json) | Reshaped | Box
+[`bhop_duskfall`](native/bhop_duskfall.json) | Box | Box
+[`bhop_dustbowl`](native/bhop_dustbowl.json) | — | Box
+[`bhop_eazy_v2`](native/bhop_eazy_v2.json) | Reshaped | Reshaped
+[`bhop_egypt_evening`](native/bhop_egypt_evening.json) | Box | Box
+[`bhop_elamaa`](native/bhop_elamaa.json) | Box | Box
+[`bhop_endo`](native/bhop_endo.json) | Box | Box
+[`bhop_epoch`](native/bhop_epoch.json) | Box | Box
+[`bhop_exodus`](native/bhop_exodus.json) | Reshaped | Reshaped
+[`bhop_exodus_fix`](native/bhop_exodus_fix.json) | Reshaped | Reshaped
+[`bhop_exordium`](native/bhop_exordium.json) | Reshaped | Reshaped
+[`bhop_factory`](native/bhop_factory.json) | Reshaped | Reshaped
+[`bhop_fast_and_sad`](native/bhop_fast_and_sad.json) | Box | Box
+[`bhop_fisyx`](native/bhop_fisyx.json) | Box | Box
+[`bhop_freakin`](native/bhop_freakin.json) | Box | Box
+[`bhop_frigpx`](native/bhop_frigpx.json) | Box | Box
+[`bhop_futile_fix`](native/bhop_futile_fix.json) | — | Box
+[`bhop_haddock`](native/bhop_HaddocK.json) | Box | Box
+[`bhop_halloween16`](native/bhop_halloween16.json) | Box | Box
+[`bhop_harmony`](native/bhop_harmony.json) | Reshaped | Reshaped
+[`bhop_hologram`](native/bhop_hologram.json) | Box | Box
+[`bhop_idoneus`](native/bhop_idoneus.json) | Box | Box
+[`bhop_impatience`](native/bhop_impatience.json) | Box | Box
+[`bhop_impermanence`](native/bhop_impermanence.json) | Box | Box
+[`bhop_infog`](native/bhop_infog.json) | Box | Box
+[`bhop_interloper`](native/bhop_interloper.json) | Box | Box
+[`bhop_interstellar`](native/bhop_interstellar.json) | Reshaped | Reshaped
+[`bhop_ivy`](native/bhop_ivy.json) | Reshaped | Reshaped
+[`bhop_kairos`](native/bhop_kairos.json) | Box | Box
+[`bhop_kez_egypt`](native/bhop_kez_egypt.json) | Box | Box
+[`bhop_lego2`](native/bhop_lego2.json) | — | Reshaped
+[`bhop_lego3`](native/bhop_lego3.json) | Reshaped | Reshaped
+[`bhop_lethargic`](native/bhop_lethargic.json) | Box | Box
+[`bhop_lord_m4dara`](native/bhop_lord_m4dara.json) | Box | Box
+[`bhop_lush`](native/bhop_lush.json) | Reshaped | Reshaped
+[`bhop_luvinox`](native/bhop_luvinox.json) | Box | Box
+[`bhop_make_your_way_home`](native/bhop_make_your_way_home.json) | Reshaped | Reshaped
+[`bhop_marathon`](native/bhop_marathon.json) | Reshaped | Reshaped
+[`bhop_matches`](native/bhop_matches.json) | Box | Box
+[`bhop_maya`](native/bhop_maya.json) | — | Reshaped
+[`bhop_minecraft_spiral`](native/bhop_minecraft_spiral.json) | Reshaped | Box
+[`bhop_mirthis`](native/bhop_mirthis.json) | Box | Box
+[`bhop_molimentum`](native/bhop_molimentum.json) | Box | Box
+[`bhop_monster_jam`](native/bhop_monster_jam.json) | — | Reshaped
+[`bhop_morninginrome`](native/bhop_morninginrome.json) | Box | Box
+[`bhop_neon_space2`](native/bhop_neon_space2.json) | Reshaped | Box
+[`bhop_nightmare`](native/bhop_nightmare.json) | Box | Box
+[`bhop_nila`](native/bhop_nila.json) | Box | Box
+[`bhop_nipple`](native/bhop_nipple.json) | Box | Box
+[`bhop_nova`](native/bhop_nova.json) | Reshaped | Reshaped
+[`bhop_null_fix`](native/bhop_null_fix.json) | Reshaped | Reshaped
+[`bhop_odyssey`](native/bhop_odyssey.json) | — | Reshaped
+[`bhop_p05`](native/bhop_p05.json) | Reshaped | Reshaped
+[`bhop_paradigm`](native/bhop_paradigm.json) | Box | Box
+[`bhop_paradise`](native/bhop_paradise.json) | Box | Box
+[`bhop_paskutini`](native/bhop_paskutini.json) | Reshaped | Reshaped
+[`bhop_pcshit`](native/bhop_pcshit.json) | Reshaped | Reshaped
+[`bhop_peribox`](native/bhop_peribox.json) | Box | Box
+[`bhop_playboy`](native/bhop_playboy.json) | Box | Box
+[`bhop_pphanjju_mentalbreak`](native/bhop_pphanjju_mentalbreak.json) | Box | Box
+[`bhop_project64`](native/bhop_project64.json) | Box | Box
+[`bhop_purdytop`](native/bhop_purdytop.json) | Box | Box
+[`bhop_quit`](native/bhop_quit.json) | Box | Box
+[`bhop_race15`](native/bhop_race15.json) | Box | Box
+[`bhop_race17`](native/bhop_race17.json) | Box | Box
+[`bhop_race18`](native/bhop_race18.json) | Box | Box
+[`bhop_race20`](native/bhop_race20.json) | Box | Box
+[`bhop_rbs`](native/bhop_rbs.json) | Box | Box
+[`bhop_rin`](native/bhop_rin.json) | Box | Box
+[`bhop_ruma`](native/bhop_ruma.json) | Box | Box
+[`bhop_shitper`](native/bhop_shitper.json) | Box | Box
+[`bhop_shust_extension`](native/bhop_shust_extension.json) | Box | Box
+[`bhop_shutdown2`](native/bhop_shutdown2.json) | Reshaped | Reshaped
+[`bhop_skaebne`](native/bhop_skaebne.json) | Box | Box
+[`bhop_so_lazy`](native/bhop_so_lazy.json) | Reshaped | Reshaped
+[`bhop_stoitnamalchika`](native/bhop_stoitnamalchika.json) | Reshaped | Reshaped
+[`bhop_strafe_comjump2`](native/bhop_strafe_comjump2.json) | Reshaped | Reshaped
+[`bhop_strafearena2`](native/bhop_strafearena2.json) | — | Box
+[`bhop_strafestrafestrafe`](native/bhop_strafestrafestrafe.json) | Box | Box
+[`bhop_telehop_theory`](native/bhop_telehop_theory.json) | Box | Box
+[`bhop_tequila`](native/bhop_tequila.json) | Reshaped | Box
+[`bhop_thc_gold`](native/bhop_thc_gold.json) | Reshaped | Reshaped
+[`bhop_the_journey_lyned6`](native/bhop_the_journey_lyned6.json) | Reshaped | Reshaped
+[`bhop_toc`](native/bhop_toc.json) | Box | Box
+[`bhop_tomb`](native/bhop_tomb.json) | Box | Box
+[`bhop_torture`](native/bhop_torture.json) | Box | Box
+[`bhop_torture_hard`](native/bhop_torture_hard.json) | Box | Box
+[`bhop_toxic`](native/bhop_toxic.json) | Box | Box
+[`bhop_treason_speedrun`](native/bhop_treason_speedrun.json) | Reshaped | Reshaped
+[`bhop_tumi`](native/bhop_tumi.json) | — | Box
+[`bhop_uncanny`](native/bhop_uncanny.json) | Box | Box
+[`bhop_uncanny_easy`](native/bhop_uncanny_easy.json) | Reshaped | Reshaped
+[`bhop_underground_crypt`](native/bhop_underground_crypt.json) | Reshaped | Reshaped
+[`bhop_upward`](native/bhop_upward.json) | — | Reshaped
+[`bhop_vacban`](native/bhop_vacban.json) | Reshaped | Reshaped
+[`bhop_vagabond`](native/bhop_vagabond.json) | Reshaped | Reshaped
+[`bhop_vanquished`](native/bhop_vanquished.json) | Reshaped | Box
+[`bhop_velstand`](native/bhop_velstand.json) | Box | Box
+[`bhop_viridis`](native/bhop_viridis.json) | Box | Box
+[`bhop_waterfall_ez`](native/bhop_waterfall_ez.json) | Reshaped | Reshaped
+[`bhop_wowslay_2`](native/bhop_wowslay_2.json) | Box | Box
+[`bhop_wuyan`](native/bhop_wuyan.json) | Box | Box
+[`bhop_xenon`](native/bhop_xenon.json) | Box | Box
+[`bhop_ytt_cruma`](native/bhop_ytt_cruma.json) | Reshaped | Reshaped
+[`bkz_azblock`](native/bkz_azblock.json) | Box | Box
+[`bkz_junglebhop`](native/bkz_junglebhop.json) | Box | Box
+[`deathrun_arctic`](native/deathrun_arctic.json) | — | Reshaped
+[`deathrun_death`](native/deathrun_death.json) | Reshaped | Reshaped
+[`deathrun_forest`](native/deathrun_forest.json) | — | Reshaped
+[`deathrun_unique`](native/deathrun_unique.json) | Reshaped | Reshaped
+[`hl_dev_control`](native/hl_dev_control.json) | Box | Box
+[`kz_axn_croft`](native/kz_axn_croft.json) | Box | Box
+[`kz_bhop_beginner`](native/kz_bhop_beginner.json) | Reshaped | Reshaped
+[`kz_bhop_benchmark_preview`](native/kz_bhop_benchmark_preview.json) | Box | Box
+[`kz_bhop_dementia`](native/kz_bhop_dementia.json) | — | Reshaped
+[`kz_bhop_femto`](native/kz_bhop_femto.json) | Reshaped | Reshaped
+[`kz_bhop_redmanschest`](native/kz_bhop_redmanschest.json) | Box | Box
+[`kz_bhop_yonkoma_preview`](native/kz_bhop_yonkoma_preview.json) | Box | Box
+[`kz_bhop_zigzag`](native/kz_bhop_zigzag.json) | Reshaped | Reshaped
+[`kz_bkz_goldbhop_v2`](native/kz_bkz_goldbhop_v2.json) | Box | Box
+[`kz_bkz_volcanobhop`](native/kz_bkz_volcanobhop.json) | Reshaped | Reshaped
+[`kz_cd_bhop`](native/kz_cd_bhop.json) | Reshaped | Reshaped
+[`kz_cg_venice`](native/kz_cg_venice.json) | Box | Box
+[`kz_cg_wildwesthop`](native/kz_cg_wildwesthop.json) | Reshaped | Reshaped
+[`kz_cnd_flasherhop`](native/kz_cnd_flasherhop.json) | Box | Box
+[`kz_endo_topspeed`](native/kz_endo_topspeed.json) | Box | Box
+[`kz_fu_darkhop`](native/kz_fu_darkhop.json) | Reshaped | Reshaped
+[`kz_ivns_royalflush`](native/kz_ivns_royalflush.json) | Reshaped | Reshaped
+[`kz_kzcn_riverhop`](native/kz_kzcn_riverhop.json) | Box | Box
+[`kz_mam6ahop`](native/kz_mam6ahop.json) | Reshaped | Reshaped
+[`kz_notkz_namek2`](native/kz_notkz_namek2.json) | Reshaped | Reshaped
+[`kz_notkz_namek3`](native/kz_notkz_namek3.json) | Reshaped | Reshaped
+[`kz_satomi`](native/kz_satomi.json) | Box | Box
+[`kz_speedrun_revived_v1`](native/kz_speedrun_revived_v1.json) | Box | Box
+[`kz_speedrun_simplecity`](native/kz_speedrun_simplecity.json) | Box | Box
+[`kz_stk_bhopdown`](native/kz_stk_bhopdown.json) | Box | Box
+[`kz_unkm_bhop_easy`](native/kz_unkm_bhop_easy.json) | — | Box
+[`kz_unkm_bhop_medium`](native/kz_unkm_bhop_medium.json) | — | Box
+[`kz_unkm_blackjump`](native/kz_unkm_blackjump.json) | Box | Box
+[`kzls_bhop_temple`](native/kzls_bhop_temple.json) | Box | Box
+[`slide_v4rious`](native/slide_v4rious.json) | Reshaped | Reshaped
+[`smk_trainstation`](native/smk_trainstation.json) | Reshaped | Reshaped
+[`speedrun_artakey`](native/speedrun_artakey.json) | Box | Box
+[`speedrun_backrooms`](native/speedrun_backrooms.json) | Box | Box
+[`speedrun_trasher2`](native/speedrun_trasher2.json) | Box | Box
+[`uss_tubiega_bhop`](native/uss_tubiega_bhop.json) | Box | Box
+[`ztricks`](native/ztricks.json) | Box | Box
 
 ### Other public zones (44)
+
+[Download table: Other public zones JSON by timer](OTHER.md)
 
 
 #### Other public zones · Unrated (44)

@@ -1,4 +1,4 @@
-# Timer compatibility and installation · 2026-12-14.1
+# Timer compatibility and installation · 2026-12-14.2
 
 **Source audit, not live server certification.** These are independent review files. Keep an untouched backup, use a test server without public records, and check the actual map revision. Reusing a map name does not guarantee the same geometry.
 
@@ -42,13 +42,13 @@ Instead of folder mode, set `shavit_zones_json_folder 0`, `shavit_zones_json_rip
 **Surf fork**
 
 ```cfg
-shavit_zones_json_url "https://raw.githubusercontent.com/ProtoAus/world-of-surf-zones/refs/tags/2026-12-14.1/z/{map}.json"
+shavit_zones_json_url "https://raw.githubusercontent.com/ProtoAus/world-of-surf-zones/refs/tags/2026-12-14.2/z/{map}.json"
 ```
 
 **Stock bhoptimer**
 
 ```cfg
-shavit_zones_json_url "https://raw.githubusercontent.com/ProtoAus/world-of-surf-zones/refs/tags/2026-12-14.1/bhoptimer/z/{map}.json"
+shavit_zones_json_url "https://raw.githubusercontent.com/ProtoAus/world-of-surf-zones/refs/tags/2026-12-14.2/bhoptimer/z/{map}.json"
 ```
 
 These are public static files, not a managed game service. A missing map, HTTP outage or rate limit can mean **no zones**. Prefer a reviewed local copy. A loaded array replaces the timer's current zones, not a merge. Stock supports folder mode `2` (local first if the file exists, otherwise HTTP); the Surf fork treats every nonzero value as local-only.

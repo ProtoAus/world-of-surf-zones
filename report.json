@@ -185228,7 +185228,7 @@
     "geometry-proposal": 978,
     "approximate-proposal": 0
   },
-  "release": "2026-12-14.1",
+  "release": "2026-12-14.2",
   "stock_reader": "shavitush/bhoptimer@4d8e3ccbca145b1fa1cf798bc491e81e456e3f70",
   "manifest_url": "https://maps.proto.bar/manifests/public.json",
   "wrldspawn_ref": "51025635e19b833c00bb69c88559cea087434e0d",
