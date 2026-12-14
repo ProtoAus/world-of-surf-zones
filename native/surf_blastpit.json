@@ -1,0 +1,67 @@
+{
+    "formatVersion": 1,
+    "dataTimestamp": 1770459318802,
+    "tracks": {
+        "main": {
+            "zones": {
+                "segments": [{
+                        "limitStartGroundSpeed": true,
+                        "checkpointsRequired": true,
+                        "checkpointsOrdered": true,
+                        "checkpoints": [{
+                                "regions": [{
+                                        "points": [[-1888.0, 5056.0], [-1704.0, 5056.0], [-1704.0, 4792.0], [-1888.0, 4792.0]],
+                                        "bottom": -800.0,
+                                        "height": 232.0,
+                                        "teleDestPos": [-1796.0, 4924.0, -800.0],
+                                        "teleDestYaw": 75.0,
+                                        "safeHeight": 0.0
+                                    }]
+                            }]
+                    }],
+                "end": {
+                    "regions": [{
+                            "points": [[-1448.0, 4816.0], [-1576.0, 4816.0], [-1576.0, 4624.0], [-1448.0, 4624.0]],
+                            "bottom": -800.0,
+                            "height": 192.0
+                        }]
+                }
+            },
+            "stagesEndAtStageStarts": true
+        },
+        "bonuses": [{
+                "zones": {
+                    "segments": [{
+                            "limitStartGroundSpeed": false,
+                            "checkpointsRequired": true,
+                            "checkpointsOrdered": true,
+                            "checkpoints": [{
+                                    "regions": [{
+                                            "points": [[-1504.0, -1952.0], [-64.0, -1952.0], [-64.0, -2912.0], [-1504.0, -2912.0]],
+                                            "bottom": 1856.0,
+                                            "height": 352.0,
+                                            "teleDestTargetname": "bonus1",
+                                            "safeHeight": 0.0
+                                        }]
+                                }, {
+                                    "regions": [{
+                                            "points": [[-1003.2100830078125, 3328.0], [-820.80126953125, 3328.0], [-820.80126953125, 3232.0], [-1003.2100830078125, 3232.0]],
+                                            "bottom": -593.4007568359375,
+                                            "height": 113.4007568359375
+                                        }]
+                                }]
+                        }],
+                    "end": {
+                        "regions": [{
+                                "points": [[1760.0, 1856.0], [1112.0, 1856.0], [1112.0, 952.0], [1760.0, 952.0]],
+                                "bottom": -224.0,
+                                "height": 448.0000305175781
+                            }]
+                    }
+                },
+                "defragModifiers": 0,
+                "bhopEnabled": true
+            }]
+    },
+    "globalRegions": {}
+}

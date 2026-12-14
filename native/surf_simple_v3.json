@@ -1,0 +1,188 @@
+{
+    "formatVersion": 1,
+    "dataTimestamp": 1765616766303,
+    "tracks": {
+        "main": {
+            "zones": {
+                "segments": [{
+                        "limitStartGroundSpeed": false,
+                        "checkpointsRequired": false,
+                        "checkpointsOrdered": false,
+                        "checkpoints": [{
+                                "regions": [{
+                                        "points": [[-64.0, -256.0], [576.0, -256.0], [576.0, 768.0], [-64.0, 768.0]],
+                                        "bottom": 64.0,
+                                        "height": 256.0,
+                                        "teleDestTargetname": "stage1",
+                                        "safeHeight": 0.0
+                                    }]
+                            }]
+                    }, {
+                        "limitStartGroundSpeed": false,
+                        "checkpointsRequired": false,
+                        "checkpointsOrdered": false,
+                        "checkpoints": [{
+                                "regions": [{
+                                        "points": [[4928.0, -256.0], [5568.0, -256.0], [5568.0, 768.0], [4928.0, 768.0]],
+                                        "bottom": -480.0,
+                                        "height": 256.0,
+                                        "teleDestTargetname": "stage2",
+                                        "safeHeight": 0.0
+                                    }]
+                            }]
+                    }, {
+                        "limitStartGroundSpeed": false,
+                        "checkpointsRequired": false,
+                        "checkpointsOrdered": false,
+                        "checkpoints": [{
+                                "regions": [{
+                                        "points": [[9920.0, 768.0], [10560.0, 768.0], [10560.0, -256.0], [9920.0, -256.0]],
+                                        "bottom": -1024.0,
+                                        "height": 256.0,
+                                        "teleDestTargetname": "stage3",
+                                        "safeHeight": 0.0
+                                    }]
+                            }]
+                    }, {
+                        "limitStartGroundSpeed": false,
+                        "checkpointsRequired": false,
+                        "checkpointsOrdered": false,
+                        "checkpoints": [{
+                                "regions": [{
+                                        "points": [[13920.0, 832.0], [14944.0, 832.0], [14944.0, 1408.0], [13920.0, 1408.0]],
+                                        "bottom": -1520.0,
+                                        "height": 256.0,
+                                        "teleDestTargetname": "stage4",
+                                        "safeHeight": 0.0
+                                    }]
+                            }]
+                    }, {
+                        "limitStartGroundSpeed": false,
+                        "checkpointsRequired": false,
+                        "checkpointsOrdered": false,
+                        "checkpoints": [{
+                                "regions": [{
+                                        "points": [[22720.0, 9984.0], [23360.0, 9984.0], [23360.0, 11008.0], [22720.0, 11008.0]],
+                                        "bottom": 7488.0,
+                                        "height": 256.0,
+                                        "teleDestTargetname": "stage5",
+                                        "safeHeight": 0.0
+                                    }]
+                            }]
+                    }, {
+                        "limitStartGroundSpeed": false,
+                        "checkpointsRequired": false,
+                        "checkpointsOrdered": false,
+                        "checkpoints": [{
+                                "regions": [{
+                                        "points": [[30080.0, 11008.0], [30720.0, 11008.0], [30720.0, 9984.0], [30080.0, 9984.0]],
+                                        "bottom": 6912.0,
+                                        "height": 256.0,
+                                        "teleDestTargetname": "stage6",
+                                        "safeHeight": 0.0
+                                    }]
+                            }]
+                    }, {
+                        "limitStartGroundSpeed": false,
+                        "checkpointsRequired": false,
+                        "checkpointsOrdered": false,
+                        "checkpoints": [{
+                                "regions": [{
+                                        "points": [[37440.0, 9984.0], [38080.0, 9984.0], [38080.0, 11008.0], [37440.0, 11008.0]],
+                                        "bottom": 6384.0,
+                                        "height": 256.0,
+                                        "teleDestTargetname": "stage7",
+                                        "safeHeight": 0.0
+                                    }]
+                            }]
+                    }],
+                "end": {
+                    "regions": [{
+                            "points": [[44736.0, 10688.0], [44480.0, 10688.0], [44480.0, 10304.0], [44736.0, 10304.0]],
+                            "bottom": 5680.0,
+                            "height": 176.0
+                        }]
+                }
+            },
+            "stagesEndAtStageStarts": true,
+            "bhopEnabled": true
+        },
+        "bonuses": [{
+                "zones": {
+                    "segments": [{
+                            "limitStartGroundSpeed": true,
+                            "checkpointsRequired": true,
+                            "checkpointsOrdered": true,
+                            "checkpoints": [{
+                                    "regions": [{
+                                            "points": [[3584.0, -7712.0], [4224.0, -7712.0], [4224.0, -6688.0], [3584.0, -6688.0]],
+                                            "bottom": -6016.0,
+                                            "height": 256.0,
+                                            "teleDestTargetname": "bonus1",
+                                            "safeHeight": 0.0
+                                        }]
+                                }]
+                        }],
+                    "end": {
+                        "regions": [{
+                                "points": [[7680.0, -6496.0], [8256.0, -6496.0], [8256.0, -6656.0], [7680.0, -6656.0]],
+                                "bottom": -6752.0,
+                                "height": 176.0
+                            }]
+                    }
+                },
+                "defragModifiers": 0
+            }, {
+                "zones": {
+                    "segments": [{
+                            "limitStartGroundSpeed": true,
+                            "checkpointsRequired": true,
+                            "checkpointsOrdered": true,
+                            "checkpoints": [{
+                                    "regions": [{
+                                            "points": [[3712.0, -9984.0], [4352.0, -9984.0], [4352.0, -8960.0], [3712.0, -8960.0]],
+                                            "bottom": -8448.0,
+                                            "height": 256.0,
+                                            "teleDestTargetname": "bonus2",
+                                            "safeHeight": 0.0
+                                        }]
+                                }]
+                        }],
+                    "end": {
+                        "regions": [{
+                                "points": [[8960.0, -8768.0], [8384.0, -8768.0], [8384.0, -8928.0], [8960.0, -8928.0]],
+                                "bottom": -9408.0,
+                                "height": 168.0
+                            }]
+                    }
+                },
+                "defragModifiers": 0
+            }, {
+                "zones": {
+                    "segments": [{
+                            "limitStartGroundSpeed": true,
+                            "checkpointsRequired": true,
+                            "checkpointsOrdered": true,
+                            "checkpoints": [{
+                                    "regions": [{
+                                            "points": [[648.0, -12624.0], [1224.0, -12624.0], [1224.0, -12048.0], [648.0, -12048.0]],
+                                            "bottom": -1968.0,
+                                            "height": 160.0,
+                                            "teleDestTargetname": "bonus4",
+                                            "safeHeight": 0.0
+                                        }]
+                                }]
+                        }],
+                    "end": {
+                        "regions": [{
+                                "points": [[-608.0, -6015.99951171875], [-32.0, -6015.99951171875], [-32.0, -6592.0], [-608.0, -6592.0]],
+                                "bottom": -3311.9990234375,
+                                "height": 151.9990234375
+                            }]
+                    }
+                },
+                "defragModifiers": 0
+            }]
+    },
+    "globalRegions": {}
+}

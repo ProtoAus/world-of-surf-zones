@@ -1,0 +1,22 @@
+REVIEW CANDIDATES ONLY — NOT DROP-IN VERIFIED ZONES
+
+z/ contains Shavit Surf JSON candidates, native/ contains byte-identical source
+copies up to 2 MiB each (oversized inputs are reported, not copied). report.json
+lists skipped existing maps, unsupported shapes/routes,
+source hashes, approximations and omitted semantics. No upstream files changed.
+Geometry proposals can MATERIALLY CHANGE timing: concave/non-simple rings become
+enclosing AABBs and short heights are padded to 73. See exact transformations in
+report.json. These changes are proposals, not calibration or ranked replacements.
+
+A box's numeric corners are NOT a proof of equal touch timing: the target uses
+Source trigger/player hulls while native zones use point/polygon tests. Calibrate
+starts, ends, crouching and stage/bonus restarts on the intended CS:S map build.
+Do not substitute these zones into an existing ranked timer without review.
+
+The target JSON cannot carry all native settings, teleport angles, speed flags,
+filters, global regions or restart behavior. See each map's warnings and native
+copy. This tool does not resolve BSP entities or invent missing spawn positions.
+
+Source-data redistribution rights/credits must be confirmed before publishing
+these files. The target repository's Unlicense does not license unrelated input
+zones. Do not include BSPs, Valve assets, user-private maps or account data.

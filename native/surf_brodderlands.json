@@ -1,0 +1,34 @@
+{
+    "formatVersion": 1,
+    "dataTimestamp": 1786406760919,
+    "tracks": {
+        "main": {
+            "zones": {
+                "segments": [{
+                        "limitStartGroundSpeed": true,
+                        "checkpointsRequired": true,
+                        "checkpointsOrdered": true,
+                        "checkpoints": [{
+                                "regions": [{
+                                        "points": [[1968.0, 11760.0], [432.0, 11760.0], [432.0, 12528.0], [1968.0, 12528.0]],
+                                        "bottom": -544.0,
+                                        "height": 288.0,
+                                        "teleDestTargetname": "Bonus",
+                                        "safeHeight": 0.0
+                                    }]
+                            }]
+                    }],
+                "end": {
+                    "regions": [{
+                            "points": [[1968.0, 5168.0], [432.0, 5168.0], [432.0, 4400.0], [1968.0, 4400.0]],
+                            "bottom": -544.0,
+                            "height": 248.0
+                        }]
+                }
+            },
+            "stagesEndAtStageStarts": true,
+            "bhopEnabled": true
+        }
+    },
+    "globalRegions": {}
+}

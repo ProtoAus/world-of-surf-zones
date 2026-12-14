@@ -1,0 +1,66 @@
+{
+    "formatVersion": 1,
+    "dataTimestamp": 1787055808156,
+    "tracks": {
+        "main": {
+            "zones": {
+                "segments": [{
+                        "limitStartGroundSpeed": true,
+                        "checkpointsRequired": true,
+                        "checkpointsOrdered": true,
+                        "checkpoints": [{
+                                "regions": [{
+                                        "points": [[-15968.0, 13184.0], [-15576.0, 13184.0], [-15576.0, 14048.0], [-15968.0, 14048.0]],
+                                        "bottom": 11296.0,
+                                        "height": 823.9990234375,
+                                        "teleDestTargetname": "shape_start",
+                                        "safeHeight": 0.0
+                                    }]
+                            }]
+                    }],
+                "end": {
+                    "regions": [{
+                            "points": [[9400.0, 8960.0], [12472.0, 8960.0], [12472.0, 9728.0], [9400.0, 9728.0]],
+                            "bottom": -2295.999755859375,
+                            "height": 2295.999755859375
+                        }]
+                }
+            },
+            "stagesEndAtStageStarts": true
+        },
+        "bonuses": [{
+                "zones": {
+                    "segments": [{
+                            "limitStartGroundSpeed": true,
+                            "checkpointsRequired": true,
+                            "checkpointsOrdered": true,
+                            "checkpoints": [{
+                                    "regions": [{
+                                            "points": [[6268.0, -3424.0], [6700.0, -3424.0], [6700.0, -3088.0], [6268.0, -3088.0]],
+                                            "bottom": 14528.0,
+                                            "height": 191.9990234375,
+                                            "teleDestPos": [6484.0, -3256.0, 14528.0],
+                                            "teleDestYaw": -45.0,
+                                            "safeHeight": 0.0
+                                        }]
+                                }]
+                        }],
+                    "end": {
+                        "regions": [{
+                                "points": [[8204.0, 4928.0], [8412.0, 4928.0], [8412.0, 3392.0], [8204.0, 3392.0]],
+                                "bottom": 14352.0,
+                                "height": 368.0
+                            }]
+                    }
+                },
+                "defragModifiers": 0
+            }]
+    },
+    "globalRegions": {
+        "allowBhop": [{
+                "points": [[7916.0, 32.0], [7724.0, 32.0], [7724.0, 224.0], [7916.0, 224.0]],
+                "bottom": 14400.0,
+                "height": 320.0
+            }]
+    }
+}
