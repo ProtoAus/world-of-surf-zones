@@ -1,3 +1,8 @@
+REVIEW REQUIRED: read TIMERS.md before use. Only z/ targets Shavit Surf.
+bhoptimer/z/ is a separate stock export with numbered splits instead of
+checkpoints and stage clocks. It preserves positive native heights.
+Use report.json → maps → bhoptimer for stock exclusions and warnings.
+
 REVIEW CANDIDATES ONLY — NOT DROP-IN VERIFIED ZONES
 
 z/ contains Shavit Surf JSON candidates, native/ contains byte-identical source
